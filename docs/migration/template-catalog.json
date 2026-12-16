@@ -1,90 +1,306 @@
 {
   "templates": [
     {
-      "name": "landing-page",
+      "name": "homepage",
+      "description": "Site homepage: full-width photo hero with text, market finder, editorial and directory teaser sections",
       "urls": [
-        "https://thescoutguide.com/",
-        "https://thescoutguide.com/2024-naples-getaway-giveaway/",
-        "https://thescoutguide.com/2025-charleston-getaway-giveaway/",
-        "https://thescoutguide.com/about/",
-        "https://thescoutguide.com/advertise/",
-        "https://thescoutguide.com/careers/",
-        "https://thescoutguide.com/denver-hello-page/",
-        "https://thescoutguide.com/events/",
-        "https://thescoutguide.com/hunt-country/advertise/",
-        "https://thescoutguide.com/member/spread-look-book/",
-        "https://thescoutguide.com/wellington/advertise/"
-      ],
-      "description": "Marketing landing page that opens with text over a full-width photo, followed by columns and cards sections"
+        "https://thescoutguide.com/"
+      ]
     },
     {
-      "name": "photo-header-page",
+      "name": "static-page",
+      "description": "Free-form Beaver Builder static page (about, legal, franchise, member resources, giveaways): default content with optional columns, cards, hero and accordion sections",
       "urls": [
         "https://thescoutguide.com/100-cities/",
+        "https://thescoutguide.com/2024-naples-getaway-giveaway/",
+        "https://thescoutguide.com/2025-alisal-ranch-giveaway/",
+        "https://thescoutguide.com/2025-charleston-getaway-giveaway/",
+        "https://thescoutguide.com/2026-virginia-historic-garden-week-giveaway/",
         "https://thescoutguide.com/2027-colorado-giveaway/",
-        "https://thescoutguide.com/30a-destin/events/9th-annual-bloody-mary-festival/",
-        "https://thescoutguide.com/30a-destin/events/city-of-destin-christmas-tree-lighting-2026/",
-        "https://thescoutguide.com/asheville/events/sparked-with-love-moonshine-magnolias/",
+        "https://thescoutguide.com/about/",
+        "https://thescoutguide.com/advertise/",
+        "https://thescoutguide.com/blog/",
         "https://thescoutguide.com/bolder-boulder/",
-        "https://thescoutguide.com/charleston/",
-        "https://thescoutguide.com/charleston/about/",
-        "https://thescoutguide.com/charleston/events/",
-        "https://thescoutguide.com/charleston/events/southern-living-illumination-charleston/",
-        "https://thescoutguide.com/cincinnatinky/",
-        "https://thescoutguide.com/cincinnatinky/about/",
-        "https://thescoutguide.com/dallas/events/official-independence-day-celebration-at-klyde-warren-park/",
+        "https://thescoutguide.com/careers/",
+        "https://thescoutguide.com/cities/",
+        "https://thescoutguide.com/cookie-policy/",
+        "https://thescoutguide.com/denver-hello-page/",
+        "https://thescoutguide.com/disclaimer/",
         "https://thescoutguide.com/enter-giveaway/",
-        "https://thescoutguide.com/event/derby-day-izakaya-at-bourbon-barrell-foods/",
-        "https://thescoutguide.com/event/film-screening-george-dureau-new-orleans-artist/",
-        "https://thescoutguide.com/event/fletcher-pilates-ron-and-romana-retreat-2025/",
-        "https://thescoutguide.com/event/oro-valley-spring-festival-of-the-arts/",
-        "https://thescoutguide.com/event/the-legends-series-at-kentucky-derby-museum/",
-        "https://thescoutguide.com/event/tucson-festival-of-books-2/",
-        "https://thescoutguide.com/fort-collins/events/the-ranch-holiday-festival/",
-        "https://thescoutguide.com/fort-collins/events/wine-dancing-at-sweetheart-winery-2/",
-        "https://thescoutguide.com/fort-worth/events/derby-day-at-clay-pigeon/",
         "https://thescoutguide.com/franchise-webinar-registration/",
+        "https://thescoutguide.com/franchise/",
+        "https://thescoutguide.com/franchise/blog/",
+        "https://thescoutguide.com/franchise/franchise-ad/",
         "https://thescoutguide.com/franchise/franchise-webinars/",
-        "https://thescoutguide.com/hunt-country/",
-        "https://thescoutguide.com/huntsville/",
-        "https://thescoutguide.com/huntsville/about/",
-        "https://thescoutguide.com/huntsville/events/scout-is-out-vol-6/",
-        "https://thescoutguide.com/jackson/",
+        "https://thescoutguide.com/franchise/general-resources/",
+        "https://thescoutguide.com/franchise/how-to-be-a-top-performer-at-tsg/",
+        "https://thescoutguide.com/franchise/intention-setting-webinar-form/",
+        "https://thescoutguide.com/franchise/multi-unit-business-ownership-form/",
+        "https://thescoutguide.com/franchise/small-talk-if-the-shoe-fits-form/",
+        "https://thescoutguide.com/franchise/small-talk-the-art-of-saying-no/",
+        "https://thescoutguide.com/franchise/small-talk/",
+        "https://thescoutguide.com/franchise/the-secret-life-of-a-small-business-owner-form/",
+        "https://thescoutguide.com/getaway-giveaway-sarasota/",
+        "https://thescoutguide.com/historic-garden-week/",
+        "https://thescoutguide.com/hq-team/",
         "https://thescoutguide.com/leslie-heaney/",
-        "https://thescoutguide.com/memphis/",
+        "https://thescoutguide.com/member/",
+        "https://thescoutguide.com/member/creating-your-spread/",
+        "https://thescoutguide.com/member/making-the-most-of-your-membership/",
+        "https://thescoutguide.com/member/photography-standards/",
+        "https://thescoutguide.com/member/spread-layouts-dimensions/",
+        "https://thescoutguide.com/member/spread-look-book/",
+        "https://thescoutguide.com/member/the-scout-guide-aesthetic-2/",
+        "https://thescoutguide.com/member/the-scout-guide-aesthetic/",
+        "https://thescoutguide.com/member/your-photoshoot/",
+        "https://thescoutguide.com/multi-market-newsletter-sign-up/",
         "https://thescoutguide.com/necc-elevate/",
-        "https://thescoutguide.com/oklahoma-city/",
-        "https://thescoutguide.com/oklahoma-city/about/",
-        "https://thescoutguide.com/orlando/events/succulent-pumpkin-centerpiece-workshop/",
         "https://thescoutguide.com/owners/",
-        "https://thescoutguide.com/park-city/",
-        "https://thescoutguide.com/park-city/about/",
-        "https://thescoutguide.com/park-city/events/kamas-winterfest-2025/",
-        "https://thescoutguide.com/plano-frisco/events/mckinney-st-patricks-day-beer-walk/",
-        "https://thescoutguide.com/plano-frisco/events/shop-like-a-mother-sip-n-shop-at-barnhill-vineyards/",
-        "https://thescoutguide.com/round-top/",
-        "https://thescoutguide.com/round-top/about/",
-        "https://thescoutguide.com/wellington/",
+        "https://thescoutguide.com/privacy-policy/",
+        "https://thescoutguide.com/refunds-and-return-policy/",
+        "https://thescoutguide.com/terms-and-conditions/",
+        "https://thescoutguide.com/thank-you/",
+        "https://thescoutguide.com/travel-with-tsg/",
+        "https://thescoutguide.com/womens-small-business-month-form/",
         "https://thescoutguide.com/your-town/"
-      ],
-      "description": "Page that opens with a full-width photo, followed by a short run of default content and a few custom sections"
+      ]
     },
     {
-      "name": "standard-article",
+      "name": "form-page",
+      "description": "Static page whose main content is an embedded form (franchise webinars and applications, contact, subscribe, surveys)",
       "urls": [
-        "https://thescoutguide.com/2025-alisal-ranch-giveaway/",
+        "https://thescoutguide.com/contact/",
+        "https://thescoutguide.com/franchise/branding-yourself-and-business-form/",
+        "https://thescoutguide.com/franchise/exit-interview/",
+        "https://thescoutguide.com/franchise/hear-from-our-editors/",
+        "https://thescoutguide.com/franchise/identity-inspired-business-building-form/",
+        "https://thescoutguide.com/franchise/money-talks-form/",
+        "https://thescoutguide.com/franchise/new-market-franchise-application/",
+        "https://thescoutguide.com/franchise/podcasts/",
+        "https://thescoutguide.com/franchise/resources/",
+        "https://thescoutguide.com/franchise/small-talk-5-digital-marketing-essentials-you-didnt-know-you-needed/",
+        "https://thescoutguide.com/franchise/watch-our-webinar/",
+        "https://thescoutguide.com/franchise/womens-small-business-month-form/",
+        "https://thescoutguide.com/market-monthly-status-report/",
+        "https://thescoutguide.com/market-weekly-status-report/",
+        "https://thescoutguide.com/subscribe/"
+      ]
+    },
+    {
+      "name": "editorial-post",
+      "description": "Editorial post (single post, one Themer layout for every URL shape): title, byline, long default-content body with images, related-posts teaser grid",
+      "urls": [
         "https://thescoutguide.com/7-things-our-evansville-editor-is-loving-right-now/",
         "https://thescoutguide.com/7-things-our-minneapolis-editor-is-loving-right-now/",
         "https://thescoutguide.com/a-king-street-gem-up-close-and-personal-with-rhett-outten-of-croghans-jewel-box/",
+        "https://thescoutguide.com/ann-arbor/editorial/the-best-home-resources-in-ann-arbor/",
         "https://thescoutguide.com/asheville/editorial/18-baubles-fit-for-royalty-2/",
         "https://thescoutguide.com/aspen/editorial/national-flossing-day-new-volume-13-member-rivers-dentistry-tells-us-how-to-do-it/",
         "https://thescoutguide.com/baton-rouge/editorial/best-local-businesses-in-baton-rouge-volume-10-wishlist-the-scout-guide-baton-rouge/",
-        "https://thescoutguide.com/blog/",
+        "https://thescoutguide.com/central-arkansas/editorial/scouted-bridal-boutiques-you-should-know-about-2/",
+        "https://thescoutguide.com/charlotte-moss-elevate-everyday-with-florals/",
+        "https://thescoutguide.com/charlottesville/editorial/june-commercial-real-estate-listings/",
+        "https://thescoutguide.com/charlottesville/editorial/october-scouted-events-in-charlottesville/",
+        "https://thescoutguide.com/christ-the-king-spring-fling-may-20/",
+        "https://thescoutguide.com/cincinnatinky/editorial/trihealth-cosmetic-surgery-rejuvenation-center-names-new-medical-director/",
+        "https://thescoutguide.com/columbus/editorial/scout-is-out-explore-volume-8/",
+        "https://thescoutguide.com/december-2018-calendar/",
+        "https://thescoutguide.com/discover-the-history-of-your-home/",
+        "https://thescoutguide.com/everyday-jewelry-maintenance/",
+        "https://thescoutguide.com/five-firsts-with-jennifer-mueller-editor-of-the-scout-guide-lexington/",
+        "https://thescoutguide.com/fort-collins/editorial/2026-color-of-the-year-kitchen-and-bath-design-trends/",
+        "https://thescoutguide.com/fort-collins/editorial/comfort-will-cost-you-more-than-courage-ever-will/",
+        "https://thescoutguide.com/franchise/blog/4-key-takeaways-from-the-scout-guides-women-who-lead-local-webinar",
+        "https://thescoutguide.com/franchise/blog/are-you-really-ready-to-be-a-business-owner",
+        "https://thescoutguide.com/franchise/blog/balancing-business-ownership-family",
+        "https://thescoutguide.com/franchise/blog/design-the-life-you-want",
+        "https://thescoutguide.com/franchise/blog/founders-note-on-family-business-and-balance",
+        "https://thescoutguide.com/franchise/blog/grow-your-small-business-fast-with-these-five-marketing-essentials",
+        "https://thescoutguide.com/franchise/blog/introducing-the-scout-guide-webinar-series",
+        "https://thescoutguide.com/franchise/blog/is-2025-your-year-to-become-an-entrepreneur-key-signs-youre-ready-for-franchise-ownership",
+        "https://thescoutguide.com/franchise/blog/principles-of-branding-2",
+        "https://thescoutguide.com/franchise/blog/print-isnt-dead",
+        "https://thescoutguide.com/greenville/editorial/muse-shoe-studio-greenville-boutique/",
+        "https://thescoutguide.com/greenville/editorial/valentines-pop-up-at-hester-general-store/",
+        "https://thescoutguide.com/hattiesburg/editorial/plastic-surgery-an-inside-look-with-hattiesburg-clinic/",
+        "https://thescoutguide.com/home-fragrance-tips/",
+        "https://thescoutguide.com/house-tour-designer-show-house-raleigh/",
+        "https://thescoutguide.com/huntsville/editorial/huntsville-community-foundation-melissa-thompson/",
+        "https://thescoutguide.com/interiors-report-furniture-trends-youll-see-everywhere/",
+        "https://thescoutguide.com/jackson-hole/editorial/scouted-businesses-upcoming-volume-9/",
+        "https://thescoutguide.com/jazz-on-the-porch-at-talon-winery/",
+        "https://thescoutguide.com/luxury-vintage-pop-up-this-weekend/",
+        "https://thescoutguide.com/meet-laurie-digiacomo-of-laurie-digiacomo-interiors/",
+        "https://thescoutguide.com/nanny-tips-jess-way/",
+        "https://thescoutguide.com/nates-coffee-coming-to-the-melodeon/",
+        "https://thescoutguide.com/new-orleans/editorial/vrlxv5r15eo1b0eis90lfymaxo49si/",
+        "https://thescoutguide.com/newport-beach/editorial/holiday-survival-guide-with-kelly-mccann-ma-lmft/",
+        "https://thescoutguide.com/northwest-arkansas/editorial/the-weekly-edit-12/",
+        "https://thescoutguide.com/northwest-arkansas/editorial/tsg-tips-wellness-and-tiny-habits/",
+        "https://thescoutguide.com/northwest-arkansas/editorial/uniting-for-jdrf-fighting-type-1-diabetes-northwest-arkansas/",
+        "https://thescoutguide.com/on-the-market-philadelphia-amp-main-line-june-2022-real-estate-listings/",
+        "https://thescoutguide.com/palm-beach/editorial/scouted-p-b-boys-club/",
+        "https://thescoutguide.com/park-city/editorial/2021-tsg-holiday-gift-guide-60-fun-and-functional-presents-that-are-perfect-for-filling-stockings-5/",
+        "https://thescoutguide.com/phoenix-scottsdale/editorial/2025-phoenix-scottsdale-mothers-day-gift-guide/",
+        "https://thescoutguide.com/phoenix-scottsdale/editorial/meet-volume-3/",
+        "https://thescoutguide.com/phoenix-scottsdale/editorial/scouted-art-galleries-in-the-west-that-you-should-know-about/",
+        "https://thescoutguide.com/qa-florence-browne/",
+        "https://thescoutguide.com/richmond/editorial/on-our-radar-richmonds-scouted-picks-essentials-for-the-week-of-7-10-25/",
+        "https://thescoutguide.com/saint-louis/editorial/st-patricks-day-in-saint-louis/",
+        "https://thescoutguide.com/scouted-staycations-to-book-for-spring/",
+        "https://thescoutguide.com/spring-2025-color-trends/",
+        "https://thescoutguide.com/tampa-st-petersburg/editorial/on-our-radar-august-10-2026/",
+        "https://thescoutguide.com/the-scouted-calendar-august-2016/",
+        "https://thescoutguide.com/the-tsg-2020-mothers-day-gift-guide/",
+        "https://thescoutguide.com/williamsburg/editorial/on-the-market-october-2026-williamsburg-the-chesapeake-bay-real-estate/",
+        "https://thescoutguide.com/wine-fine-dining-and-art-at-21c-lexington-lockbox/"
+      ]
+    },
+    {
+      "name": "event-detail",
+      "description": "Single event (The Events Calendar, one Themer layout for /<market>/events/<slug>/ and /event/<slug>/): photo beside title, date, description and venue",
+      "urls": [
+        "https://thescoutguide.com/30a-destin/events/9th-annual-bloody-mary-festival/",
+        "https://thescoutguide.com/30a-destin/events/city-of-destin-christmas-tree-lighting-2026/",
+        "https://thescoutguide.com/asheville/events/provisions-mercantile-women-wine-makers/",
+        "https://thescoutguide.com/asheville/events/sparked-with-love-moonshine-magnolias/",
+        "https://thescoutguide.com/boise/events/idaho-america-pageants-gala/",
+        "https://thescoutguide.com/charleston/events/southern-living-illumination-charleston/",
+        "https://thescoutguide.com/dallas/events/official-independence-day-celebration-at-klyde-warren-park/",
+        "https://thescoutguide.com/event/academy-of-the-holy-angels-second-annual-golf-outing/",
+        "https://thescoutguide.com/event/arizona-theatre-company-dial-m-for-murder/2024-09-22/",
+        "https://thescoutguide.com/event/be-medispa-sponsors-roller-derby/2025-06-07/",
+        "https://thescoutguide.com/event/derby-day-izakaya-at-bourbon-barrell-foods/",
+        "https://thescoutguide.com/event/dine-to-donate-at-distilled/",
+        "https://thescoutguide.com/event/film-screening-george-dureau-new-orleans-artist/",
+        "https://thescoutguide.com/event/fletcher-pilates-ron-and-romana-retreat-2025/",
+        "https://thescoutguide.com/event/frozen-tea-at-the-kentucky-castle/2025-11-09/",
+        "https://thescoutguide.com/event/hellow-kids-club-enjoy-a-night-out-kids-at-yellow-door-art-studio/",
+        "https://thescoutguide.com/event/holiday-open-house-collective-in-zelienople/",
+        "https://thescoutguide.com/event/isco-championship/",
+        "https://thescoutguide.com/event/loop-presents-farm-to-feast-tasting-with-carolyn-pascale/",
+        "https://thescoutguide.com/event/monica-rich-kosann-trunk-show-at-schiffmans-jewelers/",
+        "https://thescoutguide.com/event/oro-valley-spring-festival-of-the-arts/",
+        "https://thescoutguide.com/event/pints-and-poses/",
+        "https://thescoutguide.com/event/sawmill-run-whiskey-dinner/",
+        "https://thescoutguide.com/event/sip-scout-shop/",
+        "https://thescoutguide.com/event/the-legends-series-at-kentucky-derby-museum/",
+        "https://thescoutguide.com/event/tucson-festival-of-books-2/",
+        "https://thescoutguide.com/event/yoga-in-the-garden-at-phipps-conservatory/",
+        "https://thescoutguide.com/fort-collins/events/dating-safety-101-for-women-at-the-neighbor/",
+        "https://thescoutguide.com/fort-collins/events/ginger-and-bakers-teaching-kitchen-greek-night/",
+        "https://thescoutguide.com/fort-collins/events/live-music-with-billy-bower-at-sweet-heart-winery/",
+        "https://thescoutguide.com/fort-collins/events/the-ranch-holiday-festival/",
+        "https://thescoutguide.com/fort-collins/events/wine-dancing-at-sweetheart-winery-2/",
+        "https://thescoutguide.com/fort-worth/events/amon-carter-museum-of-american-art-member-meet-greet/",
+        "https://thescoutguide.com/fort-worth/events/derby-day-at-clay-pigeon/",
+        "https://thescoutguide.com/fort-worth/events/sip-select/",
+        "https://thescoutguide.com/fort-worth/events/the-backyard-unplugged-at-hotel-drover-mel-garsek/",
+        "https://thescoutguide.com/hunt-country/events/thomas-jefferson-birthday-celebration-hosted-by-oak-spring-garden-foundation/",
+        "https://thescoutguide.com/huntsville/events/scout-is-out-vol-6/",
+        "https://thescoutguide.com/jackson-hole/events/grizzly-399-sculpture-unveiling/",
+        "https://thescoutguide.com/knoxville/events/dogwood-arts-emerging-makers-tent-3/",
+        "https://thescoutguide.com/knoxville/events/tennessee-theatre-knoxville-symphony-orchestra/",
+        "https://thescoutguide.com/knoxville/events/tennessee-theatre-scott-bradlees-postmodern-jukebox-magic-moonlight-tour/",
+        "https://thescoutguide.com/naples/events/new-years-celebration-at-the-ritz-carlton-naples-tiburon/",
+        "https://thescoutguide.com/northwest-arkansas/events/bistro-16-wine-dinner-experience-2025/",
+        "https://thescoutguide.com/orlando/events/succulent-pumpkin-centerpiece-workshop/",
+        "https://thescoutguide.com/park-city/events/kamas-winterfest-2025/",
+        "https://thescoutguide.com/park-city/events/make-your-own-drinking-chocolate-at-ritual-chocolate/",
+        "https://thescoutguide.com/park-city/events/new-years-eve-dinner-at-powder/",
+        "https://thescoutguide.com/park-city/events/park-city-brewing-st-pattys-bar-crawl/",
+        "https://thescoutguide.com/park-city/events/the-owl-bar-turns-30/",
+        "https://thescoutguide.com/park-city/events/valentines-day-at-hearth-and-hill/",
+        "https://thescoutguide.com/plano-frisco/events/justin-till-contry-rock-concert/",
+        "https://thescoutguide.com/plano-frisco/events/mckinney-st-patricks-day-beer-walk/",
+        "https://thescoutguide.com/plano-frisco/events/shop-like-a-mother-sip-n-shop-at-barnhill-vineyards/"
+      ]
+    },
+    {
+      "name": "event-series",
+      "description": "Recurring event series page (The Events Calendar series): series details and the list of its occurrences",
+      "urls": [
+        "https://thescoutguide.com/charleston/events/popup-bagels-at-the-dunlin/",
+        "https://thescoutguide.com/charlottesville/events/charlottesville-chamber-music-festival/",
+        "https://thescoutguide.com/hunt-country/events/golden-hour-at-barrel-oak/",
+        "https://thescoutguide.com/park-city/events/taste-of-montage-at-montage-deer-valley/"
+      ]
+    },
+    {
+      "name": "directory-listing",
+      "description": "Business directory listing profile: name, description, contact details and gallery in a main column with a right sidebar",
+      "urls": [
+        "https://thescoutguide.com/directory/aiyana-atelier-2/",
+        "https://thescoutguide.com/directory/aja-30a/",
+        "https://thescoutguide.com/directory/alden-rose/",
+        "https://thescoutguide.com/directory/all-saints-episcopal-day-school/",
+        "https://thescoutguide.com/directory/allabastro-designs-amidst-the-palms/",
+        "https://thescoutguide.com/directory/bere-jewelers/",
+        "https://thescoutguide.com/directory/bridges-trust/",
+        "https://thescoutguide.com/directory/cellar-55/",
+        "https://thescoutguide.com/directory/changes-health-fitness/",
+        "https://thescoutguide.com/directory/chayse/",
+        "https://thescoutguide.com/directory/cincysips-experience-co/",
+        "https://thescoutguide.com/directory/deboersouth-pllc/",
+        "https://thescoutguide.com/directory/embody-spa-sauna-shop/",
+        "https://thescoutguide.com/directory/euphoria/",
+        "https://thescoutguide.com/directory/friends-of-birmingham-botanical-gardens/",
+        "https://thescoutguide.com/directory/front-porch-design-group/",
+        "https://thescoutguide.com/directory/gladney/",
+        "https://thescoutguide.com/directory/heritage-woodworks/",
+        "https://thescoutguide.com/directory/hinsdale-chapter-of-the-infant-welfare-society/",
+        "https://thescoutguide.com/directory/hw-home/",
+        "https://thescoutguide.com/directory/ivory-on-campbell/",
+        "https://thescoutguide.com/directory/j-alexandria-creative/",
+        "https://thescoutguide.com/directory/kennedy-noel-florals/",
+        "https://thescoutguide.com/directory/kerr-chief/",
+        "https://thescoutguide.com/directory/loxicom/",
+        "https://thescoutguide.com/directory/madison-mathews/",
+        "https://thescoutguide.com/directory/market-30a/",
+        "https://thescoutguide.com/directory/michaels-on-east/",
+        "https://thescoutguide.com/directory/midland-mahj/",
+        "https://thescoutguide.com/directory/mobile-iv-of-the-palm-beaches/",
+        "https://thescoutguide.com/directory/monkees-of-biltmore-monkees-of-highlands/",
+        "https://thescoutguide.com/directory/nashville-artist-collective/",
+        "https://thescoutguide.com/directory/nathan-cadis-media/",
+        "https://thescoutguide.com/directory/neat-method-charlotte/",
+        "https://thescoutguide.com/directory/nicks-kids-foundation/",
+        "https://thescoutguide.com/directory/nicole-gaitan-coaching/",
+        "https://thescoutguide.com/directory/nicole-kessler-group/",
+        "https://thescoutguide.com/directory/prep-my-lakehouse-4/",
+        "https://thescoutguide.com/directory/reed-charitable-foundation/",
+        "https://thescoutguide.com/directory/relish-food-hall-pickleball/",
+        "https://thescoutguide.com/directory/renee-gaddis-interiors/",
+        "https://thescoutguide.com/directory/room-for-the-new/",
+        "https://thescoutguide.com/directory/sage-sothebys-international-real-estate-the-simon-group/",
+        "https://thescoutguide.com/directory/saville-flowers-gifts/",
+        "https://thescoutguide.com/directory/southlake-oral-surgery/",
+        "https://thescoutguide.com/directory/sweet-blossom/",
+        "https://thescoutguide.com/directory/swell-santa-barbara/",
+        "https://thescoutguide.com/directory/the-aesthetic-firm/",
+        "https://thescoutguide.com/directory/the-balloon-lab/",
+        "https://thescoutguide.com/directory/the-beeauty-hive/",
+        "https://thescoutguide.com/directory/the-med-spa/",
+        "https://thescoutguide.com/directory/the-mind-center/",
+        "https://thescoutguide.com/directory/the-sparks-group-crosscountry-mortgage/",
+        "https://thescoutguide.com/directory/top-of-texas-orthopedics/",
+        "https://thescoutguide.com/directory/vagabond-pizza/",
+        "https://thescoutguide.com/directory/vea-newport-beach/",
+        "https://thescoutguide.com/directory/wellington-national-golf-club/",
+        "https://thescoutguide.com/directory/your-concierge-md/",
+        "https://thescoutguide.com/directory/zenn-plastic-surgery/"
+      ]
+    },
+    {
+      "name": "category-archive",
+      "description": "Editorial category archive: centered category heading over a script-loaded (FacetWP) grid of post teasers",
+      "urls": [
         "https://thescoutguide.com/category/architecture/",
         "https://thescoutguide.com/category/art/",
         "https://thescoutguide.com/category/business/",
         "https://thescoutguide.com/category/celebrations/",
         "https://thescoutguide.com/category/celebrations/events-celebrations/",
+        "https://thescoutguide.com/category/design-and-decor/",
         "https://thescoutguide.com/category/design-decor/",
         "https://thescoutguide.com/category/entertaining/",
         "https://thescoutguide.com/category/entertaining/recipes/",
@@ -94,8 +310,10 @@
         "https://thescoutguide.com/category/gardens-and-landscape/",
         "https://thescoutguide.com/category/gift-guides/",
         "https://thescoutguide.com/category/gift-guides/2021-gift-guides/",
+        "https://thescoutguide.com/category/home-tours/",
         "https://thescoutguide.com/category/interior-design/",
         "https://thescoutguide.com/category/living/",
+        "https://thescoutguide.com/category/living/real-estate/",
         "https://thescoutguide.com/category/living/the-scouting-lifestyle/",
         "https://thescoutguide.com/category/local-resources/",
         "https://thescoutguide.com/category/market-landing-page/",
@@ -104,590 +322,174 @@
         "https://thescoutguide.com/category/roundup/",
         "https://thescoutguide.com/category/startup/",
         "https://thescoutguide.com/category/style-beauty/",
+        "https://thescoutguide.com/category/travel/",
         "https://thescoutguide.com/category/travel/city-cheat-sheet/",
         "https://thescoutguide.com/category/tsg-tip/",
-        "https://thescoutguide.com/category/uncategorized/",
-        "https://thescoutguide.com/central-arkansas/editorial/scouted-bridal-boutiques-you-should-know-about-2/",
-        "https://thescoutguide.com/charleston/advertise/",
-        "https://thescoutguide.com/charleston/editorial/",
-        "https://thescoutguide.com/charleston/insider-guides/",
-        "https://thescoutguide.com/charleston/virtualguide/",
-        "https://thescoutguide.com/charlotte-moss-elevate-everyday-with-florals/",
-        "https://thescoutguide.com/charlottesville/editorial/october-scouted-events-in-charlottesville/",
-        "https://thescoutguide.com/christ-the-king-spring-fling-may-20/",
-        "https://thescoutguide.com/cincinnatinky/advertise/",
-        "https://thescoutguide.com/cincinnatinky/editorial/",
-        "https://thescoutguide.com/cincinnatinky/insider-guides/",
-        "https://thescoutguide.com/cincinnatinky/virtualguide/",
-        "https://thescoutguide.com/cities/",
-        "https://thescoutguide.com/columbus/editorial/scout-is-out-explore-volume-8/",
-        "https://thescoutguide.com/cookie-policy/",
-        "https://thescoutguide.com/december-2018-calendar/",
-        "https://thescoutguide.com/disclaimer/",
-        "https://thescoutguide.com/discover-the-history-of-your-home/",
-        "https://thescoutguide.com/editorial/",
-        "https://thescoutguide.com/everyday-jewelry-maintenance/",
-        "https://thescoutguide.com/five-firsts-with-jennifer-mueller-editor-of-the-scout-guide-lexington/",
-        "https://thescoutguide.com/franchise/",
-        "https://thescoutguide.com/franchise/blog/",
-        "https://thescoutguide.com/franchise/blog/4-key-takeaways-from-the-scout-guides-women-who-lead-local-webinar",
-        "https://thescoutguide.com/franchise/blog/balancing-business-ownership-family",
-        "https://thescoutguide.com/franchise/blog/founders-note-on-family-business-and-balance",
-        "https://thescoutguide.com/franchise/blog/grow-your-small-business-fast-with-these-five-marketing-essentials",
-        "https://thescoutguide.com/franchise/blog/introducing-the-scout-guide-webinar-series",
-        "https://thescoutguide.com/franchise/blog/is-2025-your-year-to-become-an-entrepreneur-key-signs-youre-ready-for-franchise-ownership",
-        "https://thescoutguide.com/franchise/blog/principles-of-branding-2",
-        "https://thescoutguide.com/franchise/blog/print-isnt-dead",
-        "https://thescoutguide.com/franchise/how-to-be-a-top-performer-at-tsg/",
-        "https://thescoutguide.com/franchise/intention-setting-webinar-form/",
-        "https://thescoutguide.com/franchise/small-talk/",
-        "https://thescoutguide.com/getaway-giveaway-sarasota/",
-        "https://thescoutguide.com/hattiesburg/editorial/plastic-surgery-an-inside-look-with-hattiesburg-clinic/",
-        "https://thescoutguide.com/hunt-country/editorial/",
-        "https://thescoutguide.com/hunt-country/insider-guides/",
-        "https://thescoutguide.com/hunt-country/virtualguide/",
-        "https://thescoutguide.com/interiors-report-furniture-trends-youll-see-everywhere/",
-        "https://thescoutguide.com/jackson-hole/editorial/scouted-businesses-upcoming-volume-9/",
-        "https://thescoutguide.com/jackson/advertise/",
-        "https://thescoutguide.com/jackson/insider-guides/",
-        "https://thescoutguide.com/jackson/virtualguide/",
-        "https://thescoutguide.com/luxury-vintage-pop-up-this-weekend/",
-        "https://thescoutguide.com/meet-laurie-digiacomo-of-laurie-digiacomo-interiors/",
-        "https://thescoutguide.com/member/",
-        "https://thescoutguide.com/member/the-scout-guide-aesthetic-2/",
-        "https://thescoutguide.com/memphis/advertise/",
-        "https://thescoutguide.com/memphis/insider-guides/",
-        "https://thescoutguide.com/memphis/virtualguide/",
-        "https://thescoutguide.com/multi-market-newsletter-sign-up/",
-        "https://thescoutguide.com/nanny-tips-jess-way/",
-        "https://thescoutguide.com/nates-coffee-coming-to-the-melodeon/",
-        "https://thescoutguide.com/newport-beach/editorial/holiday-survival-guide-with-kelly-mccann-ma-lmft/",
-        "https://thescoutguide.com/oklahoma-city/advertise/",
-        "https://thescoutguide.com/oklahoma-city/editorial/",
-        "https://thescoutguide.com/oklahoma-city/insider-guides/",
-        "https://thescoutguide.com/oklahoma-city/virtualguide/",
-        "https://thescoutguide.com/on-the-market-philadelphia-amp-main-line-june-2022-real-estate-listings/",
-        "https://thescoutguide.com/park-city/advertise/",
-        "https://thescoutguide.com/park-city/editorial/",
-        "https://thescoutguide.com/park-city/insider-guides/",
-        "https://thescoutguide.com/phoenix-scottsdale/editorial/scouted-art-galleries-in-the-west-that-you-should-know-about/",
-        "https://thescoutguide.com/privacy-policy/",
-        "https://thescoutguide.com/refunds-and-return-policy/",
-        "https://thescoutguide.com/richmond/editorial/on-our-radar-richmonds-scouted-picks-essentials-for-the-week-of-7-10-25/",
-        "https://thescoutguide.com/round-top/advertise/",
-        "https://thescoutguide.com/round-top/virtualguide/",
-        "https://thescoutguide.com/saint-louis/editorial/st-patricks-day-in-saint-louis/",
-        "https://thescoutguide.com/scouted-staycations-to-book-for-spring/",
-        "https://thescoutguide.com/spring-2025-color-trends/",
-        "https://thescoutguide.com/terms-and-conditions/",
-        "https://thescoutguide.com/the-scouted-calendar-august-2016/",
-        "https://thescoutguide.com/travel-with-tsg/",
-        "https://thescoutguide.com/wellington/editorial/",
-        "https://thescoutguide.com/wellington/virtualguide/",
-        "https://thescoutguide.com/williamsburg/editorial/on-the-market-october-2026-williamsburg-the-chesapeake-bay-real-estate/",
-        "https://thescoutguide.com/wine-fine-dining-and-art-at-21c-lexington-lockbox/"
-      ],
-      "description": "Single-column long-form page that opens with a serif heading below a tall top area; body is default content (text, images) with occasional embeds"
+        "https://thescoutguide.com/category/uncategorized/"
+      ]
     },
     {
-      "name": "centered-content-page",
+      "name": "market-landing",
+      "description": "Market (city guide) landing page: city hero, intro and teaser sections for the market's editorial, events and directory",
       "urls": [
-        "https://thescoutguide.com/2026-virginia-historic-garden-week-giveaway/",
-        "https://thescoutguide.com/directory/",
-        "https://thescoutguide.com/franchise/franchise-ad/",
-        "https://thescoutguide.com/franchise/multi-unit-business-ownership-form/",
-        "https://thescoutguide.com/franchise/small-talk-if-the-shoe-fits-form/",
-        "https://thescoutguide.com/franchise/small-talk-the-art-of-saying-no/",
-        "https://thescoutguide.com/franchise/the-secret-life-of-a-small-business-owner-form/",
-        "https://thescoutguide.com/historic-garden-week/",
-        "https://thescoutguide.com/hq-team/",
-        "https://thescoutguide.com/huntsville/editorial/",
-        "https://thescoutguide.com/huntsville/insider-guides/",
-        "https://thescoutguide.com/huntsville/virtualguide/",
-        "https://thescoutguide.com/jackson/editorial/",
-        "https://thescoutguide.com/market-weekly-status-report/",
-        "https://thescoutguide.com/memphis/editorial/",
-        "https://thescoutguide.com/round-top/insider-guides/",
-        "https://thescoutguide.com/thank-you/",
-        "https://thescoutguide.com/womens-small-business-month-form/"
-      ],
-      "description": "Long page that opens with a centered serif heading below a tall top area; default-content body"
+        "https://thescoutguide.com/charleston/",
+        "https://thescoutguide.com/cincinnatinky/",
+        "https://thescoutguide.com/hunt-country/",
+        "https://thescoutguide.com/huntsville/",
+        "https://thescoutguide.com/jackson/",
+        "https://thescoutguide.com/memphis/",
+        "https://thescoutguide.com/oklahoma-city/",
+        "https://thescoutguide.com/park-city/",
+        "https://thescoutguide.com/round-top/",
+        "https://thescoutguide.com/wellington/"
+      ]
     },
     {
-      "name": "editorial-post",
+      "name": "market-about",
+      "description": "Market about page: editor introduction and market details",
       "urls": [
-        "https://thescoutguide.com/ann-arbor/editorial/the-best-home-resources-in-ann-arbor/",
-        "https://thescoutguide.com/charlottesville/editorial/june-commercial-real-estate-listings/",
-        "https://thescoutguide.com/fort-collins/editorial/2026-color-of-the-year-kitchen-and-bath-design-trends/",
-        "https://thescoutguide.com/fort-collins/editorial/comfort-will-cost-you-more-than-courage-ever-will/",
-        "https://thescoutguide.com/franchise/blog/are-you-really-ready-to-be-a-business-owner",
-        "https://thescoutguide.com/franchise/blog/design-the-life-you-want",
-        "https://thescoutguide.com/greenville/editorial/muse-shoe-studio-greenville-boutique/",
-        "https://thescoutguide.com/greenville/editorial/valentines-pop-up-at-hester-general-store/",
-        "https://thescoutguide.com/house-tour-designer-show-house-raleigh/",
-        "https://thescoutguide.com/huntsville/editorial/huntsville-community-foundation-melissa-thompson/",
-        "https://thescoutguide.com/jazz-on-the-porch-at-talon-winery/",
-        "https://thescoutguide.com/new-orleans/editorial/vrlxv5r15eo1b0eis90lfymaxo49si/",
-        "https://thescoutguide.com/northwest-arkansas/editorial/the-weekly-edit-12/",
-        "https://thescoutguide.com/northwest-arkansas/editorial/tsg-tips-wellness-and-tiny-habits/",
-        "https://thescoutguide.com/northwest-arkansas/editorial/uniting-for-jdrf-fighting-type-1-diabetes-northwest-arkansas/",
-        "https://thescoutguide.com/palm-beach/editorial/scouted-p-b-boys-club/",
-        "https://thescoutguide.com/phoenix-scottsdale/editorial/2025-phoenix-scottsdale-mothers-day-gift-guide/",
-        "https://thescoutguide.com/phoenix-scottsdale/editorial/meet-volume-3/",
-        "https://thescoutguide.com/qa-florence-browne/",
-        "https://thescoutguide.com/tampa-st-petersburg/editorial/on-our-radar-august-10-2026/",
-        "https://thescoutguide.com/the-tsg-2020-mothers-day-gift-guide/"
-      ],
-      "description": "Post that opens with a heading near the top, long default-content body and a cards row of related items"
-    },
-    {
-      "name": "event-detail",
-      "urls": [
-        "https://thescoutguide.com/asheville/events/provisions-mercantile-women-wine-makers/",
-        "https://thescoutguide.com/boise/events/idaho-america-pageants-gala/",
-        "https://thescoutguide.com/cincinnatinky/events/",
-        "https://thescoutguide.com/event/academy-of-the-holy-angels-second-annual-golf-outing/",
-        "https://thescoutguide.com/event/arizona-theatre-company-dial-m-for-murder/2024-09-22/",
-        "https://thescoutguide.com/event/be-medispa-sponsors-roller-derby/2025-06-07/",
-        "https://thescoutguide.com/event/dine-to-donate-at-distilled/",
-        "https://thescoutguide.com/event/frozen-tea-at-the-kentucky-castle/2025-11-09/",
-        "https://thescoutguide.com/event/hellow-kids-club-enjoy-a-night-out-kids-at-yellow-door-art-studio/",
-        "https://thescoutguide.com/event/holiday-open-house-collective-in-zelienople/",
-        "https://thescoutguide.com/event/isco-championship/",
-        "https://thescoutguide.com/event/loop-presents-farm-to-feast-tasting-with-carolyn-pascale/",
-        "https://thescoutguide.com/event/monica-rich-kosann-trunk-show-at-schiffmans-jewelers/",
-        "https://thescoutguide.com/event/pints-and-poses/",
-        "https://thescoutguide.com/event/sawmill-run-whiskey-dinner/",
-        "https://thescoutguide.com/event/sip-scout-shop/",
-        "https://thescoutguide.com/event/yoga-in-the-garden-at-phipps-conservatory/",
-        "https://thescoutguide.com/fort-collins/events/dating-safety-101-for-women-at-the-neighbor/",
-        "https://thescoutguide.com/fort-collins/events/ginger-and-bakers-teaching-kitchen-greek-night/",
-        "https://thescoutguide.com/fort-collins/events/live-music-with-billy-bower-at-sweet-heart-winery/",
-        "https://thescoutguide.com/fort-worth/events/amon-carter-museum-of-american-art-member-meet-greet/",
-        "https://thescoutguide.com/fort-worth/events/sip-select/",
-        "https://thescoutguide.com/fort-worth/events/the-backyard-unplugged-at-hotel-drover-mel-garsek/",
+        "https://thescoutguide.com/charleston/about/",
+        "https://thescoutguide.com/cincinnatinky/about/",
         "https://thescoutguide.com/hunt-country/about/",
-        "https://thescoutguide.com/hunt-country/events/thomas-jefferson-birthday-celebration-hosted-by-oak-spring-garden-foundation/",
-        "https://thescoutguide.com/huntsville/events/",
-        "https://thescoutguide.com/jackson-hole/events/grizzly-399-sculpture-unveiling/",
+        "https://thescoutguide.com/huntsville/about/",
         "https://thescoutguide.com/jackson/about/",
-        "https://thescoutguide.com/jackson/events/",
-        "https://thescoutguide.com/knoxville/events/dogwood-arts-emerging-makers-tent-3/",
-        "https://thescoutguide.com/knoxville/events/tennessee-theatre-knoxville-symphony-orchestra/",
-        "https://thescoutguide.com/knoxville/events/tennessee-theatre-scott-bradlees-postmodern-jukebox-magic-moonlight-tour/",
         "https://thescoutguide.com/memphis/about/",
-        "https://thescoutguide.com/naples/events/new-years-celebration-at-the-ritz-carlton-naples-tiburon/",
-        "https://thescoutguide.com/northwest-arkansas/events/bistro-16-wine-dinner-experience-2025/",
-        "https://thescoutguide.com/park-city/events/make-your-own-drinking-chocolate-at-ritual-chocolate/",
-        "https://thescoutguide.com/park-city/events/new-years-eve-dinner-at-powder/",
-        "https://thescoutguide.com/park-city/events/park-city-brewing-st-pattys-bar-crawl/",
-        "https://thescoutguide.com/park-city/events/the-owl-bar-turns-30/",
-        "https://thescoutguide.com/park-city/events/valentines-day-at-hearth-and-hill/",
-        "https://thescoutguide.com/plano-frisco/events/justin-till-contry-rock-concert/"
-      ],
-      "description": "Detail page that opens with a two-column split: photo on the left, title, date, description and venue on the right"
-    },
-    {
-      "name": "category-archive-alt",
-      "urls": [
-        "https://thescoutguide.com/category/design-and-decor/"
-      ],
-      "description": "Archive page variant with a different opening section and a teaser grid"
-    },
-    {
-      "name": "category-archive",
-      "urls": [
-        "https://thescoutguide.com/category/home-tours/",
-        "https://thescoutguide.com/category/living/real-estate/",
-        "https://thescoutguide.com/category/travel/",
-        "https://thescoutguide.com/market-monthly-status-report/"
-      ],
-      "description": "Archive page with a centered heading followed by a columns grid of post teasers"
-    },
-    {
-      "name": "sidebar-detail",
-      "urls": [
-        "https://thescoutguide.com/charleston/events/popup-bagels-at-the-dunlin/",
-        "https://thescoutguide.com/charlottesville/events/charlottesville-chamber-music-festival/",
-        "https://thescoutguide.com/directory/aiyana-atelier-2/",
-        "https://thescoutguide.com/directory/alden-rose/",
-        "https://thescoutguide.com/directory/all-saints-episcopal-day-school/",
-        "https://thescoutguide.com/directory/allabastro-designs-amidst-the-palms/",
-        "https://thescoutguide.com/directory/bridges-trust/",
-        "https://thescoutguide.com/directory/deboersouth-pllc/",
-        "https://thescoutguide.com/directory/embody-spa-sauna-shop/",
-        "https://thescoutguide.com/directory/euphoria/",
-        "https://thescoutguide.com/directory/friends-of-birmingham-botanical-gardens/",
-        "https://thescoutguide.com/directory/front-porch-design-group/",
-        "https://thescoutguide.com/directory/heritage-woodworks/",
-        "https://thescoutguide.com/directory/hinsdale-chapter-of-the-infant-welfare-society/",
-        "https://thescoutguide.com/directory/ivory-on-campbell/",
-        "https://thescoutguide.com/directory/j-alexandria-creative/",
-        "https://thescoutguide.com/directory/loxicom/",
-        "https://thescoutguide.com/directory/market-30a/",
-        "https://thescoutguide.com/directory/mobile-iv-of-the-palm-beaches/",
-        "https://thescoutguide.com/directory/nashville-artist-collective/",
-        "https://thescoutguide.com/directory/nathan-cadis-media/",
-        "https://thescoutguide.com/directory/neat-method-charlotte/",
-        "https://thescoutguide.com/directory/nicks-kids-foundation/",
-        "https://thescoutguide.com/directory/nicole-kessler-group/",
-        "https://thescoutguide.com/directory/prep-my-lakehouse-4/",
-        "https://thescoutguide.com/directory/reed-charitable-foundation/",
-        "https://thescoutguide.com/directory/sage-sothebys-international-real-estate-the-simon-group/",
-        "https://thescoutguide.com/directory/sweet-blossom/",
-        "https://thescoutguide.com/directory/the-aesthetic-firm/",
-        "https://thescoutguide.com/directory/the-balloon-lab/",
-        "https://thescoutguide.com/directory/the-beeauty-hive/",
-        "https://thescoutguide.com/directory/the-med-spa/",
-        "https://thescoutguide.com/directory/the-mind-center/",
-        "https://thescoutguide.com/directory/the-sparks-group-crosscountry-mortgage/",
-        "https://thescoutguide.com/directory/vagabond-pizza/",
-        "https://thescoutguide.com/directory/wellington-national-golf-club/",
-        "https://thescoutguide.com/directory/your-concierge-md/",
-        "https://thescoutguide.com/hunt-country/events/golden-hour-at-barrel-oak/",
-        "https://thescoutguide.com/park-city/events/taste-of-montage-at-montage-deer-valley/"
-      ],
-      "description": "Detail page with a main column and a right sidebar; main column holds columns blocks and default content"
-    },
-    {
-      "name": "legacy-article",
-      "urls": [
-        "https://thescoutguide.com/cincinnatinky/editorial/trihealth-cosmetic-surgery-rejuvenation-center-names-new-medical-director/",
-        "https://thescoutguide.com/home-fragrance-tips/",
-        "https://thescoutguide.com/huntsville/advertise/",
-        "https://thescoutguide.com/park-city/editorial/2021-tsg-holiday-gift-guide-60-fun-and-functional-presents-that-are-perfect-for-filling-stockings-5/"
-      ],
-      "description": "Long article with legacy inline formatting (plain serif heading), default-content body"
-    },
-    {
-      "name": "contact-page",
-      "urls": [
-        "https://thescoutguide.com/contact/"
-      ],
-      "description": "Contact page with a heading, short text and a contact form"
-    },
-    {
-      "name": "empty-directory-category-archive-1",
-      "urls": [
-        "https://thescoutguide.com/directory-category/academic-workspace/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-2",
-      "urls": [
-        "https://thescoutguide.com/directory-category/automotive-repairs-restoration-detailing/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-3",
-      "urls": [
-        "https://thescoutguide.com/directory-category/bridal-accessories/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-4",
-      "urls": [
-        "https://thescoutguide.com/directory-category/commercial-real-estate/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-5",
-      "urls": [
-        "https://thescoutguide.com/directory-category/engineering/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-6",
-      "urls": [
-        "https://thescoutguide.com/directory-category/gun-range/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-7",
-      "urls": [
-        "https://thescoutguide.com/directory-category/landscape-contractors/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-8",
-      "urls": [
-        "https://thescoutguide.com/directory-category/orthopedic-associates/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-9",
-      "urls": [
-        "https://thescoutguide.com/directory-category/psychiatric-services/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-directory-category-archive-10",
-      "urls": [
-        "https://thescoutguide.com/directory-category/trusts-estates/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "directory-profile",
-      "urls": [
-        "https://thescoutguide.com/directory/aja-30a/",
-        "https://thescoutguide.com/directory/bere-jewelers/",
-        "https://thescoutguide.com/directory/cellar-55/",
-        "https://thescoutguide.com/directory/changes-health-fitness/",
-        "https://thescoutguide.com/directory/chayse/",
-        "https://thescoutguide.com/directory/cincysips-experience-co/",
-        "https://thescoutguide.com/directory/gladney/",
-        "https://thescoutguide.com/directory/hw-home/",
-        "https://thescoutguide.com/directory/kennedy-noel-florals/",
-        "https://thescoutguide.com/directory/kerr-chief/",
-        "https://thescoutguide.com/directory/madison-mathews/",
-        "https://thescoutguide.com/directory/michaels-on-east/",
-        "https://thescoutguide.com/directory/midland-mahj/",
-        "https://thescoutguide.com/directory/monkees-of-biltmore-monkees-of-highlands/",
-        "https://thescoutguide.com/directory/nicole-gaitan-coaching/",
-        "https://thescoutguide.com/directory/relish-food-hall-pickleball/",
-        "https://thescoutguide.com/directory/renee-gaddis-interiors/",
-        "https://thescoutguide.com/directory/room-for-the-new/",
-        "https://thescoutguide.com/directory/saville-flowers-gifts/",
-        "https://thescoutguide.com/directory/southlake-oral-surgery/",
-        "https://thescoutguide.com/directory/swell-santa-barbara/",
-        "https://thescoutguide.com/directory/top-of-texas-orthopedics/",
-        "https://thescoutguide.com/directory/vea-newport-beach/",
-        "https://thescoutguide.com/directory/zenn-plastic-surgery/"
-      ],
-      "description": "Listing profile with a main column of default content (description, contact, gallery) and a right sidebar"
-    },
-    {
-      "name": "form-page",
-      "urls": [
-        "https://thescoutguide.com/franchise/branding-yourself-and-business-form/",
-        "https://thescoutguide.com/franchise/hear-from-our-editors/",
-        "https://thescoutguide.com/franchise/identity-inspired-business-building-form/",
-        "https://thescoutguide.com/franchise/money-talks-form/",
-        "https://thescoutguide.com/franchise/new-market-franchise-application/",
-        "https://thescoutguide.com/franchise/podcasts/",
-        "https://thescoutguide.com/franchise/resources/",
-        "https://thescoutguide.com/franchise/small-talk-5-digital-marketing-essentials-you-didnt-know-you-needed/",
-        "https://thescoutguide.com/franchise/watch-our-webinar/",
-        "https://thescoutguide.com/franchise/womens-small-business-month-form/"
-      ],
-      "description": "Page whose main content opens with an embedded form, with short default content around it"
-    },
-    {
-      "name": "survey-form-page",
-      "urls": [
-        "https://thescoutguide.com/franchise/exit-interview/"
-      ],
-      "description": "Page holding a single long survey form"
-    },
-    {
-      "name": "simple-text-page",
-      "urls": [
-        "https://thescoutguide.com/franchise/general-resources/",
-        "https://thescoutguide.com/member/creating-your-spread/",
-        "https://thescoutguide.com/member/making-the-most-of-your-membership/",
-        "https://thescoutguide.com/member/photography-standards/",
-        "https://thescoutguide.com/member/spread-layouts-dimensions/",
-        "https://thescoutguide.com/member/the-scout-guide-aesthetic/",
-        "https://thescoutguide.com/member/your-photoshoot/"
-      ],
-      "description": "Short page with a single block of paragraph text and links"
-    },
-    {
-      "name": "card-listing-page",
-      "urls": [
-        "https://thescoutguide.com/hunt-country/events/",
-        "https://thescoutguide.com/park-city/events/",
+        "https://thescoutguide.com/oklahoma-city/about/",
+        "https://thescoutguide.com/park-city/about/",
+        "https://thescoutguide.com/round-top/about/",
         "https://thescoutguide.com/wellington/about/"
-      ],
-      "description": "Page that opens with a repeated card grid followed by a calendar or listing widget"
+      ]
     },
     {
-      "name": "empty-location-archive-1",
+      "name": "market-events",
+      "description": "Market events page: the market's events calendar listing",
       "urls": [
-        "https://thescoutguide.com/location/30a-destin/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-2",
-      "urls": [
-        "https://thescoutguide.com/location/austin/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-3",
-      "urls": [
-        "https://thescoutguide.com/location/central-arkansas/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-4",
-      "urls": [
-        "https://thescoutguide.com/location/denver/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-5",
-      "urls": [
-        "https://thescoutguide.com/location/hilton-head/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-6",
-      "urls": [
-        "https://thescoutguide.com/location/memphis/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-7",
-      "urls": [
-        "https://thescoutguide.com/location/newport-beach/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-8",
-      "urls": [
-        "https://thescoutguide.com/location/plano-frisco/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-9",
-      "urls": [
-        "https://thescoutguide.com/location/south-shore-boston/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-location-archive-10",
-      "urls": [
-        "https://thescoutguide.com/location/tucson/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "events-calendar-page",
-      "urls": [
+        "https://thescoutguide.com/charleston/events/",
+        "https://thescoutguide.com/cincinnatinky/events/",
+        "https://thescoutguide.com/hunt-country/events/",
+        "https://thescoutguide.com/huntsville/events/",
+        "https://thescoutguide.com/jackson/events/",
         "https://thescoutguide.com/memphis/events/",
         "https://thescoutguide.com/oklahoma-city/events/",
+        "https://thescoutguide.com/park-city/events/",
         "https://thescoutguide.com/round-top/events/",
         "https://thescoutguide.com/wellington/events/"
-      ],
-      "description": "Calendar page that opens with view controls and a long events calendar listing"
+      ]
     },
     {
-      "name": "virtual-guide-page",
+      "name": "market-virtual-guide",
+      "description": "Market virtual guide page: embedded flipbook (Issuu) of the printed guide",
       "urls": [
-        "https://thescoutguide.com/park-city/virtualguide/"
-      ],
-      "description": "Page that embeds a flipbook viewer of the printed guide"
+        "https://thescoutguide.com/charleston/virtualguide/",
+        "https://thescoutguide.com/cincinnatinky/virtualguide/",
+        "https://thescoutguide.com/hunt-country/virtualguide/",
+        "https://thescoutguide.com/huntsville/virtualguide/",
+        "https://thescoutguide.com/jackson/virtualguide/",
+        "https://thescoutguide.com/memphis/virtualguide/",
+        "https://thescoutguide.com/oklahoma-city/virtualguide/",
+        "https://thescoutguide.com/park-city/virtualguide/",
+        "https://thescoutguide.com/round-top/virtualguide/",
+        "https://thescoutguide.com/wellington/virtualguide/"
+      ]
+    },
+    {
+      "name": "market-advertise",
+      "description": "Market advertise page: advertising pitch and inquiry form",
+      "urls": [
+        "https://thescoutguide.com/charleston/advertise/",
+        "https://thescoutguide.com/cincinnatinky/advertise/",
+        "https://thescoutguide.com/hunt-country/advertise/",
+        "https://thescoutguide.com/huntsville/advertise/",
+        "https://thescoutguide.com/jackson/advertise/",
+        "https://thescoutguide.com/memphis/advertise/",
+        "https://thescoutguide.com/oklahoma-city/advertise/",
+        "https://thescoutguide.com/park-city/advertise/",
+        "https://thescoutguide.com/round-top/advertise/",
+        "https://thescoutguide.com/wellington/advertise/"
+      ]
     },
     {
       "name": "market-editorial-index",
+      "description": "Market editorial index: heading over a teaser grid of the market's posts with pagination",
       "urls": [
-        "https://thescoutguide.com/round-top/editorial/"
-      ],
-      "description": "Market editorial index: heading followed by a teaser grid and pagination"
+        "https://thescoutguide.com/charleston/editorial/",
+        "https://thescoutguide.com/cincinnatinky/editorial/",
+        "https://thescoutguide.com/hunt-country/editorial/",
+        "https://thescoutguide.com/huntsville/editorial/",
+        "https://thescoutguide.com/jackson/editorial/",
+        "https://thescoutguide.com/memphis/editorial/",
+        "https://thescoutguide.com/oklahoma-city/editorial/",
+        "https://thescoutguide.com/park-city/editorial/",
+        "https://thescoutguide.com/round-top/editorial/",
+        "https://thescoutguide.com/wellington/editorial/"
+      ]
     },
     {
-      "name": "subscribe-page",
+      "name": "market-insider-guides",
+      "description": "Market insider-guides index: heading over a teaser grid of insider guide articles",
       "urls": [
-        "https://thescoutguide.com/subscribe/"
-      ],
-      "description": "Subscription page with a heading, intro text and a signup form"
-    },
-    {
-      "name": "empty-tag-archive-1",
-      "urls": [
-        "https://thescoutguide.com/tag/147-east-deshler-avenue/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-2",
-      "urls": [
-        "https://thescoutguide.com/tag/black-tulip-coffee/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-3",
-      "urls": [
-        "https://thescoutguide.com/tag/corn/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-4",
-      "urls": [
-        "https://thescoutguide.com/tag/fish-taco-recipe/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-5",
-      "urls": [
-        "https://thescoutguide.com/tag/how-to-use-the-scout-guide/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-6",
-      "urls": [
-        "https://thescoutguide.com/tag/laurence-craig-catering/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-7",
-      "urls": [
-        "https://thescoutguide.com/tag/mudroom-tips/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-8",
-      "urls": [
-        "https://thescoutguide.com/tag/rebecca-todd/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-9",
-      "urls": [
-        "https://thescoutguide.com/tag/summer-gold/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "empty-tag-archive-10",
-      "urls": [
-        "https://thescoutguide.com/tag/travel/"
-      ],
-      "description": "Taxonomy archive that returns HTTP 200 with an empty body at the source (no layout); redirected, not migrated"
-    },
-    {
-      "name": "insider-guides-index",
-      "urls": [
+        "https://thescoutguide.com/charleston/insider-guides/",
+        "https://thescoutguide.com/cincinnatinky/insider-guides/",
+        "https://thescoutguide.com/hunt-country/insider-guides/",
+        "https://thescoutguide.com/huntsville/insider-guides/",
+        "https://thescoutguide.com/jackson/insider-guides/",
+        "https://thescoutguide.com/memphis/insider-guides/",
+        "https://thescoutguide.com/oklahoma-city/insider-guides/",
+        "https://thescoutguide.com/park-city/insider-guides/",
+        "https://thescoutguide.com/round-top/insider-guides/",
         "https://thescoutguide.com/wellington/insider-guides/"
-      ],
-      "description": "Market insider-guides index: heading followed by a teaser grid of guide articles"
+      ]
+    },
+    {
+      "name": "directory-index",
+      "description": "Directory archive (/directory/): category navigation and listing grid",
+      "urls": [
+        "https://thescoutguide.com/directory/"
+      ]
+    },
+    {
+      "name": "editorial-index",
+      "description": "Editorial archive (/editorial/): category navigation and post grid",
+      "urls": [
+        "https://thescoutguide.com/editorial/"
+      ]
+    },
+    {
+      "name": "not-migrated-redirect",
+      "description": "Not migrated (user decision 2026-12-16): tag, directory-category and location archives that return an empty body at the source, plus /events/ which redirects to /; each gets a 301 instead of a page",
+      "urls": [
+        "https://thescoutguide.com/directory-category/academic-workspace/",
+        "https://thescoutguide.com/directory-category/automotive-repairs-restoration-detailing/",
+        "https://thescoutguide.com/directory-category/bridal-accessories/",
+        "https://thescoutguide.com/directory-category/commercial-real-estate/",
+        "https://thescoutguide.com/directory-category/engineering/",
+        "https://thescoutguide.com/directory-category/gun-range/",
+        "https://thescoutguide.com/directory-category/landscape-contractors/",
+        "https://thescoutguide.com/directory-category/orthopedic-associates/",
+        "https://thescoutguide.com/directory-category/psychiatric-services/",
+        "https://thescoutguide.com/directory-category/trusts-estates/",
+        "https://thescoutguide.com/events/",
+        "https://thescoutguide.com/location/30a-destin/",
+        "https://thescoutguide.com/location/austin/",
+        "https://thescoutguide.com/location/central-arkansas/",
+        "https://thescoutguide.com/location/denver/",
+        "https://thescoutguide.com/location/hilton-head/",
+        "https://thescoutguide.com/location/memphis/",
+        "https://thescoutguide.com/location/newport-beach/",
+        "https://thescoutguide.com/location/plano-frisco/",
+        "https://thescoutguide.com/location/south-shore-boston/",
+        "https://thescoutguide.com/location/tucson/",
+        "https://thescoutguide.com/tag/147-east-deshler-avenue/",
+        "https://thescoutguide.com/tag/black-tulip-coffee/",
+        "https://thescoutguide.com/tag/corn/",
+        "https://thescoutguide.com/tag/fish-taco-recipe/",
+        "https://thescoutguide.com/tag/how-to-use-the-scout-guide/",
+        "https://thescoutguide.com/tag/laurence-craig-catering/",
+        "https://thescoutguide.com/tag/mudroom-tips/",
+        "https://thescoutguide.com/tag/rebecca-todd/",
+        "https://thescoutguide.com/tag/summer-gold/",
+        "https://thescoutguide.com/tag/travel/"
+      ]
     }
   ]
 }

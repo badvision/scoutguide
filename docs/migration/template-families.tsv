@@ -1,51 +1,18 @@
-landing-page	11	page=8 markets:advertise=2 event:/events/=1
-photo-header-page	46	event:/<market>/events/=13 page=10 markets:landing=10 markets:about=6 event:/event/=6 markets:events=1
-standard-article	114	category=27 post:/<slug>/=20 page=18 post:/<market>/editorial/=13 markets:virtualguide=8 post:/franchise/blog/=8 markets:advertise=7 markets:insider-guides=7 markets:editorial=6
-centered-content-page	18	page=11 markets:editorial=3 markets:insider-guides=2 directory=1 markets:virtualguide=1
-editorial-post	21	post:/<market>/editorial/=15 post:/<slug>/=4 post:/franchise/blog/=2
-event-detail	41	event:/<market>/events/=21 event:/event/=14 markets:events=3 markets:about=3
-category-archive-alt	1	category=1
-category-archive	4	category=3 page=1
-sidebar-detail	39	directory=35 event:/<market>/events/=4
-legacy-article	4	post:/<market>/editorial/=2 post:/<slug>/=1 markets:advertise=1
-contact-page	1	page=1
-empty-directory-category-archive-1	1	directory-category=1
-empty-directory-category-archive-2	1	directory-category=1
-empty-directory-category-archive-3	1	directory-category=1
-empty-directory-category-archive-4	1	directory-category=1
-empty-directory-category-archive-5	1	directory-category=1
-empty-directory-category-archive-6	1	directory-category=1
-empty-directory-category-archive-7	1	directory-category=1
-empty-directory-category-archive-8	1	directory-category=1
-empty-directory-category-archive-9	1	directory-category=1
-empty-directory-category-archive-10	1	directory-category=1
-directory-profile	24	directory=24
-form-page	10	page=10
-survey-form-page	1	page=1
-simple-text-page	7	page=7
-card-listing-page	3	markets:events=2 markets:about=1
-empty-location-archive-1	1	location=1
-empty-location-archive-2	1	location=1
-empty-location-archive-3	1	location=1
-empty-location-archive-4	1	location=1
-empty-location-archive-5	1	location=1
-empty-location-archive-6	1	location=1
-empty-location-archive-7	1	location=1
-empty-location-archive-8	1	location=1
-empty-location-archive-9	1	location=1
-empty-location-archive-10	1	location=1
-events-calendar-page	4	markets:events=4
-virtual-guide-page	1	markets:virtualguide=1
-market-editorial-index	1	markets:editorial=1
-subscribe-page	1	page=1
-empty-tag-archive-1	1	post_tag=1
-empty-tag-archive-2	1	post_tag=1
-empty-tag-archive-3	1	post_tag=1
-empty-tag-archive-4	1	post_tag=1
-empty-tag-archive-5	1	post_tag=1
-empty-tag-archive-6	1	post_tag=1
-empty-tag-archive-7	1	post_tag=1
-empty-tag-archive-8	1	post_tag=1
-empty-tag-archive-9	1	post_tag=1
-empty-tag-archive-10	1	post_tag=1
-insider-guides-index	1	markets:insider-guides=1
+homepage	1	page=1
+static-page	52	page=52
+form-page	15	page=15
+editorial-post	64	post:/<market>/editorial/=30 post:/<slug>/=24 post:/franchise/blog/=10
+event-detail	54	event:/<market>/events/=34 event:/event/=20
+event-series	4	event:/<market>/events/=4
+directory-listing	59	directory=59
+category-archive	31	category=31
+market-landing	10	markets:landing=10
+market-about	10	markets:about=10
+market-events	10	markets:events=10
+market-virtual-guide	10	markets:virtualguide=10
+market-advertise	10	markets:advertise=10
+market-editorial-index	10	markets:editorial=10
+market-insider-guides	10	markets:insider-guides=10
+directory-index	1	directory=1
+editorial-index	1	post:/<slug>/=1
+not-migrated-redirect	31	directory-category=10 location=10 post_tag=10 event:/events/=1
