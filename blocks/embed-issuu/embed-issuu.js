@@ -12,6 +12,8 @@ export function getIssuuEmbedUrl(href) {
   } catch (e) {
     return null;
   }
+  // Other embeds the source places in the same layout (giveaway widgets, video players).
+  if (/^(app\.viralsweep\.com|player\.vimeo\.com)$/i.test(url.hostname)) return url.href;
   if (!/(^|\.)issuu\.com$/i.test(url.hostname)) return null;
   if (url.hostname.startsWith('e.issuu.com')) return url.href;
   const parts = url.pathname.split('/').filter(Boolean);

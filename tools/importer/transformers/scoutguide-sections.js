@@ -23,9 +23,9 @@ const STYLE_ATTR = 'data-excat-section-style';
 const FIRST_ATTR = 'data-excat-section-first';
 
 // Beaver Builder row class -> EDS section style.
-const ROW_CLASS_STYLES = [
-  { className: 'fl-row-bg-color', style: 'warm-beige' },
-];
+// fl-row-bg-color rows are white, dark (#333) or beige depending on per-node layout CSS that the
+// captured HTML does not carry, so a class-based style was wrong more often than right: no style.
+const ROW_CLASS_STYLES = [];
 
 function findElement(document, selectors) {
   const list = Array.isArray(selectors) ? selectors : [selectors];

@@ -21,6 +21,14 @@ function isPlaceholderImage(img) {
 }
 
 function stripNoise(root) {
+  // Beaver Builder separators: one before the first heading is the short rule above the eyebrow
+  // (drawn by the block CSS) and is dropped; later ones are real long rules and become <hr>.
+  const firstHeading = root.querySelector('h1, h2, h3, h4, .fl-heading');
+  root.querySelectorAll('.fl-module-separator').forEach((mod) => {
+    // eslint-disable-next-line no-bitwise
+    const beforeHeading = firstHeading && (mod.compareDocumentPosition(firstHeading) & 4);
+    if (!beforeHeading && mod.parentElement) mod.replaceWith(root.ownerDocument.createElement('hr'));
+  });
   root.querySelectorAll(NOISE_SELECTOR).forEach((n) => n.remove());
   root.querySelectorAll('img').forEach((img) => { if (isPlaceholderImage(img)) img.remove(); });
 }

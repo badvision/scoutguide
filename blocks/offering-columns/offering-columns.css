@@ -1,42 +1,63 @@
+/* Offering Columns: values measured from thescoutguide.com/advertise (1440 / 375) */
+.offering-columns {
+  color: rgb(0 0 0);
+  font-size: 14px;
+  line-height: 20.3px;
+}
+
 .offering-columns .offering-columns-list {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 48px;
+}
+
+.offering-columns .offering-columns-column {
+  padding: 19px 0;
 }
 
 .offering-columns .offering-columns-media {
   line-height: 0;
+  padding-bottom: 20px;
 }
 
 .offering-columns .offering-columns-media img {
+  display: block;
   width: 100%;
-  aspect-ratio: 5 / 4;
-  object-fit: cover;
+  height: auto;
 }
 
-.offering-columns .offering-columns-content > :first-child {
-  margin-top: 32px;
+.offering-columns .offering-columns-content h3 {
+  margin: 20px 0 10px;
+  font-size: 24px;
+  line-height: 33.6px;
+  color: var(--brand-charcoal);
+}
+
+.offering-columns .offering-columns-content p {
+  font-size: inherit;
+  line-height: inherit;
 }
 
 .offering-columns .offering-columns-features {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-}
-
-.offering-columns .offering-columns-feature {
-  background-color: var(--light-color, #f6f5f3);
+  gap: 10px;
+  margin: 20px 0 10px;
 }
 
 .offering-columns .offering-columns-feature summary,
 .offering-columns .offering-columns-feature-static {
   position: relative;
-  padding: 16px 16px 16px 56px;
-  list-style: none;
+  display: block;
+  padding: 15px 15px 15px 53px;
+  background-color: #f7f6f4;
+  color: var(--brand-charcoal);
+  font-size: 14px;
+  line-height: 19.6px;
   text-transform: uppercase;
+  list-style: none;
 }
 
 .offering-columns .offering-columns-feature summary {
@@ -47,37 +68,61 @@
   display: none;
 }
 
+/* thin outlined circle-plus / circle-minus icon */
 .offering-columns .offering-columns-feature summary::before {
-  content: '+';
+  content: '';
   position: absolute;
-  left: 18px;
+  left: 16px;
   top: 50%;
-  transform: translateY(-50%);
-  width: 18px;
-  height: 18px;
+  box-sizing: border-box;
+  width: 16px;
+  height: 16px;
+  margin-top: -8px;
   border: 1px solid currentcolor;
   border-radius: 50%;
-  font-size: 14px;
-  line-height: 16px;
-  text-align: center;
+  background:
+    linear-gradient(currentcolor, currentcolor) center / 8px 1px no-repeat,
+    linear-gradient(currentcolor, currentcolor) center / 1px 8px no-repeat;
 }
 
 .offering-columns .offering-columns-feature[open] summary::before {
-  content: '\2212';
+  background: linear-gradient(currentcolor, currentcolor) center / 8px 1px no-repeat;
 }
 
 .offering-columns .offering-columns-feature-body {
-  padding: 0 16px 16px 56px;
+  padding: 20px;
+  color: rgb(0 0 0);
 }
 
-.offering-columns .offering-columns-feature-body > :first-child {
-  margin-top: 0;
+.offering-columns .offering-columns-feature-body p {
+  margin: 0;
 }
 
 @media (width >= 900px) {
+  .offering-columns {
+    max-width: 1152px;
+    margin-inline: auto;
+    font-size: 15px;
+    line-height: 21.75px;
+  }
+
   .offering-columns .offering-columns-list {
     grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
     grid-auto-flow: column;
-    gap: 48px;
+  }
+
+  .offering-columns .offering-columns-column {
+    padding: 19px 19px 39px;
+  }
+
+  .offering-columns .offering-columns-content h3 {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .offering-columns .offering-columns-feature summary,
+  .offering-columns .offering-columns-feature-static {
+    font-size: 15px;
+    line-height: 21px;
   }
 }

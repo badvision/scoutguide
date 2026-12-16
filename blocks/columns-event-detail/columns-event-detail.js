@@ -13,8 +13,26 @@ export default function decorate(block) {
     row.classList.add('columns-event-detail-row');
     [...row.children].forEach((col) => {
       const pic = col.querySelector('picture');
-      if (pic && !col.textContent.trim()) {
+      const hasText = !!col.textContent.trim();
+      const isLinkOnly = (el) => el.tagName === 'P'
+        && el.querySelectorAll('a[href]').length === 1
+        && el.textContent.trim() === el.querySelector('a').textContent.trim();
+      if (pic && !hasText) {
         col.className = 'columns-event-detail-media';
+      } else if (!hasText && !col.querySelector('img, video, iframe')) {
+        // authored spacer cell: nothing to show
+        col.className = 'columns-event-detail-empty';
+      } else if (col.children.length && [...col.children].every(isLinkOnly)) {
+        // cell made only of standalone links: rendered as a centered button group
+        col.className = 'columns-event-detail-content columns-event-detail-actions';
+        // label span: the hover colors the label while the frame recolors on its own
+        col.querySelectorAll('a:not(.button)').forEach((a) => {
+          if (a.children.length) return;
+          const label = document.createElement('span');
+          label.className = 'columns-event-detail-action-label';
+          label.textContent = a.textContent;
+          a.replaceChildren(label);
+        });
       } else {
         col.className = 'columns-event-detail-content';
         // first paragraph directly after the title is the date/time line

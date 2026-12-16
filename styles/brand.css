@@ -1,0 +1,30 @@
+/* The Scout Guide brand tokens (extracted from https://thescoutguide.com/, 2026-12-16) */
+:root {
+  /* colors */
+  --brand-black: #000;
+  --brand-charcoal: #333;
+  --brand-gold: #ad976e;
+  --brand-gold-dark: #8c7853;
+  --brand-page-grey: #f2f2f2;
+  --brand-warm-beige: #f7f3ef;
+  --brand-white: #fff;
+
+  /* type */
+  --brand-body-font: futura-pt, futura-pt-fallback, "Century Gothic", sans-serif;
+  --brand-heading-font: linotype-didot, linotype-didot-fallback, didot, "Bodoni 72", serif;
+  --brand-body-size: 15px;
+  --brand-body-line-height: 1.45;
+  --brand-label-letter-spacing: 2px;
+  --brand-button-letter-spacing: 2.4px;
+  --brand-heading-h1: 32px;
+  --brand-heading-h2: 30px;
+  --brand-heading-h3: 20px;
+  --brand-heading-h4: 18px;
+  --brand-heading-h5: 16px;
+  --brand-heading-h6: 14px;
+
+  /* layout */
+  --brand-content-max-width: 1200px;
+  --brand-section-padding: 40px;
+  --brand-nav-height: 77px;
+}

@@ -1,85 +1,246 @@
+/*
+ * franchise-form: values from the source Gravity Forms (UABB style 1) computed styles.
+ * default: careers talent form (#f7f6f4 panel, 29px labels, outlined submit)
+ * panel:   franchise lead form (warm beige panel, 15px labels, filled black submit)
+ */
+
+/* ---------- default look (mobile base) ---------- */
 .franchise-form {
-  background-color: var(--light-color, #f6f5f3);
-  padding: 32px 24px;
+  box-sizing: border-box;
+  max-width: 1068px;
+  margin: 0 auto;
+  padding: 50px 60px;
+  background-color: #f7f6f4;
+  color: #000;
 }
 
 .franchise-form .franchise-form-intro {
-  margin-bottom: 24px;
-  text-align: center;
+  margin-bottom: 20px;
 }
 
 .franchise-form .franchise-form-form {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px 2%;
 }
 
 .franchise-form .franchise-form-field {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+  display: block;
+  min-width: 0;
   margin: 0;
   padding: 0;
   border: 0;
-  min-width: 0;
 }
 
 .franchise-form .franchise-form-label {
+  display: block;
+  width: 100%;
+  margin: 0 0 8px;
   padding: 0;
+  color: var(--brand-charcoal);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  text-align: left;
   text-transform: uppercase;
 }
 
 .franchise-form .franchise-form-required {
+  margin-left: 4px;
+  color: #c02b0a;
+  font-size: 13.008px;
   font-style: italic;
-  font-size: 0.85em;
-  color: #b0311b;
 }
 
-.franchise-form input:not([type='checkbox'], [type='radio']),
+.franchise-form input:not([type='checkbox'], [type='radio'], [type='file']),
 .franchise-form textarea,
 .franchise-form select {
-  width: 100%;
+  display: block;
   box-sizing: border-box;
-  padding: 12px;
-  border: 1px solid transparent;
+  width: 100%;
+  max-width: 100%;
+  margin: 10px 0 20px;
+  padding: 15px;
+  border: 0 solid #e6e6e6;
+  border-radius: 0;
   background-color: #fff;
-  font: inherit;
+  color: #000;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  text-align: left;
+  transition: all 0.15s ease-in-out;
 }
 
-.franchise-form input[type='file'] {
-  padding: 24px;
-  border: 1px dashed #ccc;
+.franchise-form textarea {
+  height: 288px;
+  resize: vertical;
 }
 
+/* name: first / last with sub-labels below */
 .franchise-form .franchise-form-name-parts {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 2%;
 }
 
 .franchise-form .franchise-form-sublabel {
-  font-size: 0.75em;
+  display: block;
+  margin: 0 0 5px;
+  padding: 5px 0 0;
+  color: #000;
+  font-size: 12.195px;
+  line-height: 17.6827px;
+}
+
+/* checkbox / radio groups: custom box drawn on the label */
+.franchise-form .franchise-form-checkbox,
+.franchise-form .franchise-form-radio {
+  padding-bottom: 20px;
 }
 
 .franchise-form .franchise-form-choice {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  text-transform: uppercase;
+  position: relative;
+  margin: 10px 0 0;
+  line-height: 18px;
+  text-align: left;
 }
 
 .franchise-form .franchise-form-choice input {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 20px;
   height: 20px;
   margin: 0;
+  opacity: 0;
 }
 
+.franchise-form .franchise-form-choice label {
+  display: inline-block;
+  max-width: calc(100% - 32px);
+  margin: 0 0 0 2px;
+  padding: 0 16px 0 0;
+  font-size: 16px;
+  line-height: 22px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.franchise-form .franchise-form-choice label::before {
+  content: '';
+  display: inline-block;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  padding: 2px;
+  border: 1px solid #bbb;
+  background: #fff;
+  color: #3a3a3a;
+  font-weight: 700;
+  font-size: 14.3846px;
+  line-height: 14px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.franchise-form .franchise-form-radio label::before {
+  border-radius: 50px;
+}
+
+.franchise-form .franchise-form-checkbox input:checked + label::before {
+  content: '\2714';
+  padding-top: 0;
+}
+
+.franchise-form .franchise-form-radio input:checked + label::before {
+  background: #3a3a3a;
+  box-shadow: inset 0 0 0 4px #fff;
+}
+
+/* source hides the native control; keep it focusable and show keyboard focus on the box */
+.franchise-form .franchise-form-choice input:focus-visible + label::before {
+  outline: 2px solid #101010;
+  outline-offset: 2px;
+}
+
+.franchise-form input:not([type='checkbox'], [type='radio'], [type='file']):focus,
+.franchise-form textarea:focus,
+.franchise-form select:focus {
+  border-color: #ccc;
+}
+
+/* file upload: dashed drop area with the gold select button */
+.franchise-form input[type='file'] {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 8px;
+  padding: 47px 32px;
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+  background-color: rgb(0 0 0 / 2%);
+  color: #000;
+  font-family: inherit;
+  font-size: 15px;
+  text-align: center;
+}
+
+.franchise-form input[type='file']:focus-visible {
+  outline: 5px auto rgb(16 16 16);
+}
+
+.franchise-form input[type='file']::file-selector-button {
+  margin-right: 12px;
+  padding: 6px 12px;
+  border: 1px solid #8e7850;
+  border-radius: 4px;
+  background-color: var(--brand-gold);
+  color: #000;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 19.2px;
+  cursor: pointer;
+}
+
+/* submit */
 .franchise-form .franchise-form-actions {
   grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-start;
+  margin: 6px 0 0;
+  padding: 16px 0;
 }
 
-.franchise-form .franchise-form-actions .button {
-  cursor: pointer;
+main .franchise-form button.button,
+main .franchise-form a.button:any-link {
+  display: block;
+  margin: 0 0 8px;
+  padding: 12px;
+  border: 1px solid #000;
+  border-radius: 0;
+  background: transparent;
+  color: #000;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: normal;
+  text-align: center;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+main .franchise-form button.button:hover,
+main .franchise-form button.button:focus-visible,
+main .franchise-form a.button:any-link:hover,
+main .franchise-form a.button:any-link:focus-visible {
+  border-color: var(--brand-gold);
+  background: transparent;
+  color: var(--brand-gold);
+  text-decoration: none;
 }
 
 .franchise-form .franchise-form-embed {
@@ -88,46 +249,124 @@
   border: 0;
 }
 
-@media (width >= 900px) {
-  .franchise-form {
-    padding: 64px;
-  }
-
+/* source Gravity Forms grid: half-width fields and name parts pair up above 640px */
+@media (width >= 641px) {
   .franchise-form .franchise-form-form {
-    grid-template-columns: 1fr 1fr;
-    column-gap: 16px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .franchise-form .franchise-form-field {
     grid-column: 1 / -1;
   }
 
-  /* choice groups pair up side by side */
   .franchise-form .franchise-form-checkbox,
   .franchise-form .franchise-form-radio {
     grid-column: auto;
   }
 
   .franchise-form .franchise-form-name-parts {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  /* panel: single column, stacked name parts */
-  .franchise-form.panel .franchise-form-form {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-
-  .franchise-form.panel .franchise-form-checkbox,
-  .franchise-form.panel .franchise-form-radio {
-    grid-column: 1 / -1;
-  }
-
-  .franchise-form.panel .franchise-form-name-parts {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
+/* source type scale steps down to 15px above 992px */
+@media (width >= 993px) {
+  .franchise-form .franchise-form-label {
+    font-size: 15px;
+    line-height: 29px;
+  }
+
+  .franchise-form input:not([type='checkbox'], [type='radio'], [type='file']),
+  .franchise-form textarea,
+  .franchise-form select {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+
+  .franchise-form .franchise-form-choice label {
+    font-size: 15px;
+    line-height: 18px;
+  }
+}
+
+/* ---------- panel look ---------- */
 .franchise-form.panel {
-  padding: 24px;
+  max-width: 964px;
+  background-color: var(--brand-warm-beige);
+}
+
+.franchise-form.panel .franchise-form-label,
+.franchise-form.panel legend.franchise-form-label {
+  margin-bottom: 0;
+  font-size: 15px;
+  line-height: 15px;
+}
+
+.franchise-form.panel input:not([type='checkbox'], [type='radio'], [type='file']),
+.franchise-form.panel textarea,
+.franchise-form.panel select {
+  margin: 10px 0 5px;
+  font-size: 15px;
+  line-height: 15px;
+  text-transform: uppercase;
+}
+
+.franchise-form.panel .franchise-form-checkbox,
+.franchise-form.panel .franchise-form-radio {
+  grid-column: 1 / -1;
+  padding-bottom: 10px;
+}
+
+.franchise-form.panel .franchise-form-choice {
+  min-height: 19px;
+}
+
+.franchise-form.panel .franchise-form-choice input {
+  width: 15px;
+  height: 15px;
+}
+
+.franchise-form.panel .franchise-form-choice label {
+  margin-left: 4px;
+  font-size: 15px;
+  line-height: 15px;
+}
+
+.franchise-form.panel .franchise-form-choice input + label::before {
+  width: 15px;
+  height: 15px;
+  font-size: 10.5385px;
+  line-height: 9px;
+}
+
+.franchise-form.panel input:not([type='checkbox'], [type='radio'], [type='file']):focus,
+.franchise-form.panel textarea:focus,
+.franchise-form.panel select:focus {
+  border-color: #bbb;
+}
+
+main .franchise-form.panel button.button,
+main .franchise-form.panel a.button:any-link {
+  border: 0 solid #8e7850;
+  border-radius: 4px;
+  background: #000;
+  color: #fff;
+}
+
+main .franchise-form.panel button.button:hover,
+main .franchise-form.panel button.button:focus-visible,
+main .franchise-form.panel a.button:any-link:hover,
+main .franchise-form.panel a.button:any-link:focus-visible {
+  background: var(--brand-gold);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .franchise-form input,
+  .franchise-form textarea,
+  .franchise-form select,
+  main .franchise-form button.button,
+  main .franchise-form a.button:any-link {
+    transition: none;
+  }
 }

@@ -1,8 +1,28 @@
+/* stylelint-disable no-descending-specificity -- editor twins (.prosemirror-editor) raise specificity */
+
+/* columns-media: two cells per row, media (picture/video) or text, either order.
+   Values from the source capture (thescoutguide.com/advertise, "We Believe" row). */
+
+/* text-only rows span the source's 1354px content width with 20px cell insets */
+main > .section > .columns-media-wrapper:not(:has(.columns-media-media)) {
+  max-width: 1354px;
+  padding: 0;
+}
+
+.columns-media {
+  color: var(--brand-black);
+}
+
 .columns-media .columns-media-row {
   display: flex;
   flex-direction: column;
 }
 
+.columns-media .columns-media-row:not(:has(.columns-media-media)) {
+  gap: 56px;
+}
+
+/* media cell */
 .columns-media .columns-media-media {
   line-height: 0;
 }
@@ -13,19 +33,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-
-.columns-media .columns-media-content {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 48px 32px;
-  text-align: center;
-}
-
-.columns-media .columns-media-content > :first-child {
-  margin-top: 0;
 }
 
 .columns-media .columns-media-video {
@@ -46,6 +53,148 @@
   line-height: 1.5;
 }
 
+/* text cell */
+.columns-media .columns-media-content {
+  padding: 0 20px;
+  text-align: start;
+}
+
+.columns-media .columns-media-row:has(.columns-media-media) .columns-media-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 32px;
+  text-align: center;
+}
+
+.columns-media .columns-media-row:not(:has(.columns-media-media)) .columns-media-content:last-child {
+  padding-bottom: 18px;
+}
+
+.columns-media .columns-media-content h2 {
+  margin: 20px 0 21px;
+  color: var(--brand-charcoal);
+  font-family: var(--heading-font-family);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 42px;
+  text-transform: uppercase;
+}
+
+.columns-media .columns-media-content h3 {
+  margin: 5px 0 10px;
+  color: var(--brand-charcoal);
+  font-family: var(--heading-font-family);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+  text-transform: uppercase;
+}
+
+.columns-media .columns-media-content p {
+  margin: 0 0 10px;
+  font-family: var(--body-font-family);
+  font-size: 15px;
+  line-height: 21.75px;
+}
+
+/* intro column (with the h2) uses the smaller mobile body size */
+.columns-media .columns-media-content:has(h2) p {
+  font-size: 14px;
+  line-height: 20.3px;
+}
+
+/* item column (h3 items): descriptions pad their bottom instead of a margin */
+.columns-media .columns-media-content:has(h3):not(:has(h2)) p {
+  margin: 0;
+  padding-bottom: 10px;
+}
+
+/* eyebrow: the paragraph right before the h2, with a short rule above it */
+.columns-media .columns-media-content p:has(+ h2),
+.columns-media .columns-media-content .prosemirror-editor:has(+ .prosemirror-editor h2) p {
+  position: relative;
+  margin-top: 60px;
+  letter-spacing: var(--brand-label-letter-spacing);
+  text-transform: uppercase;
+}
+
+.columns-media .columns-media-content p:has(+ h2)::before,
+.columns-media .columns-media-content .prosemirror-editor:has(+ .prosemirror-editor h2) p::before {
+  content: "";
+  position: absolute;
+  top: -19px;
+  left: 0;
+  width: 34px;
+  height: 1px;
+  background-color: var(--brand-black);
+}
+
+/* numbered item marker: the paragraph right before each h3 */
+.columns-media .columns-media-content:has(h3):not(:has(h2)) p:has(+ h3),
+.columns-media .columns-media-content .prosemirror-editor:has(+ .prosemirror-editor h3) p {
+  position: relative;
+  margin: 0;
+  padding-bottom: 0;
+  font-family: var(--heading-font-family);
+  font-size: 40px;
+  line-height: 58px;
+}
+
+/* items after the first get a full-width divider above the number */
+.columns-media .columns-media-content:has(h3):not(:has(h2)) p:not(:first-child):has(+ h3),
+.columns-media .columns-media-content .prosemirror-editor:not(:first-child):has(+ .prosemirror-editor h3) p {
+  margin-top: 69px;
+}
+
+.columns-media .columns-media-content p:not(:first-child):has(+ h3)::before,
+.columns-media .columns-media-content .prosemirror-editor:not(:first-child):has(+ .prosemirror-editor h3) p::before {
+  content: "";
+  position: absolute;
+  top: -34px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--brand-black);
+}
+
+/* CTA: a paragraph holding only a link becomes an outlined button */
+.columns-media .columns-media-content p:has(> a:only-child):not(:has(picture)) {
+  margin: 28px 0 0;
+}
+
+main .columns-media .columns-media-content p:has(> a:only-child) a:any-link {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid var(--brand-black);
+  outline-width: 3px;
+  background-color: transparent;
+  color: var(--brand-black);
+  font-family: var(--body-font-family);
+
+  /* source link computes 16px, but its inner text span renders at 13px */
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19.2px;
+  letter-spacing: var(--brand-label-letter-spacing);
+  text-align: left;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: none;
+}
+
+main .columns-media .columns-media-content p:has(> a:only-child) a:any-link:hover {
+  outline-width: 0;
+  color: var(--brand-gold);
+  text-decoration: none;
+}
+
+main .columns-media .columns-media-content p:has(> a:only-child) a:any-link:focus-visible {
+  border-color: var(--brand-gold);
+  outline: 5px auto rgb(16 16 16);
+}
+
 @media (width >= 900px) {
   .columns-media .columns-media-row {
     flex-direction: row;
@@ -56,8 +205,55 @@
     flex: 1;
   }
 
+  .columns-media .columns-media-row:not(:has(.columns-media-media)) {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 0;
+  }
+
+  .columns-media .columns-media-row:not(:has(.columns-media-media)) .columns-media-content:last-child {
+    padding: 0 20px 20px 61px;
+  }
+
   .columns-media .columns-media-media .columns-media-video {
     height: 100%;
     min-height: 100%;
+  }
+
+  .columns-media .columns-media-content h2 {
+    margin-bottom: 26px;
+  }
+
+  .columns-media .columns-media-content h3 {
+    font-size: 22px;
+    line-height: 30.8px;
+  }
+
+  .columns-media .columns-media-content:has(h2) p {
+    font-size: 15px;
+    line-height: 21.75px;
+  }
+
+  .columns-media .columns-media-content p:has(+ h2),
+  .columns-media .columns-media-content .prosemirror-editor:has(+ .prosemirror-editor h2) p {
+    margin-top: 17px;
+  }
+
+  .columns-media .columns-media-content:has(h3):not(:has(h2)) p:not(:first-child):has(+ h3),
+  .columns-media .columns-media-content .prosemirror-editor:not(:first-child):has(+ .prosemirror-editor h3) p {
+    margin-top: 40px;
+  }
+
+  .columns-media .columns-media-content p:not(:first-child):has(+ h3)::before,
+  .columns-media .columns-media-content .prosemirror-editor:not(:first-child):has(+ .prosemirror-editor h3) p::before {
+    top: -20px;
+  }
+
+  .columns-media .columns-media-content p:has(> a:only-child):not(:has(picture)) {
+    margin-top: 31px;
+  }
+
+  main .columns-media .columns-media-content p:has(> a:only-child) a:any-link {
+    line-height: 18px;
   }
 }

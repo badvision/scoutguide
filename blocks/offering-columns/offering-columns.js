@@ -45,6 +45,8 @@ function buildFeature(li) {
   return details;
 }
 
+let groupCount = 0;
+
 /**
  * Offering Columns
  * Each row is one offering column: [image] | content. Content holds a
@@ -91,6 +93,13 @@ export default function decorate(block) {
       const features = document.createElement('div');
       features.className = 'offering-columns-features';
       [...ul.children].forEach((li) => features.append(buildFeature(li)));
+      // one accordion per column: first feature starts open, others close when one opens
+      groupCount += 1;
+      const groupName = `offering-columns-${groupCount}`;
+      features.querySelectorAll(':scope > details').forEach((details, i) => {
+        details.name = groupName;
+        if (i === 0) details.open = true;
+      });
       ul.replaceWith(features);
     });
 

@@ -15,6 +15,8 @@ Single block table. Content: background image | content (optional eyebrow, headi
 | Dark | `dark` |
 | Boxed Text Right | `boxed-text-right` |
 
+Without an option, a banner whose copy is longer than about 300 characters gets the `long-text` class from the block JS: a left-hand text column over the photo on desktop, plain text with the photo hidden on mobile. Short all-caps paragraphs (for example `PRINT BUILDS TRUST:`) get `hero-banner-label`; an `<hr>` in the copy renders as a half-width rule.
+
 ## Universal Editor fields
 
 N/A (Document Authoring project)

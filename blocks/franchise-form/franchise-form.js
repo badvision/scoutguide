@@ -89,7 +89,12 @@ function buildField(cells) {
   const rawLabel = cells[0].textContent.trim();
   let type = (cells[1]?.textContent.trim().toLowerCase() || 'text');
   if (!FIELD_TYPES.includes(type)) type = 'text';
-  const extra = cells[2]?.innerText ?? cells[2]?.textContent ?? '';
+  // options authored as paragraphs or list items: one per element (innerText is
+  // unreliable while the block is still hidden during decoration)
+  const optionEls = cells[2] ? [...cells[2].querySelectorAll('p, li')] : [];
+  const extra = optionEls.length
+    ? optionEls.map((el) => el.textContent.trim()).join('\n')
+    : (cells[2]?.textContent ?? '');
   const requiredFlag = cells[3]?.textContent.trim().toLowerCase() || '';
   const required = /required|\*/i.test(rawLabel) || ['yes', 'true', 'required', 'x'].includes(requiredFlag);
   const labelText = rawLabel.replace(/\(required\)|\*/gi, '').trim();
@@ -162,7 +167,8 @@ function loadEmbed(block, url, title) {
  * - action | URL: POST endpoint for native submission
  * - embed | URL: hosted form (Gravity Forms / HubSpot share link) that
  *   replaces the native form, loaded only when the visitor asks for it
- * - submit | label: submit button text
+ * - submit | label: submit button text (rendered on its own when no action
+ *   or embed is authored; submission is then held back)
  * - redirect | URL: thank-you page appended as a hidden field
  * - single cell with a link (after fields): fallback submit link
  * Option `panel`: compact single-column field set on a tinted panel.
@@ -235,6 +241,15 @@ export default function decorate(block) {
     fallbackLink.classList.add('button');
     if (config.submit) fallbackLink.textContent = config.submit;
     actions.append(fallbackLink);
+  } else if (config.submit) {
+    // no endpoint authored yet: keep the visible submit and native validation,
+    // but never send field values to the page URL
+    const submit = document.createElement('button');
+    submit.type = 'submit';
+    submit.className = 'button';
+    submit.textContent = config.submit;
+    actions.append(submit);
+    form.addEventListener('submit', (e) => e.preventDefault());
   }
   if (actions.children.length) form.append(actions);
 

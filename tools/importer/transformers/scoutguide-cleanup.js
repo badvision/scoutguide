@@ -198,8 +198,13 @@ export default function transform(hookName, element, payload) {
         || (w === '0' && h === '0');
     });
 
+    // Stray reCAPTCHA notices left behind by Gravity Forms.
+    safeQueryAll(root, 'a, p').forEach((el) => {
+      if (/recaptcha challenge expires/i.test(el.textContent || '')) el.remove();
+    });
+
     // wp-login links (user requirement): remove the link; drop an emptied list item.
-    safeQueryAll(root, 'a[href*="wp-login.php"]').forEach((a) => {
+    safeQueryAll(root, 'a[href*="wp-login.php"], a[href*="/wp-admin/"]').forEach((a) => {
       const li = a.parentElement && a.parentElement.tagName === 'LI' ? a.parentElement : null;
       a.remove();
       if (li && !li.textContent.trim() && !li.querySelector('img, picture, a')) li.remove();

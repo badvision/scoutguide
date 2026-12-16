@@ -32,6 +32,18 @@ export default function decorate(block) {
     prev.classList.add('hero-banner-eyebrow');
   }
 
+  // short all-caps paragraphs ("PRINT BUILDS TRUST:") are spaced labels
+  content.querySelectorAll('p:not(.hero-banner-eyebrow)').forEach((p) => {
+    const text = p.textContent.trim();
+    if (text && text.length < 60 && !/[a-z]/.test(text) && /[A-Z]/.test(text) && !p.querySelector('a, picture')) {
+      p.classList.add('hero-banner-label');
+    }
+  });
+
+  // a long text banner without an option reads as a text column over the photo
+  const isOption = ['dark', 'boxed-text-right'].some((c) => block.classList.contains(c));
+  if (!isOption && content.textContent.trim().length > 300) block.classList.add('long-text');
+
   media.querySelectorAll('picture > img').forEach((img) => {
     img.loading = 'eager';
     const url = new URL(img.src, window.location.href);

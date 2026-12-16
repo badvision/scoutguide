@@ -1,4 +1,5 @@
-.cards-boxed > ul {
+/* cards-boxed: default look -- linked image cards with heading */
+.cards-boxed ul:has(> .cards-boxed-card) {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -10,7 +11,7 @@
 .cards-boxed .cards-boxed-card {
   display: flex;
   flex-direction: column;
-  background-color: var(--light-color, #f5f4f2);
+  background-color: var(--light-color, #f7f3ef);
 }
 
 .cards-boxed .cards-boxed-card-image {
@@ -28,28 +29,119 @@
   text-align: center;
 }
 
-/* testimonial: bordered quote cards with an optional round portrait */
+.cards-boxed .cards-boxed-card-body h2,
+.cards-boxed .cards-boxed-card-body h3 {
+  font-size: var(--heading-font-size-l);
+}
+
+/* testimonial: white bordered quote boxes (source: UABB info-box modules) */
+
+/* source row is full width: edge to edge on mobile, 20px side padding on desktop */
+main .section > .cards-boxed-wrapper:has(.cards-boxed.testimonial) {
+  max-width: 1440px;
+  padding: 0;
+}
+
+.cards-boxed.testimonial {
+  color: rgb(0 0 0);
+}
+
+.cards-boxed.testimonial ul:has(> .cards-boxed-card) {
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
 .cards-boxed.testimonial .cards-boxed-card {
-  background-color: var(--background-color, #fff);
+  margin: 0 5%;
   border: 1px solid currentcolor;
-  padding: 32px 24px;
-  align-items: center;
-  justify-content: center;
+  border-radius: 0;
+  padding: 50px;
+  background-color: rgb(255 255 255);
+  text-align: center;
+}
+
+.cards-boxed.testimonial .cards-boxed-card-image {
+  margin-top: 5px;
 }
 
 .cards-boxed.testimonial .cards-boxed-card-image img {
-  width: 180px;
-  height: 180px;
-  aspect-ratio: 1;
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: auto;
   border-radius: 50%;
 }
 
+.cards-boxed.testimonial .cards-boxed-card-body {
+  padding: 0;
+}
+
+.cards-boxed.testimonial .cards-boxed-card-body h2,
+.cards-boxed.testimonial .cards-boxed-card-body h3 {
+  margin: 25px 0 0;
+  font-size: 20px;
+  font-weight: 400;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* source separator: 1px black rule, 50% width, 20px above and below */
+.cards-boxed.testimonial .cards-boxed-card-body h2::after,
+.cards-boxed.testimonial .cards-boxed-card-body h3::after {
+  content: "";
+  display: block;
+  width: 50%;
+  margin: 30px auto 20px; /* 20px separator margin + 10px title margin-bottom */
+  border-top: 1px solid rgb(0 0 0);
+}
+
+.cards-boxed.testimonial .cards-boxed-card-body p {
+  margin: 0 0 15px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.cards-boxed.testimonial .cards-boxed-card-body p.button-wrapper,
+.cards-boxed.testimonial .cards-boxed-card-body p:has(> a.button) {
+  margin: 20px 0 0;
+}
+
+main .cards-boxed.testimonial a.button:any-link {
+  border: 1px solid rgb(0 0 0);
+  border-radius: 1px;
+  padding: 12px 20px;
+  background-color: transparent;
+  color: rgb(0 0 0);
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+main .cards-boxed.testimonial a.button:any-link:hover,
+main .cards-boxed.testimonial a.button:any-link:focus-visible {
+  border-color: var(--brand-gold);
+  background-color: transparent;
+  color: var(--brand-gold);
+  text-decoration: none;
+}
+
 @media (width >= 900px) {
-  .cards-boxed > ul {
+  .cards-boxed ul:has(> .cards-boxed-card) {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .cards-boxed.testimonial > ul {
+  main .section > .cards-boxed-wrapper:has(.cards-boxed.testimonial) {
+    padding: 0 20px;
+  }
+
+  /* source columns: 3 equal columns, cards centred vertically, 2% side margins */
+  .cards-boxed.testimonial ul:has(> .cards-boxed-card) {
+    grid-template-columns: repeat(3, 1fr);
     align-items: center;
+  }
+
+  .cards-boxed.testimonial .cards-boxed-card {
+    margin: 0 2%;
   }
 }

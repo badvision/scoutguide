@@ -43,12 +43,22 @@ export default function decorate(block) {
   const main = document.createElement('div');
   main.className = 'accordion-faq-main';
   main.append(items);
-  if (footer.childNodes.length) main.append(footer);
+  if (footer.childNodes.length) {
+    footer.querySelectorAll('a[href]').forEach((a) => a.classList.add('accordion-faq-cta'));
+    main.append(footer);
+  }
 
   block.replaceChildren();
   if (intro.childNodes.length) block.append(intro);
   block.append(main);
   if (!block.classList.contains('intro-image-left') || !intro.childNodes.length) {
     block.classList.remove('intro-image-left');
+  } else {
+    // source FAQ opens the first question and keeps one question open at a time
+    const group = `accordion-faq-${[...document.querySelectorAll('.accordion-faq')].indexOf(block)}`;
+    [...items.children].forEach((details, i) => {
+      details.name = group;
+      if (i === 0) details.open = true;
+    });
   }
 }

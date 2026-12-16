@@ -1,7 +1,16 @@
+.columns-event-detail {
+  margin-bottom: 20px;
+  color: rgb(0 0 0);
+}
+
 .columns-event-detail .columns-event-detail-row {
   display: flex;
   flex-direction: column;
   gap: 32px;
+}
+
+.columns-event-detail .columns-event-detail-empty {
+  display: none;
 }
 
 .columns-event-detail .columns-event-detail-media {
@@ -13,7 +22,8 @@
   height: auto;
 }
 
-.columns-event-detail .columns-event-detail-content > :first-child {
+.columns-event-detail .columns-event-detail-content > :first-child,
+.columns-event-detail .columns-event-detail-content > .prosemirror-editor:first-child > :first-child {
   margin-top: 0;
 }
 
@@ -26,6 +36,60 @@
   height: auto;
 }
 
+/* button group: a cell made only of standalone links */
+.columns-event-detail .columns-event-detail-actions,
+.columns-event-detail .columns-event-detail-actions .prosemirror-editor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 10px;
+}
+
+/* mobile drops the side padding so the widest label fits the narrower section */
+.columns-event-detail .columns-event-detail-actions p {
+  margin: 0;
+  padding: 5px 0;
+}
+
+main .columns-event-detail .columns-event-detail-actions a:any-link:not(.button) {
+  display: block;
+  padding: 12px 24px;
+  border: 1px solid rgb(0 0 0);
+  border-radius: 0;
+  background-color: transparent;
+  color: rgb(0 0 0);
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 19.2px;
+  letter-spacing: normal;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  outline-width: 3px;
+}
+
+/* source link computes 16px, but its inner label renders at 13px with label tracking */
+main .columns-event-detail .columns-event-detail-actions .columns-event-detail-action-label {
+  font-size: 13px;
+  letter-spacing: var(--brand-label-letter-spacing);
+}
+
+main .columns-event-detail .columns-event-detail-actions a:any-link:not(.button):hover {
+  border-color: var(--brand-gold);
+  text-decoration: none;
+  outline-width: 0;
+}
+
+main .columns-event-detail .columns-event-detail-actions a:any-link:not(.button):focus-visible {
+  outline: 5px auto rgb(16 16 16);
+}
+
+main .columns-event-detail .columns-event-detail-actions a:any-link:not(.button):hover .columns-event-detail-action-label,
+main .columns-event-detail .columns-event-detail-actions a:any-link:not(.button):focus-visible .columns-event-detail-action-label {
+  color: var(--brand-gold);
+}
+
 /* light: poster-style media boxed on a pale panel */
 .columns-event-detail.light .columns-event-detail-content picture {
   display: block;
@@ -35,6 +99,10 @@
 }
 
 @media (width >= 900px) {
+  .columns-event-detail {
+    margin: 0 20px 20px;
+  }
+
   .columns-event-detail .columns-event-detail-row {
     flex-direction: row;
     align-items: flex-start;
@@ -42,5 +110,18 @@
 
   .columns-event-detail .columns-event-detail-row > div {
     flex: 1;
+  }
+
+  .columns-event-detail .columns-event-detail-actions,
+  .columns-event-detail .columns-event-detail-actions .prosemirror-editor {
+    column-gap: 0;
+  }
+
+  .columns-event-detail .columns-event-detail-actions p {
+    padding: 5px;
+  }
+
+  main .columns-event-detail .columns-event-detail-actions a:any-link:not(.button) {
+    line-height: 18px;
   }
 }
