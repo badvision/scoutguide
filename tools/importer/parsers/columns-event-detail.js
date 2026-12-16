@@ -217,15 +217,223 @@ function buildColumnRows(document, element) {
   return rows;
 }
 
+/* ---- event layout (The Events Calendar single event, Beaver Themer) ---- */
+
+const EVENT_MARKERS = '.tsg-event-when, .tsg-event-where, .tsg-event-series, .tribe-events-schedule';
+const FLOW_BLOCK_TAGS = /^(P|H[1-6]|UL|OL|BLOCKQUOTE|TABLE|PRE)$/;
+const FLOW_CONTAINER_TAGS = /^(DIV|SECTION|ARTICLE|FIGURE|FIGCAPTION|HEADER|FOOTER|MAIN|ASIDE|CENTER|DL|DD|DT)$/;
+const KEEP_ATTRS = { A: ['href'], IMG: ['src', 'alt'], TD: ['colspan', 'rowspan'], TH: ['colspan', 'rowspan'] };
+
+function isEventLayout(element) {
+  return !!(element.querySelector(EVENT_MARKERS) || element.closest('#tribe-events-content, .tribe-events-single'));
+}
+
+function isEmojiImage(img) {
+  const src = img.getAttribute('src') || '';
+  return img.classList.contains('emoji') || /s\.w\.org\/images\/core\/emoji/i.test(src);
+}
+
+function isEventJunkImage(img) {
+  const src = img.getAttribute('src') || '';
+  return isPlaceholderImage(img) || /tribe-loading|loading\.gif/i.test(src);
+}
+
+/** Emoji images become their text; loaders/placeholders are dropped. */
+function prepareEventImages(document, root) {
+  root.querySelectorAll('img').forEach((img) => {
+    if (isEmojiImage(img)) img.replaceWith(document.createTextNode(img.getAttribute('alt') || ''));
+    else if (isEventJunkImage(img)) img.remove();
+  });
+}
+
+/** Clean copy keeping only semantic attributes, absolute href/src. */
+function cleanClone(node) {
+  const copy = node.cloneNode(true);
+  const orig = [node, ...node.querySelectorAll('*')];
+  const copies = [copy, ...copy.querySelectorAll('*')];
+  copies.forEach((el, i) => {
+    const keep = KEEP_ATTRS[el.tagName] || [];
+    [...el.attributes].forEach((attr) => { if (!keep.includes(attr.name)) el.removeAttribute(attr.name); });
+    if (el.tagName === 'A' && orig[i].getAttribute('href')) el.setAttribute('href', linkHref(orig[i]));
+    if (el.tagName === 'IMG') el.setAttribute('src', orig[i].src || orig[i].getAttribute('src'));
+  });
+  return copy;
+}
+
+function hasFlowBlock(node) {
+  return !!node.querySelector('p, h1, h2, h3, h4, h5, h6, ul, ol, blockquote, table, pre, div, section, article, figure, figcaption');
+}
+
+function trimBreaks(p) {
+  const edge = (pick) => {
+    let n = pick();
+    while (n && ((n.nodeType === 3 && !n.textContent.trim()) || n.tagName === 'BR')) { n.remove(); n = pick(); }
+  };
+  edge(() => p.firstChild);
+  edge(() => p.lastChild);
+}
+
+/**
+ * Converts rich-text markup into flat block-level content: keeps p/headings/lists/tables,
+ * wraps loose inline runs (e.g. text inside <div>s) into <p>, standalone images get their own <p>.
+ */
+function normalizeFlow(document, root, out) {
+  let buf = null;
+  const flush = () => {
+    if (buf) {
+      trimBreaks(buf);
+      if (textOf(buf) || buf.querySelector('img')) out.push(buf);
+    }
+    buf = null;
+  };
+  const para = () => { if (!buf) buf = document.createElement('p'); return buf; };
+  [...root.childNodes].forEach((n) => {
+    if (n.nodeType === 3) {
+      if (n.textContent.trim() || buf) para().append(document.createTextNode(n.textContent));
+      return;
+    }
+    if (n.nodeType !== 1) return;
+    const tag = n.tagName;
+    if (tag === 'BR') { if (buf) buf.append(document.createElement('br')); return; }
+    if (tag === 'HR') { flush(); return; }
+    if (tag === 'IMG') {
+      flush();
+      const p = document.createElement('p');
+      p.append(makeImage(document, n));
+      out.push(p);
+      return;
+    }
+    if (FLOW_BLOCK_TAGS.test(tag)) {
+      flush();
+      if (!textOf(n) && !n.querySelector('img')) return;
+      if (tag === 'P' && hasFlowBlock(n)) { normalizeFlow(document, n, out); return; }
+      out.push(cleanClone(n));
+      return;
+    }
+    if (FLOW_CONTAINER_TAGS.test(tag) || hasFlowBlock(n)) {
+      flush();
+      normalizeFlow(document, n, out);
+      flush();
+      return;
+    }
+    para().append(cleanClone(n));
+  });
+  flush();
+}
+
+/** TSG event meta snippet (.tsg-event-where / -series / -organizer ...): label + values. */
+function eventMetaParagraph(document, meta) {
+  const p = document.createElement('p');
+  const title = meta.querySelector('[class$="__title"]');
+  if (title && textOf(title)) {
+    const strong = document.createElement('strong');
+    strong.textContent = textOf(title);
+    p.append(strong);
+  }
+  const parts = [...meta.children].filter((c) => c !== title && (textOf(c) || c.querySelector('img')));
+  parts.forEach((part, i) => {
+    if (i === 0) { if (p.childNodes.length) p.append(' '); } else p.append(document.createElement('br'));
+    if (part.tagName === 'A' && hasHref(part)) {
+      const a = document.createElement('a');
+      a.href = linkHref(part);
+      a.textContent = textOf(part);
+      p.append(a);
+    } else if (part.querySelector('a, img')) {
+      [...cleanClone(part).childNodes].forEach((c) => p.append(c));
+    } else {
+      p.append(textOf(part));
+    }
+  });
+  return textOf(p) ? p : null;
+}
+
+function headingFrom(document, module) {
+  const h = module.matches('h1, h2, h3, h4, h5, h6') ? module : module.querySelector('h1, h2, h3, h4, h5, h6');
+  const text = textOf(h || module);
+  if (!text) return null;
+  const out = document.createElement(h ? h.tagName.toLowerCase() : 'h1');
+  const link = (h || module).querySelector('a');
+  if (link && hasHref(link) && textOf(link) === text) {
+    const a = document.createElement('a');
+    a.href = linkHref(link);
+    a.textContent = text;
+    out.append(a);
+  } else {
+    out.textContent = text;
+  }
+  return out;
+}
+
+/**
+ * Event layout: one row, media (first real event photo) | details (title, date/time line,
+ * description, venue/organizer/series meta, ticket/website links), in source order.
+ */
+function buildEventRows(document, element) {
+  prepareEventImages(document, element);
+  const media = [];
+  const details = [];
+  let dateDone = false;
+  const modules = [...element.querySelectorAll('.fl-module')].filter((m) => !m.parentElement.closest('.fl-module'));
+  const roots = modules.length ? modules : [element];
+  roots.forEach((mod) => {
+    if (mod.matches('.fl-module-heading')) {
+      const h = headingFrom(document, mod);
+      if (h) details.push(h);
+      return;
+    }
+    if (mod.matches('.fl-module-photo')) {
+      mod.querySelectorAll('img').forEach((img) => {
+        const node = makeImage(document, img);
+        if (!media.length) media.push(node);
+        else { const p = document.createElement('p'); p.append(node); details.push(p); }
+      });
+      return;
+    }
+    if (mod.matches('.fl-module-button, .fl-module-button-group, .fl-module-uabb-button')) {
+      mod.querySelectorAll('a').forEach((a) => {
+        if (hasHref(a) && textOf(a)) details.push(makeLinkParagraph(document, linkHref(a), textOf(a)));
+      });
+      return;
+    }
+    const when = mod.querySelector('.tsg-event-when, .tribe-events-schedule');
+    if (when) {
+      const dt = when.querySelector('.tsg-event-when__datetime') || when;
+      if (textOf(dt) && !dateDone) {
+        const p = document.createElement('p');
+        p.textContent = textOf(dt);
+        details.push(p);
+        dateDone = true;
+      }
+      return;
+    }
+    const metas = [...mod.querySelectorAll('[class^="tsg-event-"], [class*=" tsg-event-"]')]
+      .filter((m) => !m.parentElement.closest('[class^="tsg-event-"], [class*=" tsg-event-"]'));
+    if (metas.length) {
+      metas.forEach((m) => { const p = eventMetaParagraph(document, m); if (p) details.push(p); });
+      return;
+    }
+    normalizeFlow(document, mod, details);
+  });
+  // no photo module: promote the first standalone description image to the media cell
+  if (!media.length) {
+    const idx = details.findIndex((n) => n.tagName === 'P' && n.querySelector('img') && !textOf(n));
+    if (idx >= 0) media.push(details.splice(idx, 1)[0].firstElementChild);
+  }
+  if (!media.length && !details.length) return [];
+  return [[media.length ? media : '', details.length ? details : '']];
+}
+
 /**
  * Parser for columns-event-detail.
  * Output: image | details (title heading, date/time, description, venue/links), one row per
  * column that holds both, else media/text columns side by side. Button groups become a
- * details cell with the links.
+ * details cell with the links. Event pages (The Events Calendar layout) get a single
+ * media | details row built by buildEventRows.
  */
 export default function parse(element, { document }) {
+  const eventLayout = isEventLayout(element);
   stripNoise(element);
-  const cells = buildColumnRows(document, element);
+  const cells = eventLayout ? buildEventRows(document, element) : buildColumnRows(document, element);
   if (!cells.length) { element.remove(); return; }
   const block = WebImporter.Blocks.createBlock(document, { name: 'columns-event-detail', cells });
   element.replaceWith(block);

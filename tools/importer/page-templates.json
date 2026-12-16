@@ -4215,7 +4215,485 @@
         "https://thescoutguide.com/wine-fine-dining-and-art-at-21c-lexington-lockbox/"
       ],
       "description": "Editorial post (single post, one Themer layout for every URL shape): title, byline, long default-content body with images, related-posts teaser grid",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "hero-banner",
+          "instances": [],
+          "pageInstances": {
+            "https://thescoutguide.com/7-things-our-evansville-editor-is-loving-right-now/": [
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div.wp-block-columns.are-vertically-aligned-center.is-layout-flex.wp-container-core-columns-is-layout-8f761849.wp-block-columns-is-layout-flex"
+            ],
+            "https://thescoutguide.com/williamsburg/editorial/on-the-market-october-2026-williamsburg-the-chesapeake-bay-real-estate/": [
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div.wp-block-columns.are-vertically-aligned-center.is-layout-flex.wp-container-core-columns-is-layout-8f761849.wp-block-columns-is-layout-flex"
+            ]
+          }
+        },
+        {
+          "name": "cards-teaser",
+          "instances": [
+            "#editorial-single-ymal"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/ann-arbor/editorial/the-best-home-resources-in-ann-arbor/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/charlottesville/editorial/june-commercial-real-estate-listings/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/fort-collins/editorial/2026-color-of-the-year-kitchen-and-bath-design-trends/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/fort-collins/editorial/comfort-will-cost-you-more-than-courage-ever-will/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/franchise/blog/are-you-really-ready-to-be-a-business-owner": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/franchise/blog/design-the-life-you-want": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/greenville/editorial/muse-shoe-studio-greenville-boutique/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/greenville/editorial/valentines-pop-up-at-hester-general-store/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/house-tour-designer-show-house-raleigh/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/huntsville/editorial/huntsville-community-foundation-melissa-thompson/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/jazz-on-the-porch-at-talon-winery/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/new-orleans/editorial/vrlxv5r15eo1b0eis90lfymaxo49si/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/northwest-arkansas/editorial/the-weekly-edit-12/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/northwest-arkansas/editorial/tsg-tips-wellness-and-tiny-habits/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/northwest-arkansas/editorial/uniting-for-jdrf-fighting-type-1-diabetes-northwest-arkansas/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/palm-beach/editorial/scouted-p-b-boys-club/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/phoenix-scottsdale/editorial/2025-phoenix-scottsdale-mothers-day-gift-guide/": [
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(5)",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(6)",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(7)",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(8)",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(9)",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(10)",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(11)",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(13)",
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/phoenix-scottsdale/editorial/meet-volume-3/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/qa-florence-browne/": [
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div",
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/spring-2025-color-trends/": [
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div.wp-block-group.alignfull.is-layout-flow.wp-block-group-is-layout-flow > div.wp-block-columns.is-layout-flex.wp-container-core-columns-is-layout-8f761849.wp-block-columns-is-layout-flex"
+            ],
+            "https://thescoutguide.com/tampa-st-petersburg/editorial/on-our-radar-august-10-2026/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/the-tsg-2020-mothers-day-gift-guide/": [
+              "#editorial-single-ymal"
+            ],
+            "https://thescoutguide.com/williamsburg/editorial/on-the-market-october-2026-williamsburg-the-chesapeake-bay-real-estate/": [
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(4) > div.wp-block-group.has-global-padding.is-layout-constrained.wp-block-group-is-layout-constrained > div.wp-block-columns.is-not-stacked-on-mobile.is-layout-flex.wp-container-core-columns-is-layout-8f761849.wp-block-columns-is-layout-flex",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(5) > div.wp-block-group.has-global-padding.is-layout-constrained.wp-block-group-is-layout-constrained > div.wp-block-columns.is-not-stacked-on-mobile.is-layout-flex.wp-container-core-columns-is-layout-8f761849.wp-block-columns-is-layout-flex",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(6) > div.wp-block-group.has-global-padding.is-layout-constrained.wp-block-group-is-layout-constrained > div.wp-block-columns.is-not-stacked-on-mobile.is-layout-flex.wp-container-core-columns-is-layout-8f761849.wp-block-columns-is-layout-flex"
+            ]
+          }
+        },
+        {
+          "name": "columns-event-detail",
+          "instances": [],
+          "pageInstances": {
+            "https://thescoutguide.com/phoenix-scottsdale/editorial/2025-phoenix-scottsdale-mothers-day-gift-guide/": [
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(4)",
+              "#editorial-singular > div > div > div > div > div > div > div > div > div.fl-module.fl-module-fl-post-content.fl-node-krho40d6c7sx.tsg-post-content > div > div:nth-child(12)"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "post",
+          "name": "post",
+          "selector": [
+            "#editorial-singular",
+            "#fl-main-content .fl-builder-content > .fl-row:nth-child(1)"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-banner",
+            "columns-event-detail",
+            "cards-teaser"
+          ],
+          "defaultContent": [
+            ".fl-module-heading",
+            ".fl-module-fl-post-info",
+            ".tsg-post-content",
+            ".fl-module-fl-post-content"
+          ]
+        },
+        {
+          "id": "post-more",
+          "name": "post-more",
+          "selector": [
+            "#fl-main-content .fl-builder-content > .fl-row:nth-child(2)"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-teaser"
+          ],
+          "defaultContent": [
+            ".fl-module-heading",
+            ".fl-module-rich-text"
+          ]
+        }
+      ],
+      "pageCleanup": {
+        "https://thescoutguide.com/7-things-our-evansville-editor-is-loving-right-now/": [
+          "#ebfd3924-ce43-448d-89af-3097bb4d4d2d",
+          "#da8f0121-6f08-4457-bfae-24b49bc9732e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/7-things-our-minneapolis-editor-is-loving-right-now/": [
+          "#\\34 d0605f1-f0a1-4702-8306-35832c479539",
+          "#a4e8be0d-f7f1-401a-89fe-99946e808893",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/a-king-street-gem-up-close-and-personal-with-rhett-outten-of-croghans-jewel-box/": [
+          "#\\39 9d2087b-8e37-4c42-a205-793ff402e50b",
+          "#\\36 469e7d2-f9c6-4722-b3b4-4205a06811ea",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/ann-arbor/editorial/the-best-home-resources-in-ann-arbor/": [
+          "#\\37 0ecad91-3bf7-4c50-9963-ebaf8d36a582",
+          "#b71c104f-b954-40fb-87fd-fc70bbe1a34e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/asheville/editorial/18-baubles-fit-for-royalty-2/": [
+          "#\\34 207d437-83df-4a6e-b85a-75734f61df9e",
+          "#aba69614-d932-406f-a499-264b86c3a797",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/aspen/editorial/national-flossing-day-new-volume-13-member-rivers-dentistry-tells-us-how-to-do-it/": [
+          "#\\39 49382a0-1f38-4a8a-b510-8594c5bdc384",
+          "#d02e9023-ce44-4ee7-b7e1-5fa2c9c87753",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/baton-rouge/editorial/best-local-businesses-in-baton-rouge-volume-10-wishlist-the-scout-guide-baton-rouge/": [
+          "#b9f74aab-b2fc-498d-a0b9-60c407f26921",
+          "#cbc86058-c284-4159-9454-e101334b41c5",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/central-arkansas/editorial/scouted-bridal-boutiques-you-should-know-about-2/": [
+          "#\\33 74deee2-c83a-414c-ac63-a9bc13273e93",
+          "#\\39 036886c-435e-41c3-ba1f-dbe13588884e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/charlotte-moss-elevate-everyday-with-florals/": [
+          "#\\35 94342b5-1a3f-4e48-acbe-b2eac6823ea4",
+          "#\\30 b3b53a1-59b9-48ea-ac6d-e83a1075193d",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/charlottesville/editorial/june-commercial-real-estate-listings/": [
+          "#\\39 d0f1123-d9f5-41d1-83bd-bb2297b2b901",
+          "#\\34 8e04a46-c860-49b5-8687-9070c050853f",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/charlottesville/editorial/october-scouted-events-in-charlottesville/": [
+          "#\\32 b1803e8-5a49-42ed-ba0c-ebeb3c60ccc0",
+          "#\\32 ef7e7b9-4211-41c5-bdc7-12c98fcf3c8f",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/christ-the-king-spring-fling-may-20/": [
+          "#f0af4f62-993f-43da-a031-d314f2b3f385",
+          "#\\30 2e03ebc-9f42-4b05-8634-1134d4275bb0",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/cincinnatinky/editorial/trihealth-cosmetic-surgery-rejuvenation-center-names-new-medical-director/": [
+          "#bcef0a16-04cb-4fc0-a6a0-e208939dfa26",
+          "#\\36 1a937de-112a-4548-ba66-9ff604ef565a",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/columbus/editorial/scout-is-out-explore-volume-8/": [
+          "#\\34 a663357-8761-40ae-a6f1-34532c060396",
+          "#b779a3c6-9380-4068-a2da-a45822c5d8fd",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/december-2018-calendar/": [
+          "#b8a25d81-fe85-4196-8d80-10070822cc60",
+          "#\\38 38a27b2-963a-41da-a56d-cd9d6559c0cd",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/discover-the-history-of-your-home/": [
+          "#f0fbd8f4-3a24-43f8-ad80-2136229cb746",
+          "#daa77ccf-ba08-4497-8ac9-3d470e02e5f3",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/everyday-jewelry-maintenance/": [
+          "#\\37 f33c3e5-0880-47e7-9257-7d0150949ce9",
+          "#\\32 ad13840-4592-40e8-b144-edb3591fc294",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/five-firsts-with-jennifer-mueller-editor-of-the-scout-guide-lexington/": [
+          "#b9d0ed52-2383-4649-8781-0d303c52503b",
+          "#d83e13b0-f803-4f2d-8dec-144fe42583f8",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-collins/editorial/2026-color-of-the-year-kitchen-and-bath-design-trends/": [
+          "#ad0808a4-0fb4-4a74-8e4e-1d229eded1b3",
+          "#\\32 b7d3755-df65-4062-8a44-52f1cc1909a5",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-collins/editorial/comfort-will-cost-you-more-than-courage-ever-will/": [
+          "#\\37 32e8fbe-b6f4-4570-b611-be3257ab9fbd",
+          "#e1c07eed-1581-46eb-a58c-1f42dcf2570a",
+          "body.wp-singular.post-template-default > div:nth-child(55) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/4-key-takeaways-from-the-scout-guides-women-who-lead-local-webinar": [
+          "#\\30 a859026-887d-4149-9674-224c0d30cd7b",
+          "#\\30 98467bf-2483-4fa6-813e-9d625b10aea4",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/are-you-really-ready-to-be-a-business-owner": [
+          "#d418e681-1b3e-466b-a5f6-242f224b4483",
+          "#c67c0f81-d8b4-4780-80e2-e967d7f89926",
+          "body.wp-singular.post-template-default > div:nth-child(54) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/balancing-business-ownership-family": [
+          "#\\31 aada303-8f02-4692-baea-a8e5cedd8514",
+          "#f43088ad-c48c-4ce3-a633-4d26dc74ee15",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/design-the-life-you-want": [
+          "#\\36 9bca0c8-5d5c-4611-b294-2624b08d1b6b",
+          "#\\33 6744c8f-5231-4100-8aa3-f68251da8465",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/founders-note-on-family-business-and-balance": [
+          "#d8f4f87f-ee54-4f1d-953a-2e6edfea4de4",
+          "#\\34 cd2687a-cfdc-43c3-b234-e86b3cad16f1",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/grow-your-small-business-fast-with-these-five-marketing-essentials": [
+          "#\\36 7dbfe66-a1c0-4d73-8fa5-f63e311b90ee",
+          "#a56ffdf8-f3fd-46a4-b687-fee0d4df72e1",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/introducing-the-scout-guide-webinar-series": [
+          "#fb693b51-5f35-4633-bfc0-047d2d2c84ba",
+          "#c22429d6-8a0c-4cc0-82c3-55592749b9bf",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/is-2025-your-year-to-become-an-entrepreneur-key-signs-youre-ready-for-franchise-ownership": [
+          "#\\36 105b27a-3a18-43a8-a2b9-f5eef339742a",
+          "#e61b4246-1aff-40b7-b79f-331b6a7e0ebc",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/principles-of-branding-2": [
+          "#\\37 495c71a-ee5e-497e-88ac-1a2a04a48016",
+          "#d00e15ac-6d36-4d83-92f9-0a8de5f94a5e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/franchise/blog/print-isnt-dead": [
+          "#e746b01a-5978-4efa-bf44-3bb93bae397a",
+          "#\\32 9dbb3f6-22f3-4a57-85c4-477507f5f554",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/greenville/editorial/muse-shoe-studio-greenville-boutique/": [
+          "#\\33 7482ce3-bf94-4858-9691-76500af5fd64",
+          "#\\36 1561bb4-40c1-44eb-887d-a2b4a7e6f12e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/greenville/editorial/valentines-pop-up-at-hester-general-store/": [
+          "#\\36 39ac8d4-b764-4bb2-b2ba-dab2cfc22780",
+          "#\\32 ceaf5ea-cb12-4c2b-9131-afd45ffcc332",
+          "body.wp-singular.post-template-default > div:nth-child(57) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/hattiesburg/editorial/plastic-surgery-an-inside-look-with-hattiesburg-clinic/": [
+          "#\\30 51863fd-0dd7-498b-8266-83f40ba87eb7",
+          "#\\34 307cb04-c90c-4988-870d-aaf1beae7ae8",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/home-fragrance-tips/": [
+          "#dd329e61-ece0-4964-aef5-32bcc14b0df6",
+          "#c0277e45-163e-4bbf-b169-86709b688f06",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/house-tour-designer-show-house-raleigh/": [
+          "#f6b0cc7a-bb39-4887-8382-e98ac27001cc",
+          "#\\34 83d1f75-d92a-4cb4-a96d-54ee9d1c4ea3",
+          "body.wp-singular.post-template-default > div:nth-child(54) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/huntsville/editorial/huntsville-community-foundation-melissa-thompson/": [
+          "#\\34 0c8c6fd-93ac-43d3-be4a-b44d0b1f8af6",
+          "#b6529ac8-dfd8-4539-a5f3-8d0e0ee8035e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/interiors-report-furniture-trends-youll-see-everywhere/": [
+          "#d3a88879-96be-4b52-9c82-a93a8d037f9c",
+          "#f3e23330-db46-4855-8bf1-f6d498c4eb8a",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/jackson-hole/editorial/scouted-businesses-upcoming-volume-9/": [
+          "#\\39 10fc7f3-bd61-4b1a-92c0-53de99e99a2b",
+          "#\\31 40a2095-0982-454c-a5c2-f78e1cde62ae",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/jazz-on-the-porch-at-talon-winery/": [
+          "#c4f267fb-f036-488a-a543-4713e7e4903a",
+          "#df93dc0c-74d5-413d-89f0-35ee190f71e0",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/luxury-vintage-pop-up-this-weekend/": [
+          "#a593c2b8-4ad3-4ef0-93f4-13a0c2cc8015",
+          "#\\39 c7344c2-15bd-41ee-8a75-16975a23fddd",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/meet-laurie-digiacomo-of-laurie-digiacomo-interiors/": [
+          "#e2b7b533-7ff9-4b9e-aae5-fd26c3af732e",
+          "#fdfac153-cabe-4ecc-b399-f382df988ff4",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/nanny-tips-jess-way/": [
+          "#\\32 96ce106-a41e-406b-9328-d0d782907da7",
+          "#c39bb810-8754-4e0e-b1d6-f08a91d607c8",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/nates-coffee-coming-to-the-melodeon/": [
+          "#db0ceeef-e985-4a88-82e6-c7dcfbfee6c7",
+          "#ee367f80-75c9-4fdd-a76c-b50eb8e36c55",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/new-orleans/editorial/vrlxv5r15eo1b0eis90lfymaxo49si/": [
+          "#f465c57f-a046-40c5-b29f-8798c714f165",
+          "#c9e29580-05a4-4eca-bd59-992c73107675",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/newport-beach/editorial/holiday-survival-guide-with-kelly-mccann-ma-lmft/": [
+          "#f2f6fe21-6687-4cdb-a8f3-725fdcbc2ee6",
+          "#\\35 8a08e98-b758-44bb-ba87-62f04b0125b8",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/northwest-arkansas/editorial/the-weekly-edit-12/": [
+          "#\\30 7b44acf-6b20-4c2e-a774-48cb5d3cc6db",
+          "#\\37 613587a-7408-43ca-a357-8d8db105d37b",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/northwest-arkansas/editorial/tsg-tips-wellness-and-tiny-habits/": [
+          "#ad7ee336-2f0b-4440-915e-859bf758c492",
+          "#\\38 42c617a-6b23-4969-94f5-b0e12b265eb2",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/northwest-arkansas/editorial/uniting-for-jdrf-fighting-type-1-diabetes-northwest-arkansas/": [
+          "#\\38 7800737-50d2-4eb2-afa1-3aad12c9b0f1",
+          "#\\31 4bc3d3b-9861-4a31-ad63-1a4a2464a632",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/on-the-market-philadelphia-amp-main-line-june-2022-real-estate-listings/": [
+          "#b4d487f8-034a-475d-bc72-fda13d70623f",
+          "#a030eea1-11fb-4626-88b7-80fb3a63cf62",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/palm-beach/editorial/scouted-p-b-boys-club/": [
+          "#\\39 37d770b-8878-45f4-823f-56487265f63f",
+          "#\\39 6dfa2d5-0207-4c42-abf9-a59827a41f74",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/editorial/2021-tsg-holiday-gift-guide-60-fun-and-functional-presents-that-are-perfect-for-filling-stockings-5/": [
+          "#\\38 44d3ebc-d767-4ca2-bc0c-a053e0b6c438",
+          "#\\30 e7475d9-307b-4418-a293-2050d67ea332",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/phoenix-scottsdale/editorial/2025-phoenix-scottsdale-mothers-day-gift-guide/": [
+          "#\\34 1742c8e-fd87-43ef-bbb6-c83e6861e69c",
+          "#\\38 daecea5-84f3-490f-a8a7-5c03102172bf",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/phoenix-scottsdale/editorial/meet-volume-3/": [
+          "#\\33 024f37c-115c-4a0e-a1b7-5b40480183fc",
+          "#\\36 48bc6ba-7270-4a02-9df6-eb620ac7fc3b",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/phoenix-scottsdale/editorial/scouted-art-galleries-in-the-west-that-you-should-know-about/": [
+          "#\\30 8491cfc-bd16-4c76-887c-4fc4f03451e4",
+          "#d972fa41-8859-446d-a0ea-451328067f70",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/qa-florence-browne/": [
+          "#e11c7085-1174-452e-9a9f-67f5cce089db",
+          "#\\39 4b4a43a-9e9e-4089-9bf0-ff8e27b8f5de",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/richmond/editorial/on-our-radar-richmonds-scouted-picks-essentials-for-the-week-of-7-10-25/": [
+          "#\\31 cd803ed-2826-43aa-804b-ed63136f5470",
+          "#\\36 af79090-d2b6-4e69-b175-cef9d8ddca9a",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/saint-louis/editorial/st-patricks-day-in-saint-louis/": [
+          "#\\31 6d8a920-3ff1-4e70-a4e2-10c5b14b4f47",
+          "#\\39 6d36c05-d236-46cd-bfd2-b174b17b23f2",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/scouted-staycations-to-book-for-spring/": [
+          "#\\35 a4c0991-234c-423e-be9a-f973ea64f1b6",
+          "#\\34 d1a1ec0-37b4-46a9-8145-e35601f67e4f",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/spring-2025-color-trends/": [
+          "#\\39 419fc92-ea5f-40e5-b18b-a7b03a53d31f",
+          "#\\35 7528ac2-8897-4166-8af1-60e3e665513d",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/tampa-st-petersburg/editorial/on-our-radar-august-10-2026/": [
+          "#d0f26214-c533-457c-a708-c69a8668d581",
+          "#\\33 eb3cfe2-d417-484d-bdb2-52bf17fd3534",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/the-scouted-calendar-august-2016/": [
+          "#\\32 68fe617-d2e2-4842-a56b-c0efcd0ccc6b",
+          "#b83254e3-c25c-4d6d-9e5a-c54add4705cc",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/the-tsg-2020-mothers-day-gift-guide/": [
+          "#fa2fc2bd-58e3-4447-b010-94e4788a7a57",
+          "#c185482b-5a68-48a0-8cfd-83b770d44386",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/williamsburg/editorial/on-the-market-october-2026-williamsburg-the-chesapeake-bay-real-estate/": [
+          "#\\32 c5897c8-09f0-4cd1-ad15-301a51e53c4d",
+          "#b7473edb-79c7-4ef2-9d27-b6b4fe8fff6a",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/wine-fine-dining-and-art-at-21c-lexington-lockbox/": [
+          "#f78be6a8-aed9-4945-bf9f-48ce6c73d685",
+          "#c4f132fb-3872-4e86-914e-f2568ddb433f",
+          "div.uabb-search-overlay"
+        ]
+      }
     },
     {
       "name": "event-detail",
@@ -4276,7 +4754,454 @@
         "https://thescoutguide.com/plano-frisco/events/shop-like-a-mother-sip-n-shop-at-barnhill-vineyards/"
       ],
       "description": "Single event (The Events Calendar, one Themer layout for /<market>/events/<slug>/ and /event/<slug>/): photo beside title, date, description and venue",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "columns-event-detail",
+          "instances": [
+            "#tribe-events-content .fl-col-group-nested.fl-node-jld769gwo2qu"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/asheville/events/provisions-mercantile-women-wine-makers/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/boise/events/idaho-america-pageants-gala/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/academy-of-the-holy-angels-second-annual-golf-outing/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/arizona-theatre-company-dial-m-for-murder/2024-09-22/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/be-medispa-sponsors-roller-derby/2025-06-07/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/dine-to-donate-at-distilled/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/frozen-tea-at-the-kentucky-castle/2025-11-09/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/hellow-kids-club-enjoy-a-night-out-kids-at-yellow-door-art-studio/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/holiday-open-house-collective-in-zelienople/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/isco-championship/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/loop-presents-farm-to-feast-tasting-with-carolyn-pascale/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/monica-rich-kosann-trunk-show-at-schiffmans-jewelers/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/pints-and-poses/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/sawmill-run-whiskey-dinner/": [
+              "#fl-main-content"
+            ],
+            "https://thescoutguide.com/event/sip-scout-shop/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/event/yoga-in-the-garden-at-phipps-conservatory/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/fort-collins/events/dating-safety-101-for-women-at-the-neighbor/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/fort-collins/events/ginger-and-bakers-teaching-kitchen-greek-night/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/fort-collins/events/live-music-with-billy-bower-at-sweet-heart-winery/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/fort-worth/events/amon-carter-museum-of-american-art-member-meet-greet/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/fort-worth/events/sip-select/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/fort-worth/events/the-backyard-unplugged-at-hotel-drover-mel-garsek/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/hunt-country/events/thomas-jefferson-birthday-celebration-hosted-by-oak-spring-garden-foundation/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/jackson-hole/events/grizzly-399-sculpture-unveiling/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/knoxville/events/dogwood-arts-emerging-makers-tent-3/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/knoxville/events/tennessee-theatre-knoxville-symphony-orchestra/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/knoxville/events/tennessee-theatre-scott-bradlees-postmodern-jukebox-magic-moonlight-tour/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/naples/events/new-years-celebration-at-the-ritz-carlton-naples-tiburon/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/northwest-arkansas/events/bistro-16-wine-dinner-experience-2025/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/park-city/events/make-your-own-drinking-chocolate-at-ritual-chocolate/": [
+              "#fl-main-content"
+            ],
+            "https://thescoutguide.com/park-city/events/new-years-eve-dinner-at-powder/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/park-city/events/park-city-brewing-st-pattys-bar-crawl/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/park-city/events/the-owl-bar-turns-30/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/park-city/events/valentines-day-at-hearth-and-hill/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ],
+            "https://thescoutguide.com/plano-frisco/events/justin-till-contry-rock-concert/": [
+              "#tribe-events-content > div > div > div > div > div > div > div.fl-col-group.fl-node-jld769gwo2qu.fl-col-group-nested"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "event",
+          "name": "event",
+          "selector": [
+            "#tribe-events-content",
+            "#fl-main-content .fl-builder-content > .fl-row:nth-child(1)"
+          ],
+          "style": null,
+          "blocks": [
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-heading",
+            ".fl-module-rich-text",
+            ".tribe-events-schedule",
+            ".tribe-events-single-event-description"
+          ]
+        },
+        {
+          "id": "event-more",
+          "name": "event-more",
+          "selector": [
+            "#fl-main-content .fl-builder-content > .fl-row:nth-child(2)"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            ".fl-module-heading",
+            ".fl-module-rich-text"
+          ]
+        }
+      ],
+      "pageCleanup": {
+        "https://thescoutguide.com/30a-destin/events/9th-annual-bloody-mary-festival/": [
+          "#\\39 bec8bff-0c8a-4f1f-8903-90d432a32341",
+          "#\\32 da01a7d-2873-4cce-95b8-02c6831da609",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/30a-destin/events/city-of-destin-christmas-tree-lighting-2026/": [
+          "#\\36 23dabdd-a953-4a7c-bc88-679605859643",
+          "#\\36 b3ffed8-2673-4953-8b76-d7021613442e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/asheville/events/provisions-mercantile-women-wine-makers/": [
+          "#\\36 f7be5d9-4d8a-4706-b6f7-144a930e3e8e",
+          "#\\30 fb94f05-27a7-48f5-a889-1a31948fab0a",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/asheville/events/sparked-with-love-moonshine-magnolias/": [
+          "#ff073109-f798-4313-a594-2d74d2027005",
+          "#\\33 e5165da-0d5f-49d5-8e65-4a2b6141db62",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/boise/events/idaho-america-pageants-gala/": [
+          "#d722787d-5e75-447d-ae18-e21a93cfe852",
+          "#\\32 44e41d8-c063-4681-a5eb-818e9cf82410",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(96) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/charleston/events/southern-living-illumination-charleston/": [
+          "#bcda1059-7dfa-456e-a157-542fa84c81e0",
+          "#\\30 4433a11-c86d-4458-8ecd-a2614f514e93",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/dallas/events/official-independence-day-celebration-at-klyde-warren-park/": [
+          "#ae832c5c-ef17-466b-b902-ffc614251d32",
+          "#\\32 3a9818a-7ff8-4f6b-874d-3fc328242cee",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/academy-of-the-holy-angels-second-annual-golf-outing/": [
+          "#b3c0f449-46f2-491f-a885-383f251f094c",
+          "#d9d7c68c-aec5-42c9-aa20-bed4e6aa6527",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/arizona-theatre-company-dial-m-for-murder/2024-09-22/": [
+          "#e9fa12f3-db25-4b32-8206-3ca5badfdbd2",
+          "#d835b26c-e850-4236-a9fe-c7b9c01008f6",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(93) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/be-medispa-sponsors-roller-derby/2025-06-07/": [
+          "#dc26a711-bd7b-4eab-8956-d538743edf8c",
+          "#\\30 ddc155d-96b6-43a0-a2e8-50cd358a56c7",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/derby-day-izakaya-at-bourbon-barrell-foods/": [
+          "#\\37 f707e2e-900a-4f4b-89d8-1822e974d67d",
+          "#a9fa80f5-a714-400e-b36b-8506bc1c2033",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/dine-to-donate-at-distilled/": [
+          "#\\33 209d72f-f2ca-422a-bd7e-4ab59a547f20",
+          "#\\37 45fc93f-edfa-40c1-a88b-25e74967f70c",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(93) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/film-screening-george-dureau-new-orleans-artist/": [
+          "#\\35 3e806c9-01c7-472e-afdc-473b5d3433d9",
+          "#\\33 f1fbc17-a87d-4995-8e8c-c18eed0935df",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/fletcher-pilates-ron-and-romana-retreat-2025/": [
+          "#\\32 cec44a5-a93c-4560-969c-172e286074ed",
+          "#\\30 93d47cb-ac35-48bf-932c-715d8905c67b",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/frozen-tea-at-the-kentucky-castle/2025-11-09/": [
+          "#\\36 b39538c-407d-4fe9-91ab-39530e28707a",
+          "#\\34 54c1dd7-5b67-47f8-bad7-6784355e12c8",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(93) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/hellow-kids-club-enjoy-a-night-out-kids-at-yellow-door-art-studio/": [
+          "#edfc8707-d319-4b0d-898d-8621f6b63635",
+          "#\\31 eed76a6-a995-41b6-a8b1-400c1c975e06",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/holiday-open-house-collective-in-zelienople/": [
+          "#c1f9054a-9c08-416b-9747-ab4564cbb5ce",
+          "#f40a666a-e179-471e-831a-509f20e0f78a",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/isco-championship/": [
+          "#\\33 096bdbf-7d76-4d4c-a0d7-c7ac215a2026",
+          "#\\36 29aae31-85f4-4bf6-8164-fabdb264e15b",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(93) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/loop-presents-farm-to-feast-tasting-with-carolyn-pascale/": [
+          "#aa85dc45-a391-4a38-b801-0300e0962999",
+          "#\\30 b0aaa7a-1d2e-4d15-bbc2-62ff8d8588ac",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/monica-rich-kosann-trunk-show-at-schiffmans-jewelers/": [
+          "#\\34 bf1326c-81df-4513-a862-506b77f65136",
+          "#d641c470-5ddf-498f-a94c-1ec88935183e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/oro-valley-spring-festival-of-the-arts/": [
+          "#\\35 5e29259-b314-4a38-8e59-76882f5d29ea",
+          "#c5b7ac9d-cc3c-4a66-b887-b5b401543083",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/pints-and-poses/": [
+          "#\\39 db07bbe-5e20-43d6-b243-f2686b1e838c",
+          "#\\39 9655148-33c9-48c1-9c27-1a9237576b92",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/sawmill-run-whiskey-dinner/": [
+          "#\\36 e3667ef-3efd-43d6-bf5d-cf475dcea088",
+          "#f27bd070-3a67-45c5-8f8a-a7056aa0a694",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/sip-scout-shop/": [
+          "#\\35 6d47334-9ffb-44ea-b9db-b5a0e978ab07",
+          "#\\32 0a8542d-8230-46e7-ba46-88a3aac2db45",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(93) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/the-legends-series-at-kentucky-derby-museum/": [
+          "#f8ca1d94-884a-4d6d-b2e3-580517e6b7c6",
+          "#\\31 77c7f8c-9553-4f8e-b79b-f673d7d64536",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/tucson-festival-of-books-2/": [
+          "#\\39 887bfcf-5df9-4c32-896d-bf541da03912",
+          "#\\37 df0ad68-df82-4ada-bbb8-916f0e94c5a3",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/event/yoga-in-the-garden-at-phipps-conservatory/": [
+          "#\\30 d2ee015-b983-4532-9985-d3ff16fe56a7",
+          "#\\32 cdf21a2-2e8d-4397-9515-c8ec6f137096",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-collins/events/dating-safety-101-for-women-at-the-neighbor/": [
+          "#\\31 6d0f206-b8bb-4bfc-b1d2-6ec19e0de3df",
+          "#\\38 a5a60ab-3d9c-45c4-8069-6ec28bd794d5",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-collins/events/ginger-and-bakers-teaching-kitchen-greek-night/": [
+          "#\\31 8ad9025-f5dd-4fcb-993c-22b48ab41896",
+          "#\\32 6673677-c838-4094-bb5c-3da810cbd095",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-collins/events/live-music-with-billy-bower-at-sweet-heart-winery/": [
+          "#\\33 c3d59ca-417e-4bb5-bb8f-e76ca7930e8e",
+          "#\\38 b57519c-58b7-46a6-95ce-70b7a26daf28",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(94) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-collins/events/the-ranch-holiday-festival/": [
+          "#\\37 6e7171b-8618-43c1-82d9-c82557783015",
+          "#\\38 7c138bd-afc0-4d89-8c7d-9d00b915ea33",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-collins/events/wine-dancing-at-sweetheart-winery-2/": [
+          "#\\38 5f5466d-589c-4ee9-ac6d-249243ad6b5e",
+          "#\\35 8da729f-e2d9-461b-ad55-42396b6d502c",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-worth/events/amon-carter-museum-of-american-art-member-meet-greet/": [
+          "#\\36 1f29ba1-e18a-4f68-b6a7-976c65a18a13",
+          "#\\34 7aa9f53-87f7-4995-ae86-fd81436b9579",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-worth/events/derby-day-at-clay-pigeon/": [
+          "#\\32 ecfbdc5-cd24-4799-8fb3-b71d4efcb748",
+          "#\\32 420f887-9a9c-4a3c-b6ce-09742e4d5a28",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-worth/events/sip-select/": [
+          "#e961eb13-950f-41de-8779-92210f67cad1",
+          "#\\32 636d587-6c2c-4c86-8f4f-07c01395fdfb",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(94) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/fort-worth/events/the-backyard-unplugged-at-hotel-drover-mel-garsek/": [
+          "#\\37 3246805-d2d4-4f9e-b271-d24b4ac393e0",
+          "#\\38 af9037a-d440-4106-bf9b-fbcfca4aacaa",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(94) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/hunt-country/events/thomas-jefferson-birthday-celebration-hosted-by-oak-spring-garden-foundation/": [
+          "#\\37 8dd2d90-c337-4b56-af46-54c98a855da2",
+          "#\\32 5edd9da-4964-412a-acb6-4e8197a98a7e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/huntsville/events/scout-is-out-vol-6/": [
+          "#\\31 afd08fd-a39d-4d11-b818-d894a904e1e1",
+          "#\\34 448d0f7-ae1e-4821-9f74-48d9471daca0",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/jackson-hole/events/grizzly-399-sculpture-unveiling/": [
+          "#\\34 793230c-22ba-4b50-84bc-a5404afab95c",
+          "#\\31 53515a6-8d0f-43d2-8f91-bead55a53290",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/knoxville/events/dogwood-arts-emerging-makers-tent-3/": [
+          "#\\32 f4e8b9b-afbb-4a45-8c11-2efb96d796b7",
+          "#\\37 9cca76f-ef35-4984-a4c8-0d6bc20b0f83",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(95) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/knoxville/events/tennessee-theatre-knoxville-symphony-orchestra/": [
+          "#bbd0d436-e6b4-4f02-ae15-db4de4ad7d7d",
+          "#f9aab831-4dd9-4737-a993-bb5a668ed677",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(94) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/knoxville/events/tennessee-theatre-scott-bradlees-postmodern-jukebox-magic-moonlight-tour/": [
+          "#d2367699-2f23-469b-8592-75d880f29114",
+          "#\\34 07b9de9-4fae-45e8-8760-8de256755335",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(94) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/naples/events/new-years-celebration-at-the-ritz-carlton-naples-tiburon/": [
+          "#de4f201b-9a8d-49dd-be4f-bcf2bf13a2c0",
+          "#\\30 575f974-8b3c-4ac8-8135-99a5266017b9",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/northwest-arkansas/events/bistro-16-wine-dinner-experience-2025/": [
+          "#d4ffe0a5-3c58-4e63-b582-0c90143208dc",
+          "#a6d3e6d5-c49f-4cf8-9895-9afce5a27502",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/orlando/events/succulent-pumpkin-centerpiece-workshop/": [
+          "#\\34 9e5f654-54d6-451f-84a0-36984fb9e81a",
+          "#de0c7913-07ff-464b-85ed-f93d6b2e3606",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/events/kamas-winterfest-2025/": [
+          "#fb187d28-43c9-496c-917c-f9a9261d4012",
+          "#\\32 a6ea43a-251b-41e8-af81-8d8d3bb4359b",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/events/make-your-own-drinking-chocolate-at-ritual-chocolate/": [
+          "#\\35 5e2184e-4499-4d3d-82b9-d296399413af",
+          "#\\32 a8ae599-a996-42c5-9198-aabf9e6637ae",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(94) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/events/new-years-eve-dinner-at-powder/": [
+          "#\\38 49e9ef1-bdfa-46c7-880b-fa492ca74e33",
+          "#\\34 e63e81b-942d-4fa9-8861-3e670ab3127f",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/events/park-city-brewing-st-pattys-bar-crawl/": [
+          "#\\36 ef62ee7-564d-4ab4-8bd4-f7c4a836a7a6",
+          "#ab7187f3-6557-4ebe-9caa-9bd4e8632a47",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/events/the-owl-bar-turns-30/": [
+          "#\\31 2538d8c-5d3c-432e-9f9b-5d08d0d6a3a9",
+          "#\\34 78a76b1-e106-4a77-8bfc-b401a9af4e77",
+          "body.wp-singular.tribe_events-template-default > div:nth-child(96) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/events/valentines-day-at-hearth-and-hill/": [
+          "#d556ac55-7af7-4998-81cd-371100df5660",
+          "#f799314c-200e-44c6-967a-463321d4d1a5",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/plano-frisco/events/justin-till-contry-rock-concert/": [
+          "#\\38 cc7b4fe-928f-483d-a9f0-0f520bd8ef85",
+          "#ac57b05f-20f4-449a-8e20-504bf609f528",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/plano-frisco/events/mckinney-st-patricks-day-beer-walk/": [
+          "#\\32 72b68b7-c764-447c-b0ad-781daecce304",
+          "#d807e328-93b1-4a89-b367-77a51552fcaf",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/plano-frisco/events/shop-like-a-mother-sip-n-shop-at-barnhill-vineyards/": [
+          "#\\35 4152721-8fed-4df8-add3-d3f89869b7aa",
+          "#\\34 67d1b1a-a4e0-492e-855a-7583d0bfc048",
+          "div.uabb-search-overlay"
+        ]
+      }
     },
     {
       "name": "event-series",
@@ -4287,7 +5212,984 @@
         "https://thescoutguide.com/park-city/events/taste-of-montage-at-montage-deer-valley/"
       ],
       "description": "Recurring event series page (The Events Calendar series): series details and the list of its occurrences",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "events-calendar",
+          "instances": [],
+          "pageInstances": {
+            "https://thescoutguide.com/charleston/events/popup-bagels-at-the-dunlin/": [
+              "#fl-post-353287 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-header__messages.tribe-events-c-messages.tribe-common-b2.tribe-events-header__messages--mobile",
+              "#fl-post-353287 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-header__events-bar.tribe-events-c-events-bar",
+              "#fl-post-353287 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-c-top-bar.tribe-events-header__top-bar"
+            ],
+            "https://thescoutguide.com/charlottesville/events/charlottesville-chamber-music-festival/": [
+              "#fl-post-171051 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-header__messages.tribe-events-c-messages.tribe-common-b2.tribe-events-header__messages--mobile",
+              "#fl-post-171051 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-header__events-bar.tribe-events-c-events-bar",
+              "#fl-post-171051 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-c-top-bar.tribe-events-header__top-bar"
+            ],
+            "https://thescoutguide.com/hunt-country/events/golden-hour-at-barrel-oak/": [
+              "#fl-post-333677 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-header__events-bar.tribe-events-c-events-bar > div > div > button",
+              "#fl-post-333677 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-c-top-bar.tribe-events-header__top-bar"
+            ],
+            "https://thescoutguide.com/park-city/events/taste-of-montage-at-montage-deer-valley/": [
+              "#fl-post-231626 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-header__messages.tribe-events-c-messages.tribe-common-b2.tribe-events-header__messages--mobile",
+              "#fl-post-231626 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-header__events-bar.tribe-events-c-events-bar",
+              "#fl-post-231626 > div.fl-post-content.clearfix > div > section > header > div.tribe-events-c-top-bar.tribe-events-header__top-bar"
+            ]
+          }
+        },
+        {
+          "name": "category-nav",
+          "instances": [],
+          "pageInstances": {
+            "https://thescoutguide.com/charleston/events/popup-bagels-at-the-dunlin/": [
+              "#fl-post-353287 > div.fl-post-content.clearfix > div > section > nav"
+            ],
+            "https://thescoutguide.com/charlottesville/events/charlottesville-chamber-music-festival/": [
+              "#fl-post-171051 > div.fl-post-content.clearfix > div > section > nav"
+            ],
+            "https://thescoutguide.com/hunt-country/events/golden-hour-at-barrel-oak/": [
+              "#fl-post-333677 > div.fl-post-content.clearfix > div > section > nav"
+            ],
+            "https://thescoutguide.com/park-city/events/taste-of-montage-at-montage-deer-valley/": [
+              "#fl-post-231626 > div.fl-post-content.clearfix > div > section > nav"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "row-1",
+          "name": "row-1",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(1)",
+            "#fl-main-content"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-2",
+          "name": "row-2",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(2)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-3",
+          "name": "row-3",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(3)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-4",
+          "name": "row-4",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(4)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-5",
+          "name": "row-5",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(5)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-6",
+          "name": "row-6",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(6)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-7",
+          "name": "row-7",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(7)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-8",
+          "name": "row-8",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(8)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-9",
+          "name": "row-9",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(9)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-10",
+          "name": "row-10",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(10)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-11",
+          "name": "row-11",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(11)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-12",
+          "name": "row-12",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(12)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-13",
+          "name": "row-13",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(13)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-14",
+          "name": "row-14",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(14)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-15",
+          "name": "row-15",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(15)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-16",
+          "name": "row-16",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(16)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-17",
+          "name": "row-17",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(17)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-18",
+          "name": "row-18",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(18)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-19",
+          "name": "row-19",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(19)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-20",
+          "name": "row-20",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(20)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-21",
+          "name": "row-21",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(21)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-22",
+          "name": "row-22",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(22)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-23",
+          "name": "row-23",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(23)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-24",
+          "name": "row-24",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(24)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-25",
+          "name": "row-25",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(25)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-26",
+          "name": "row-26",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(26)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-27",
+          "name": "row-27",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(27)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-28",
+          "name": "row-28",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(28)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-29",
+          "name": "row-29",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(29)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-30",
+          "name": "row-30",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(30)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-31",
+          "name": "row-31",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(31)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-32",
+          "name": "row-32",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(32)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-33",
+          "name": "row-33",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(33)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-34",
+          "name": "row-34",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(34)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-35",
+          "name": "row-35",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(35)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-36",
+          "name": "row-36",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(36)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-37",
+          "name": "row-37",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(37)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-38",
+          "name": "row-38",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(38)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-39",
+          "name": "row-39",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(39)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-40",
+          "name": "row-40",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(40)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-41",
+          "name": "row-41",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(41)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-42",
+          "name": "row-42",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(42)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-43",
+          "name": "row-43",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(43)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-44",
+          "name": "row-44",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(44)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-45",
+          "name": "row-45",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(45)"
+          ],
+          "style": null,
+          "blocks": [
+            "events-calendar",
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        }
+      ],
+      "pageCleanup": {
+        "https://thescoutguide.com/charleston/events/popup-bagels-at-the-dunlin/": [
+          "#\\34 003e459-09c4-4470-b1ee-28dd6be6fcf4",
+          "#\\33 339b072-f032-4d49-a5ac-03cb4df877a8",
+          "body.wp-singular.tribe_event_series-template-default > div:nth-child(89) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/charlottesville/events/charlottesville-chamber-music-festival/": [
+          "#a9792c58-1b83-468c-bd39-9567f0fc18c8",
+          "#\\35 149b814-0247-4ea0-8980-cbc045bed0e8",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/hunt-country/events/golden-hour-at-barrel-oak/": [
+          "#\\31 1fd12bd-452c-4295-87b2-2e253aae385f",
+          "#\\31 5e01208-d9c1-45c4-8ad8-7e32734e05f7",
+          "body.wp-singular.tribe_event_series-template-default > div:nth-child(89) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/events/taste-of-montage-at-montage-deer-valley/": [
+          "#b31f74cd-992c-4892-b98f-dbd6876c5a98",
+          "#\\32 7fd3853-0ed0-4a21-8314-3c099cba272f",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ]
+      }
     },
     {
       "name": "directory-listing",

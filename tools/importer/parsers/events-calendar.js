@@ -1,6 +1,6 @@
 /* eslint-disable */
 /* global WebImporter */
-/* Parser: events-calendar (The Scout Guide, Beaver Builder source) */
+/* Parser: events-calendar (The Scout Guide, Beaver Builder / The Events Calendar source) */
 
 /* ---- shared Beaver Builder extraction helpers (The Scout Guide) ---- */
 
@@ -186,29 +186,64 @@ function imageFromUrl(document, url, alt) {
 
 /**
  * Parser for events-calendar.
- * Source: The Events Calendar (Tribe) list/widget views inside Beaver Builder modules.
- * Output rows: [intro] (single cell, optional) | date | title (link) | venue | image | description.
+ * Source: The Events Calendar (Tribe) views inside Beaver Builder / Themer layouts:
+ * list, summary, photo, day, month (incl. The Scout Guide's tsg-calendar month skin) and the
+ * events-list widget.
+ * Output rows: date | title (link) | venue | image | description.
  * Date cell format: "December 16, 2026 @ 6:00 PM - 8:30 PM" (year added from <time datetime>).
- * Any non-event markup the block was matched on (e.g. an accordion of FAQs) is kept as the
- * single-cell intro row so no content is lost.
+ *
+ * The catalog matches several fragments of one widget (messages, events bar, top bar, nav
+ * buttons). The first fragment of a widget builds ONE block from the widget's whole event list
+ * and replaces the widget; later fragments of the same widget are removed. Sub-elements claimed
+ * by another block (e.g. the pagination nav mapped to category-nav) are kept after the block.
+ *
+ * Outside a Tribe widget (e.g. the /franchise/ FAQ accordion the static-page catalog mapped to
+ * this block) the matched content is kept as a single-cell intro row so nothing is lost.
  */
+const WIDGET_SELECTOR = '.tribe-events-view, .tribe-common.tribe-events';
+const DONE_ATTR = 'data-excat-events-calendar';
+
+// Visible event items per Tribe view. Month view mobile duplicates
+// (.tribe-events-calendar-month-mobile-events) and repeated multiday bars are not listed.
 const EVENT_SELECTOR = [
   '.tribe-events-calendar-list__event-row',
-  '.tribe-events-widget-events-list__event-row',
-  '.tribe-events-calendar-day__event',
+  '.tribe-events-pro-summary__event',
   '.tribe-events-pro-photo__event',
-  '.tribe-common-g-row.tribe-events-calendar-list__event-row',
-  'article.type-tribe_events',
+  '.tribe-events-calendar-day__event',
+  '.tribe-events-widget-events-list__event-row',
+  'article.tribe-events-calendar-month__calendar-event',
+  'article.tribe-events-calendar-month__multiday-event--display',
 ].join(', ');
+const MOBILE_DUPLICATES = '.tribe-events-calendar-month-mobile-events, .tribe-events-calendar-month__multiday-event-hidden';
+
+function findEvents(root) {
+  let events = [...root.querySelectorAll(EVENT_SELECTOR)];
+  if (!events.length) {
+    // Unknown Tribe skin: fall back to event posts, skipping mobile duplicates.
+    events = [...root.querySelectorAll('article.type-tribe_events')]
+      .filter((ev) => !ev.closest(MOBILE_DUPLICATES));
+  }
+  return events.filter((ev) => !ev.parentElement.closest(EVENT_SELECTOR));
+}
 
 function eventDate(ev) {
-  const dt = ['.tribe-events-calendar-list__event-datetime-wrapper', '.tribe-events-calendar-list__event-datetime',
-    '.tribe-events-widget-events-list__event-datetime', '.tribe-events-schedule', '.tribe-event-date-start', 'time']
-    .map((sel) => ev.querySelector(sel)).find(Boolean);
-  let text = textOf(dt);
-  const time = (dt && dt.matches('time[datetime]') ? dt : dt?.querySelector('time[datetime]')) || ev.querySelector('time[datetime]');
+  const dt = [
+    '.tribe-events-calendar-list__event-datetime-wrapper', '.tribe-events-calendar-list__event-datetime',
+    '.tribe-events-pro-summary__event-datetime-wrapper', '.tribe-events-pro-photo__event-datetime',
+    '.tribe-events-calendar-day__event-datetime', '.tribe-events-widget-events-list__event-datetime',
+    '.tribe-events-calendar-month__calendar-event-tooltip-datetime time',
+    '.tribe-events-calendar-month__calendar-event-datetime', '.tribe-events-schedule',
+    'time[datetime] .tribe-event-date-start', 'time[datetime]',
+  ].map((sel) => ev.querySelector(sel)).find((n) => n && textOf(n));
+  let node = dt;
+  if (node && node.matches('.tribe-event-date-start')) node = node.closest('time');
+  let text = textOf(node);
+  const time = (node && node.matches('time[datetime]') ? node : node?.querySelector('time[datetime]'))
+    || ev.querySelector('time[datetime]')
+    || ev.closest('[class*="__day"]')?.querySelector('time[datetime]');
   const iso = time?.getAttribute('datetime') || '';
   const year = (iso.match(/^(\d{4})/) || [])[1];
+  if (!text && iso) text = iso;
   if (year && text && !/\b\d{4}\b/.test(text)) {
     // "December 16 @ 6:00 pm - 8:30 pm" -> "December 16, 2026 @ 6:00 pm - 8:30 pm"
     text = text.replace(/^([A-Za-z]+\.? \d{1,2})(?!\d)/, `$1, ${year}`);
@@ -217,35 +252,104 @@ function eventDate(ev) {
   return text;
 }
 
-export default function parse(element, { document }) {
-  stripNoise(element);
-  const events = [...element.querySelectorAll(EVENT_SELECTOR)]
-    .filter((ev) => !ev.parentElement.closest(EVENT_SELECTOR));
-  const cells = [];
-  const intro = collectContent(document, element, { skip: events });
-  if (intro.length) cells.push([intro]);
-  events.forEach((ev) => {
-    const titleEl = ev.querySelector('[class*="__event-title"], .tribe-events-list-event-title, .entry-title, h3, h2');
-    const link = titleEl?.querySelector('a[href]') || ev.querySelector('a[href*="/event/"]');
-    const title = document.createElement('p');
-    if (link) {
-      const a = document.createElement('a');
-      a.href = linkHref(link);
-      a.textContent = textOf(titleEl) || textOf(link);
-      title.append(a);
-    } else title.textContent = textOf(titleEl);
-    const venue = textOf(ev.querySelector('[class*="__event-venue"], .tribe-events-venue-details, .tribe-venue'));
-    const img = ev.querySelector('[class*="featured-image"] img, img');
-    const description = ev.querySelector('[class*="__event-description"], .tribe-events-list-event-description');
-    const desc = description ? collectContent(document, description, { images: false }) : [];
-    cells.push([
+const TITLE_SELECTOR = [
+  '.tribe-events-calendar-month__calendar-event-tooltip-title',
+  '.tribe-events-calendar-month__calendar-event-title',
+  '.tribe-events-calendar-month__multiday-event-bar-title',
+  '.tsg-calendar-event-title',
+  '[class*="__event-title"]', '.tribe-events-list-event-title', '.entry-title', 'h3', 'h2',
+].join(', ');
+
+function eventRow(document, ev) {
+  const titleEl = ev.querySelector(TITLE_SELECTOR);
+  const link = titleEl?.querySelector('a[href]') || (titleEl?.closest('a[href]'))
+    || ev.querySelector('a[href*="/event/"], a[href*="/events/"]');
+  const titleText = textOf(titleEl) || textOf(link);
+  if (!titleText) return null;
+  const title = document.createElement('p');
+  if (link && hasHref(link)) {
+    const a = document.createElement('a');
+    a.href = linkHref(link);
+    a.textContent = titleText;
+    title.append(a);
+  } else title.textContent = titleText;
+  const venue = textOf(ev.querySelector('[class*="__event-venue"], .tribe-events-venue-details, .tribe-venue'));
+  const img = [...ev.querySelectorAll('[class*="featured-image"] img, img[class*="featured-image"], .tsg-calendar-event-image img, .tsg-multiday-event-image img, img')]
+    .find((i) => !isPlaceholderImage(i));
+  const description = ev.querySelector('[class*="__event-description"], [class*="tooltip-description"], .tribe-events-list-event-description');
+  const desc = description ? collectContent(document, description, { images: false }) : [];
+  return {
+    // Recurring occurrences have their own dated URL; the same URL again is a multiday event
+    // repeated per week (or per day), so the link alone identifies the event.
+    key: link && hasHref(link) ? linkHref(link) : `${titleText}|${eventDate(ev)}`,
+    cells: [
       eventDate(ev),
       title,
       venue || '',
-      img && !isPlaceholderImage(img) ? makeImage(document, img) : '',
+      img ? makeImage(document, img) : '',
       desc.length ? desc : '',
-    ]);
+    ],
+  };
+}
+
+function eventRows(document, events) {
+  const byKey = new Map();
+  const score = (cells) => cells.filter((c) => c && (typeof c === 'string' ? c : true)).length
+    + (/\d{4}-\d{2}-\d{2}/.test(cells[0]) ? 0 : 1);
+  events.forEach((ev) => {
+    const row = eventRow(document, ev);
+    if (!row) return;
+    const prev = byKey.get(row.key);
+    // Keep the richest copy (e.g. the multiday bar that carries the tooltip details).
+    if (!prev || score(row.cells) > score(prev)) byKey.set(row.key, row.cells);
   });
+  return [...byKey.values()];
+}
+
+/** Elements inside the widget that another block's parser still has to handle. */
+function foreignTargets(widget, params) {
+  const names = (params?.targets?.blocks || []).map((b) => b.name);
+  return [...widget.querySelectorAll('[data-excat-block]')].filter((n) => {
+    const name = names[Number(n.getAttribute('data-excat-block'))];
+    return name && name !== 'events-calendar';
+  }).filter((n, i, all) => !all.some((o) => o !== n && o.contains(n)));
+}
+
+function parseWidget(element, widget, document, params) {
+  if (widget.hasAttribute(DONE_ATTR)) { element.remove(); return; }
+  widget.setAttribute(DONE_ATTR, '');
+  const keep = foreignTargets(widget, params);
+  stripNoise(widget);
+  const rows = eventRows(document, findEvents(widget));
+  const block = WebImporter.Blocks.createBlock(document, { name: 'events-calendar', cells: rows });
+  // All chrome (messages, events bar, top bar, view selector, empty grids, nav) goes with the widget.
+  widget.replaceWith(block, ...keep);
+}
+
+export default function parse(element, { document, params }) {
+  const widget = element.matches(WIDGET_SELECTOR) ? element : element.closest(WIDGET_SELECTOR)
+    || element.querySelector(WIDGET_SELECTOR);
+  if (widget) { parseWidget(element, widget, document, params); return; }
+
+  stripNoise(element);
+  const events = findEvents(element);
+  // A detached Tribe chrome fragment carries no events. The cached samples are such fragments and
+  // disagree on shape (messages div: 1 child; events bar: view-selector li items; top bar: nav +
+  // today link + datepicker spans; lone view-selector button): none is an authorable repeating
+  // unit, so each one, whatever its children, is widget UI and is dropped.
+  const CHROME = [
+    '.tribe-events-header', '.tribe-events-c-messages', '.tribe-events-c-events-bar',
+    '.tribe-events-c-top-bar', '.tribe-events-c-view-selector', '.tribe-events-c-nav',
+    '[class*="tribe-events"]', '[class*="tribe-common"]',
+  ].join(', ');
+  if (!events.length && element.closest(CHROME)) {
+    element.remove();
+    return;
+  }
+  const cells = [];
+  const intro = collectContent(document, element, { skip: events });
+  if (intro.length) cells.push([intro]);
+  cells.push(...eventRows(document, events));
   if (!cells.length) { element.remove(); return; }
   const block = WebImporter.Blocks.createBlock(document, { name: 'events-calendar', cells });
   element.replaceWith(block);

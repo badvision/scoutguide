@@ -1,0 +1,56 @@
+{
+  "template": "editorial-post",
+  "blocks": [
+    {
+      "name": "hero-banner",
+      "instances": []
+    },
+    {
+      "name": "cards-teaser",
+      "instances": [
+        "#editorial-single-ymal"
+      ]
+    },
+    {
+      "name": "columns-event-detail",
+      "instances": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "post",
+      "name": "post",
+      "selector": [
+        "#editorial-singular",
+        "#fl-main-content .fl-builder-content > .fl-row:nth-child(1)"
+      ],
+      "style": null,
+      "blocks": [
+        "hero-banner",
+        "columns-event-detail",
+        "cards-teaser"
+      ],
+      "defaultContent": [
+        ".fl-module-heading",
+        ".fl-module-fl-post-info",
+        ".tsg-post-content",
+        ".fl-module-fl-post-content"
+      ]
+    },
+    {
+      "id": "post-more",
+      "name": "post-more",
+      "selector": [
+        "#fl-main-content .fl-builder-content > .fl-row:nth-child(2)"
+      ],
+      "style": null,
+      "blocks": [
+        "cards-teaser"
+      ],
+      "defaultContent": [
+        ".fl-module-heading",
+        ".fl-module-rich-text"
+      ]
+    }
+  ]
+}

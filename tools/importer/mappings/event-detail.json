@@ -1,0 +1,44 @@
+{
+  "template": "event-detail",
+  "blocks": [
+    {
+      "name": "columns-event-detail",
+      "instances": [
+        "#tribe-events-content .fl-col-group-nested.fl-node-jld769gwo2qu"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "event",
+      "name": "event",
+      "selector": [
+        "#tribe-events-content",
+        "#fl-main-content .fl-builder-content > .fl-row:nth-child(1)"
+      ],
+      "style": null,
+      "blocks": [
+        "columns-event-detail"
+      ],
+      "defaultContent": [
+        ".fl-module-heading",
+        ".fl-module-rich-text",
+        ".tribe-events-schedule",
+        ".tribe-events-single-event-description"
+      ]
+    },
+    {
+      "id": "event-more",
+      "name": "event-more",
+      "selector": [
+        "#fl-main-content .fl-builder-content > .fl-row:nth-child(2)"
+      ],
+      "style": null,
+      "blocks": [],
+      "defaultContent": [
+        ".fl-module-heading",
+        ".fl-module-rich-text"
+      ]
+    }
+  ]
+}

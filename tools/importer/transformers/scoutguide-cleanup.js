@@ -225,6 +225,25 @@ export default function transform(hookName, element, payload) {
         || (w === '0' && h === '0');
     });
 
+    // Same-site links become site-relative paths matching the imported page paths (no trailing
+    // slash); /location/<slug>/ archives are redirected to the market page /<slug>.
+    safeQueryAll(root, 'a[href]').forEach((a) => {
+      const href = a.getAttribute('href') || '';
+      const m = href.match(/^https?:\/\/(?:www\.)?thescoutguide\.com(\/[^?#]*)?([?#].*)?$/i);
+      if (!m) return;
+      let path = m[1] || '/';
+      if (/^\/(wp-admin|wp-login\.php|wp-content|wp-json)/i.test(path)) return;
+      path = path.replace(/^\/location\/([^/]+)\/?$/i, '/$1');
+      if (path.length > 1) path = path.replace(/\/+$/, '');
+      a.setAttribute('href', `${path}${m[2] || ''}`);
+    });
+
+    // The Events Calendar loading spinner (kept by its <img> in captured markup).
+    safeQueryAll(root, 'img[src*="tribe-loading"]').forEach((img) => {
+      const p = img.closest('p, picture') || img;
+      p.remove();
+    });
+
     // Stray reCAPTCHA notices left behind by Gravity Forms.
     safeQueryAll(root, 'a, p').forEach((el) => {
       if (/recaptcha challenge expires/i.test(el.textContent || '')) el.remove();
