@@ -16,6 +16,6 @@ while :; do
 done
 echo "chatLine: $(echo "$OUT" | jq -r '.chatLine // empty' 2>/dev/null)"
 echo "failureLine: $(echo "$OUT" | jq -r '.failureLine // empty' 2>/dev/null | cut -c1-200)"
-echo "EXIT=$RC"
+echo "EXIT=$RC mem_now_MB=$(( $(cat /sys/fs/cgroup/memory.current) / 1048576 )) mem_peak_MB=$(( $(cat /sys/fs/cgroup/memory.peak) / 1048576 ))"
 echo "$OUT" | jq -c '{kind, activeForm}' 2>/dev/null
 jq -r '[.["analysis-urls-checklist"].pages[]?.status] | group_by(.) | map("\(.[0]) \(length)") | join(", ")' $C/urls-checklist.json
