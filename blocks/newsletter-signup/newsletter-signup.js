@@ -54,10 +54,11 @@ export default function decorate(block) {
   input.placeholder = placeholder;
   input.id = `newsletter-signup-email-${Math.random().toString(36).slice(2, 8)}`;
   label.htmlFor = input.id;
-  const button = document.createElement('button');
+  // submit input (not <button>) mirrors the source form control
+  const button = document.createElement('input');
   button.type = 'submit';
   button.className = 'button';
-  button.textContent = link?.textContent.trim() || 'Subscribe';
+  button.value = link?.textContent.trim() || 'Subscribe';
   const status = document.createElement('p');
   status.className = 'newsletter-signup-status';
   status.setAttribute('aria-live', 'polite');

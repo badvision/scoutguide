@@ -1,0 +1,25 @@
+{
+  "instances": {
+    "franchise-form": [],
+    "cards-mosaic": [
+      ".fl-builder-content-primary .fl-node-ay2gj3h1lmb8",
+      ".fl-builder-content-primary .fl-node-t9vnxlgf87ob"
+    ],
+    "columns-media": [
+      ".fl-builder-content-primary .fl-node-a5z8vb46dctp"
+    ],
+    "cards-teaser": [
+      ".fl-builder-content-primary .fl-node-ay54h26rmw80"
+    ],
+    "newsletter-signup": [
+      ".fl-builder-content-primary .fl-node-zj4ymeuq50bw"
+    ],
+    "columns-text": [
+      ".fl-builder-content-primary .fl-node-txs8ckziqjn1"
+    ],
+    "hero-banner": [
+      ".fl-builder-content-primary .fl-node-ktz4loa9xig8"
+    ],
+    "columns-event-detail": []
+  }
+}

@@ -244,6 +244,17 @@ export default function transform(hookName, element, payload) {
       p.remove();
     });
 
+    // WordPress default widget sidebar (Archives / Categories / Meta with a Log in link) that the
+    // theme shows on post types without a Themer layout: site chrome, not page content.
+    safeQueryAll(root, '.fl-sidebar').forEach((sb) => {
+      if (sb.querySelector('.widget_archive, .widget_categories, .widget_meta, .widget_recent_entries')) sb.remove();
+    });
+
+    // Author archives (/author/<name>/) are not in the sitemap and are not migrated: keep the name as text.
+    safeQueryAll(root, 'a[href^="/author/"], a[href*="thescoutguide.com/author/"]').forEach((a) => {
+      a.replaceWith(...a.childNodes);
+    });
+
     // Stray reCAPTCHA notices left behind by Gravity Forms.
     safeQueryAll(root, 'a, p').forEach((el) => {
       if (/recaptcha challenge expires/i.test(el.textContent || '')) el.remove();

@@ -12,13 +12,18 @@
   display: inline-block;
   padding: 8px 0;
   text-decoration: none;
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 15px;
+  line-height: 1.45;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 1.5px;
 }
 
 .category-nav .category-nav-item a:hover,
 .category-nav .category-nav-item.active a {
-  text-decoration: underline;
+  color: var(--brand-gold);
+  text-decoration: none;
 }
 
 @media (width < 600px) {

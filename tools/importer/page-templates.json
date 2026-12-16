@@ -6255,7 +6255,410 @@
         "https://thescoutguide.com/directory/zenn-plastic-surgery/"
       ],
       "description": "Business directory listing profile: name, description, contact details and gallery in a main column with a right sidebar",
-      "blocks": []
+      "blocks": [],
+      "sections": [
+        {
+          "id": "listing",
+          "name": "listing",
+          "selector": [
+            ".fl-content",
+            "#fl-main-content"
+          ],
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            ".fl-post-title",
+            ".fl-post-meta",
+            ".fl-post-content"
+          ]
+        }
+      ],
+      "pageCleanup": {
+        "https://thescoutguide.com/directory/aiyana-atelier-2/": [
+          "#\\39 20ec353-d0bb-42a7-8c7e-0b1e9d569cfd",
+          "#\\33 a181949-d316-4bd1-8cac-1303a5fb9fa2",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/aja-30a/": [
+          "#\\34 939cbaf-b642-426c-a37f-0e11265761ad",
+          "#\\33 8014b27-b240-45d1-abac-e5009c5196b6",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/alden-rose/": [
+          "#\\33 d593ed0-64e1-4bab-9f8a-e46828f31144",
+          "#\\33 fc1a952-ec39-4772-a581-e33da6be38d9",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/all-saints-episcopal-day-school/": [
+          "#\\37 ff7e953-8907-4143-83e4-6942a592e6af",
+          "#f6307be1-6fee-426e-a25c-a16741c6b1f0",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/allabastro-designs-amidst-the-palms/": [
+          "#\\35 856e716-f572-41a9-a3dd-bb44913ac817",
+          "#\\39 c3b1168-0c2a-4439-b9ab-d90a7bb52de2",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/bere-jewelers/": [
+          "#\\38 7ca4a1d-8746-4e27-b937-1cb41c8f71bc",
+          "#cf9a3c63-3c3c-466a-82f4-fa994416af20",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/bridges-trust/": [
+          "#a4bb4676-49f3-4e7f-8099-db5af4609964",
+          "#\\34 708a42f-57f4-430a-a22e-517d47a32066",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/cellar-55/": [
+          "#\\37 cc4ba55-b293-4459-9f91-267770743e19",
+          "#da1a7164-3112-4ff6-90fe-45f925152fbc",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/changes-health-fitness/": [
+          "#\\30 4a7fc6d-a9fb-4119-800a-0f6a60e63214",
+          "#e7bbb233-4132-4ea9-801f-e8fb44568c3e",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/chayse/": [
+          "#d24f2b1d-a99e-490b-ac09-4ab709b793ae",
+          "#\\37 bc5c9aa-9b1b-4679-aab5-12995a881098",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/cincysips-experience-co/": [
+          "#f2f4fb85-7b12-4128-a103-25ce39b53b2f",
+          "#d7486459-9216-4eeb-bcf6-0d9675568ed9",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/deboersouth-pllc/": [
+          "#c48df208-612a-4425-95fd-ffd4bcb5ac04",
+          "#\\31 c8d7487-abe5-4bf9-afbc-4cbca7ffab38",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/embody-spa-sauna-shop/": [
+          "#aa0f79df-8ff1-498c-bba3-ccbe56a2af31",
+          "#a8abbf6c-1299-4492-8d0f-9b3599b8a39b",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/euphoria/": [
+          "#\\35 9db0974-a500-4a71-a736-ac011ae46cb4",
+          "#\\33 aaab4c5-a789-47bb-af67-589ebfddaa22",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/friends-of-birmingham-botanical-gardens/": [
+          "#\\39 1e8046e-a97d-46ec-a5f1-966053bcb3b5",
+          "#\\35 6640f45-c9fe-4390-826b-678f9d231526",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/front-porch-design-group/": [
+          "#ce9d9c80-6ef2-4aff-9bb2-c2120247a38c",
+          "#\\37 123512c-c176-46bf-ac60-1e5a77b39e21",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/gladney/": [
+          "#\\36 fc9396d-cb6c-42e2-9c6a-df8d2db21b5b",
+          "#\\32 d4e30d6-75ed-44cf-bd94-7bc9e4bec1d2",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/heritage-woodworks/": [
+          "#c1ad5547-55a7-419d-9f10-b339c0746428",
+          "#\\31 6780289-164c-4ee0-a905-6992caeb4ff4",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/hinsdale-chapter-of-the-infant-welfare-society/": [
+          "#\\38 7b03226-3293-4e21-9a1f-3c2e38c2bfb0",
+          "#e74bff96-12d8-4942-9661-598166d9d9d7",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/hw-home/": [
+          "#f26be562-3b66-4a42-8432-c69251c59b32",
+          "#\\33 3a086a1-6202-45ed-929f-77fe9c52adca",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/ivory-on-campbell/": [
+          "#\\34 11235bd-0fa2-4521-81da-e9bcbbdd6062",
+          "#\\31 eb8e243-3c43-4e10-8826-0087532df7a7",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/j-alexandria-creative/": [
+          "#\\33 d186053-34c0-404b-8035-30167c1c706a",
+          "#\\37 4ad239a-d2f9-4d1f-919c-c0b1d55f1358",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/kennedy-noel-florals/": [
+          "#f2c10ed5-ca15-4af4-8f82-0418ef3f18bd",
+          "#c99e95c1-4e72-4f3e-89d1-abc8f05edace",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/kerr-chief/": [
+          "#d612343a-22e9-4e21-a170-f70aea8e3b1c",
+          "#\\31 9e95e1b-4523-43f9-8789-78c528af4a25",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/loxicom/": [
+          "#f06c8b69-63ed-499f-b4a8-b0a0a4e2b79f",
+          "#d486b6b8-dc4a-4d87-96b5-3ae34a60d8ee",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/madison-mathews/": [
+          "#af7eb17e-f9a5-4d65-8614-b53555e317ca",
+          "#\\33 58920cd-138a-4411-b0cc-90cb1886ffa9",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/market-30a/": [
+          "#\\30 786d43e-bbc0-4fba-910f-18edbc233eb6",
+          "#\\38 28d89d6-c42e-4ff3-998b-a70f22c88f01",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/michaels-on-east/": [
+          "#\\33 81707e2-8035-48db-86a4-3c4e1a69831e",
+          "#\\38 b1137a2-9d8b-46aa-99a2-98bff9174dfd",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/midland-mahj/": [
+          "#a708170a-ddbf-418c-9586-65269922955a",
+          "#\\30 68182dd-81b3-4b58-86fc-fb1a0160c94b",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/mobile-iv-of-the-palm-beaches/": [
+          "#\\31 7d2d810-dadb-45d4-9399-0c7f09e2f325",
+          "#\\34 9afd904-f4f8-4443-927c-c602115b2edb",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/monkees-of-biltmore-monkees-of-highlands/": [
+          "#\\39 6250835-f5ce-4a8c-837e-3ce7a3afb412",
+          "#\\38 3bf8286-c7e1-4f03-8093-42e9c8ac9800",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/nashville-artist-collective/": [
+          "#af38833a-1c61-452c-b9c7-648841f35ea2",
+          "#\\31 99d8bc0-a5c6-4a14-8a0a-3727a8ec9174",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/nathan-cadis-media/": [
+          "#d61d39ba-5ef7-4d63-9563-362a1c68cfbb",
+          "#ccdf2c96-ed6a-4306-8c92-16f9a2914598",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/neat-method-charlotte/": [
+          "#\\31 92273f8-fb36-4f65-90eb-9cdd4a017f88",
+          "#e13626be-f1ef-4750-92b2-a8b063625a70",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/nicks-kids-foundation/": [
+          "#f02b7236-3c3a-4c74-8ab3-a691a6380ad7",
+          "#bc98a015-c082-49df-ad13-d94ee4d6d3d4",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/nicole-gaitan-coaching/": [
+          "#ec4cffe0-839f-4c48-8ac4-aa22988f38a7",
+          "#bac0dab8-d1c3-4562-bae7-405a3ce3494f",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/nicole-kessler-group/": [
+          "#e64d870d-7f70-4bec-9bcb-64c034624cfd",
+          "#ed4ddeca-f8a7-4a46-b361-4620e7f7eaf0",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/prep-my-lakehouse-4/": [
+          "#a4842fec-6e33-4fda-a0a6-cfecfb25f8fc",
+          "#\\32 041518a-738d-45d4-81e0-4c7f4a0b19a3",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/reed-charitable-foundation/": [
+          "#\\36 e80a797-c2e9-4b34-881f-22b48b29db90",
+          "#\\37 bff5f05-a3fc-4193-b78d-d7712ec51004",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/relish-food-hall-pickleball/": [
+          "#\\35 e86283f-668a-4c2b-905e-054c51ff0379",
+          "#d8a6303f-c1af-4fb3-a0b4-7236d3d254db",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/renee-gaddis-interiors/": [
+          "#ee230fa5-bf4c-4033-b579-ff3631dfc925",
+          "#\\30 b36ee60-c8d6-48af-bd53-9dc7f95f7e01",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/room-for-the-new/": [
+          "#\\36 f06eb55-9d71-4442-a8ab-e94293287fa1",
+          "#e9dd0b39-1f79-4dc9-b9b0-84d36d518a00",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/sage-sothebys-international-real-estate-the-simon-group/": [
+          "#\\33 c2d0999-ec57-475f-a95d-b201b4158807",
+          "#\\34 a459a87-b869-4139-83d0-aa65801794b5",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/saville-flowers-gifts/": [
+          "#\\36 5af1a02-88c1-4983-b0bd-9e46e76ccf9d",
+          "#\\34 d2bb850-dc1e-4815-b1d2-37af43df7112",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/southlake-oral-surgery/": [
+          "#\\37 a8c1c81-f962-44fe-b67e-013787b5545d",
+          "#bcb494cb-89e1-488b-9784-25ba0d4f399f",
+          "body.wp-singular.directory-template-default > div:nth-child(54) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/sweet-blossom/": [
+          "#\\31 251218c-f76f-419a-8f06-a9bec82baef4",
+          "#a39db6c3-fa3c-4150-9c8b-47dcd4fccdeb",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/swell-santa-barbara/": [
+          "#\\35 cab3607-1008-4092-bce5-6ba8956bbd70",
+          "#e71063bc-b08f-4dd0-87bc-8e71d1990f94",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/the-aesthetic-firm/": [
+          "#\\32 ea555cc-405c-4c97-8e9a-e28100998b1c",
+          "#f9d4f82e-c9e6-44fd-8917-e078f747285c",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/the-balloon-lab/": [
+          "#ffd9e574-78ab-4c41-b60e-2d0bd5139810",
+          "#\\39 9156af5-4929-40d6-a705-12debd4c76a2",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/the-beeauty-hive/": [
+          "#af5bed5c-cce1-44bb-a419-eb594fd9c0ac",
+          "#e08c4efc-1acc-44ed-b107-506cd56c7da1",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/the-med-spa/": [
+          "#\\39 ef14f20-fbc8-4727-bf2e-d74aedbba956",
+          "#d40e93ae-6226-4a79-a645-c70a05a43aa3",
+          "body.wp-singular.directory-template-default > div:nth-child(52) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/the-mind-center/": [
+          "#a1af9a40-ab77-475d-8822-984c16fd346d",
+          "#f79dc922-2b10-417b-aaaf-34ecdff283e2",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/the-sparks-group-crosscountry-mortgage/": [
+          "#\\33 8aa3a09-8ca9-408c-8ac2-c5b78d8f5a2b",
+          "#\\30 0ed3b89-300b-426e-b5f1-72b903f76368",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/top-of-texas-orthopedics/": [
+          "#afc652bb-8f8c-419b-aabd-8e05e7e96baf",
+          "#f5f4feaf-17b1-45ac-ba0e-7d7993a13ded",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/vagabond-pizza/": [
+          "#\\35 8c973ad-4a15-4534-af8c-81e35477a8ad",
+          "#\\39 051b39e-8cd6-42f5-a4f6-f769e6f8c858",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/vea-newport-beach/": [
+          "#\\34 7238995-82e8-471c-ba14-ad0f3c976326",
+          "#\\37 0457e00-bd96-4ede-abe5-30d46e2db428",
+          "body.wp-singular.directory-template-default > div:nth-child(54) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/wellington-national-golf-club/": [
+          "#\\39 6251e62-838d-4bf1-8631-b6bc50ea043a",
+          "#\\32 6da3bf8-d57c-4401-bfe9-a27f1694ace1",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/your-concierge-md/": [
+          "#\\38 0513228-2148-4281-9a18-0475b7075cdb",
+          "#\\30 5ec084f-ae48-4b9f-b28b-8df8d85dc0df",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/directory/zenn-plastic-surgery/": [
+          "#\\37 4759f02-049e-424d-af78-82482a690947",
+          "#\\37 d50f047-1808-44b9-974b-bae214bd972d",
+          "span.fl-comments-popup-link",
+          "div.uabb-search-overlay"
+        ]
+      }
     },
     {
       "name": "category-archive",
@@ -6293,7 +6696,1043 @@
         "https://thescoutguide.com/category/uncategorized/"
       ],
       "description": "Editorial category archive: centered category heading over a script-loaded (FacetWP) grid of post teasers",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "category-nav",
+          "instances": [
+            ".fl-builder-content-1615"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/category/design-and-decor/": [
+              "body > div.fl-page > div.fl-builder-content.fl-builder-content-1615.fl-builder-global-templates-locked"
+            ],
+            "https://thescoutguide.com/category/home-tours/": [
+              "body > div.fl-page > div.fl-builder-content.fl-builder-content-1615.fl-builder-global-templates-locked"
+            ],
+            "https://thescoutguide.com/category/living/real-estate/": [
+              "body > div.fl-page > div.fl-builder-content.fl-builder-content-1615.fl-builder-global-templates-locked"
+            ],
+            "https://thescoutguide.com/category/travel/": [
+              "body > div.fl-page > div.fl-builder-content.fl-builder-content-1615.fl-builder-global-templates-locked"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "row-1",
+          "name": "row-1",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(1)",
+            "#fl-main-content"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-2",
+          "name": "row-2",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(2)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-3",
+          "name": "row-3",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(3)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-4",
+          "name": "row-4",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(4)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-5",
+          "name": "row-5",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(5)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-6",
+          "name": "row-6",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(6)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-7",
+          "name": "row-7",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(7)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-8",
+          "name": "row-8",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(8)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-9",
+          "name": "row-9",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(9)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-10",
+          "name": "row-10",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(10)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-11",
+          "name": "row-11",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(11)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-12",
+          "name": "row-12",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(12)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-13",
+          "name": "row-13",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(13)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-14",
+          "name": "row-14",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(14)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-15",
+          "name": "row-15",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(15)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-16",
+          "name": "row-16",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(16)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-17",
+          "name": "row-17",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(17)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-18",
+          "name": "row-18",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(18)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-19",
+          "name": "row-19",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(19)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-20",
+          "name": "row-20",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(20)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-21",
+          "name": "row-21",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(21)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-22",
+          "name": "row-22",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(22)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-23",
+          "name": "row-23",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(23)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-24",
+          "name": "row-24",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(24)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-25",
+          "name": "row-25",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(25)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-26",
+          "name": "row-26",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(26)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-27",
+          "name": "row-27",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(27)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-28",
+          "name": "row-28",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(28)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-29",
+          "name": "row-29",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(29)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-30",
+          "name": "row-30",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(30)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-31",
+          "name": "row-31",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(31)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-32",
+          "name": "row-32",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(32)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-33",
+          "name": "row-33",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(33)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-34",
+          "name": "row-34",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(34)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-35",
+          "name": "row-35",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(35)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-36",
+          "name": "row-36",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(36)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-37",
+          "name": "row-37",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(37)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-38",
+          "name": "row-38",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(38)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-39",
+          "name": "row-39",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(39)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-40",
+          "name": "row-40",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(40)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-41",
+          "name": "row-41",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(41)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-42",
+          "name": "row-42",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(42)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-43",
+          "name": "row-43",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(43)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-44",
+          "name": "row-44",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(44)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-45",
+          "name": "row-45",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(45)"
+          ],
+          "style": null,
+          "blocks": [
+            "category-nav"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        }
+      ],
+      "pageCleanup": {
+        "https://thescoutguide.com/category/architecture/": [
+          "#e81afe61-4fa1-4971-b1bd-62cee2c3c577",
+          "#b710221f-9eac-44e4-9267-8e1d499fa344",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/art/": [
+          "#\\37 74218bc-a24e-4c88-8982-572162f5e240",
+          "#\\36 d299e4d-c5d1-4c26-9d8d-85e69c39edef",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/business/": [
+          "#\\38 d3178f6-8ff4-4373-975c-9a61d9c54be5",
+          "#\\35 025bbb1-5b1d-4e69-aa5f-2093db5a6ae6",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/celebrations/": [
+          "#\\30 06904a9-26de-480c-85ad-b1bafa8a419c",
+          "#\\37 9eb4684-72cd-4882-90b4-c4bf1e2b32f4",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/celebrations/events-celebrations/": [
+          "#ffe6404b-afc2-452f-b824-1239af9ed8c9",
+          "#\\32 4dbb9b1-8ef6-420d-9472-3bda29927a86",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/design-and-decor/": [
+          "#c4210e22-5a79-4dc1-ab22-082259ef6977",
+          "#\\32 35f3b7f-d2f8-46dd-833f-5fd21128f9f8",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/design-decor/": [
+          "#\\38 72eff8a-9d7c-4ed5-9855-5226802ec97a",
+          "#b858f33e-c30a-43c0-816e-5dcccbd4e055",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/entertaining/": [
+          "#\\36 e02575d-856c-4f4b-89af-d3819861454f",
+          "#efb720e0-af29-4f13-b5c4-a497f288eab9",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/entertaining/recipes/": [
+          "#\\32 cb9ccbc-90ca-4885-bb06-c6f912af47ca",
+          "#cbfee70e-63bb-4a75-860c-8a3d7954401e",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/entrepreneur/": [
+          "#\\33 6173e21-0c60-4add-bdbe-d47a03f9c371",
+          "#efde8204-b78d-4a63-ad99-e31bd4b0ca58",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/exclusive-access/": [
+          "#\\30 ada98b6-7bb2-41ef-a6e9-e81db4616ac7",
+          "#\\39 bc4d1c8-fcca-4788-a500-657e5f323210",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/franchise/": [
+          "#a230261d-c204-488f-829a-556c0ccb5a85",
+          "#\\31 702ba59-d48a-4de0-b08c-8d13981d0e8f",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/gardens-and-landscape/": [
+          "#a0917cfd-b579-4a62-b755-c90909e1e855",
+          "#\\33 ee2e721-7697-4a01-b969-d2f8572d7a60",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/gift-guides/": [
+          "#bac34fe2-74d0-454b-aa52-57a570c95eba",
+          "#df40b374-88f8-4f10-9b07-c72c805f39a3",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/gift-guides/2021-gift-guides/": [
+          "#\\31 d827f41-f681-449b-b858-eaa68a523b81",
+          "#b150f8e3-22bb-446e-a14f-8e04fc506eb2",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/home-tours/": [
+          "#ad3aef96-dd64-44d6-b5e3-7d1d081c3220",
+          "#\\37 473e755-bc78-4565-ac37-a7ae4cb0894c",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/interior-design/": [
+          "#\\39 06d4d2a-3e64-4b63-b36c-f0f6f333e212",
+          "#fe1cef22-4804-4041-aca9-1e6d079e9dda",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/living/": [
+          "#\\32 61b9e97-d0e7-4513-9dff-585c38c461db",
+          "#\\38 cd5620d-17b8-4c9d-b3ea-0719fbbc5501",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/living/real-estate/": [
+          "#\\37 c5c6641-b31c-4783-a915-19ee06fa26d7",
+          "#c9a898ce-9de8-4daf-8b3b-4adfef98dbe4",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/living/the-scouting-lifestyle/": [
+          "#\\30 4d25a07-e975-4814-9f20-0227957d8bee",
+          "#\\36 b02a537-cd93-4c70-a767-2178501d2462",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/local-resources/": [
+          "#\\34 93c9bb0-ed42-4202-bf74-0392b589e2cf",
+          "#\\33 80359d2-625d-47e0-9e3c-21d9192d464d",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/market-landing-page/": [
+          "#\\32 d4f5efb-d403-4faf-8ccc-a76bdace6e79",
+          "#\\37 f73d65b-fbe1-48b5-8ad1-19ad5c96e9eb",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/press/": [
+          "#\\32 73607bb-906f-4bd2-b6b6-22c1b6203f5b",
+          "#\\33 ba2fd8c-fa65-4e55-9f60-459cd5c6564b",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/round-up/": [
+          "#\\30 e3a7f7d-3187-4f9f-9fe1-7c5dc30c49f9",
+          "#\\39 f7c50b1-c685-4968-9e4d-ec013dc382a3",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/roundup/": [
+          "#f51ae61f-2a15-4701-96b7-cf1863299d8a",
+          "#bfd1c95d-780a-4bae-96a8-e7a5a0d2eb77",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/startup/": [
+          "#\\33 fb99158-57bb-4ec3-a5a0-92d94ca764ad",
+          "#f9595ca3-8a99-4e7d-88d8-3134211c1ffd",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/style-beauty/": [
+          "#f0855afe-7c5c-4630-9f0c-1f31e081d62f",
+          "#\\31 f2a6ae6-047d-4720-a5da-1a9f434e746a",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/travel/": [
+          "#\\30 786f710-eacf-492c-bc46-60045e95c249",
+          "#\\37 490ad41-d4ec-41ab-b20d-18c5962c9e73",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/travel/city-cheat-sheet/": [
+          "#\\34 ea65140-ebbf-4fe5-a8f1-e914d7c5ae3b",
+          "#\\35 1433bd3-4b0d-402f-b3fe-748121af6d8a",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/tsg-tip/": [
+          "#\\34 fe11494-0554-469d-a433-52b31a9f37ec",
+          "#e0abd6fe-34a7-48b8-9e76-a79aa2a7078f",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/category/uncategorized/": [
+          "#fc3264ea-edbd-4dc7-9daf-5fba69ff70e7",
+          "#\\36 fbd2310-9664-4978-acc0-b4ae1c91adf3",
+          "div.uabb-search-overlay"
+        ]
+      }
     },
     {
       "name": "market-landing",
@@ -6310,7 +7749,1390 @@
         "https://thescoutguide.com/wellington/"
       ],
       "description": "Market (city guide) landing page: city hero, intro and teaser sections for the market's editorial, events and directory",
-      "blocks": []
+      "blocks": [
+        {
+          "name": "franchise-form",
+          "instances": [],
+          "pageInstances": {
+            "https://thescoutguide.com/charleston/": [
+              "#gform_wrapper_1"
+            ],
+            "https://thescoutguide.com/cincinnatinky/": [
+              "#gform_wrapper_1"
+            ],
+            "https://thescoutguide.com/hunt-country/": [
+              "#gform_wrapper_1"
+            ],
+            "https://thescoutguide.com/jackson/": [
+              "#gform_wrapper_1"
+            ],
+            "https://thescoutguide.com/park-city/": [
+              "#gform_wrapper_1"
+            ],
+            "https://thescoutguide.com/wellington/": [
+              "#gform_wrapper_1"
+            ]
+          }
+        },
+        {
+          "name": "cards-mosaic",
+          "instances": [
+            ".fl-builder-content-primary .fl-node-ay2gj3h1lmb8",
+            ".fl-builder-content-primary .fl-node-t9vnxlgf87ob"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/huntsville/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-none.fl-node-9xy6h5swnvtc.fl-row-default-height.fl-row-align-center.post-cards-row-markets > div > div > div.fl-col-group.fl-node-ay2gj3h1lmb8",
+              "#market-homepage-v2-insider-guides > div > div > div.fl-col-group.fl-node-t9vnxlgf87ob"
+            ],
+            "https://thescoutguide.com/memphis/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-none.fl-node-9xy6h5swnvtc.fl-row-default-height.fl-row-align-center.post-cards-row-markets > div > div > div.fl-col-group.fl-node-ay2gj3h1lmb8",
+              "#market-homepage-v2-insider-guides > div > div > div.fl-col-group.fl-node-t9vnxlgf87ob"
+            ],
+            "https://thescoutguide.com/oklahoma-city/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-none.fl-node-9xy6h5swnvtc.fl-row-default-height.fl-row-align-center.post-cards-row-markets > div > div > div.fl-col-group.fl-node-ay2gj3h1lmb8",
+              "#market-homepage-v2-insider-guides > div > div > div.fl-col-group.fl-node-t9vnxlgf87ob"
+            ],
+            "https://thescoutguide.com/round-top/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-none.fl-node-9xy6h5swnvtc.fl-row-default-height.fl-row-align-center.post-cards-row-markets > div > div > div.fl-col-group.fl-node-ay2gj3h1lmb8",
+              "#market-homepage-v2-insider-guides > div > div > div.fl-col-group.fl-node-t9vnxlgf87ob"
+            ]
+          }
+        },
+        {
+          "name": "columns-media",
+          "instances": [
+            ".fl-builder-content-primary .fl-node-a5z8vb46dctp"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/huntsville/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-a5z8vb46dctp.fl-row-custom-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/memphis/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-a5z8vb46dctp.fl-row-custom-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/oklahoma-city/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-a5z8vb46dctp.fl-row-custom-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/round-top/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-a5z8vb46dctp.fl-row-custom-height.fl-row-align-center"
+            ]
+          }
+        },
+        {
+          "name": "cards-teaser",
+          "instances": [
+            ".fl-builder-content-primary .fl-node-ay54h26rmw80"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/huntsville/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-ay54h26rmw80.fl-row-default-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/oklahoma-city/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-ay54h26rmw80.fl-row-default-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/round-top/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-ay54h26rmw80.fl-row-default-height.fl-row-align-center"
+            ]
+          }
+        },
+        {
+          "name": "newsletter-signup",
+          "instances": [
+            ".fl-builder-content-primary .fl-node-zj4ymeuq50bw"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/huntsville/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-zj4ymeuq50bw.fl-row-custom-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/memphis/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-zj4ymeuq50bw.fl-row-custom-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/oklahoma-city/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-zj4ymeuq50bw.fl-row-custom-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/round-top/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-zj4ymeuq50bw.fl-row-custom-height.fl-row-align-center"
+            ]
+          }
+        },
+        {
+          "name": "columns-text",
+          "instances": [
+            ".fl-builder-content-primary .fl-node-txs8ckziqjn1"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/huntsville/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-d7n469m0a8ys.fl-row-custom-height.fl-row-align-center > div > div > div.fl-col-group.fl-node-txs8ckziqjn1"
+            ],
+            "https://thescoutguide.com/memphis/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-d7n469m0a8ys.fl-row-custom-height.fl-row-align-center > div > div > div.fl-col-group.fl-node-txs8ckziqjn1"
+            ],
+            "https://thescoutguide.com/oklahoma-city/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-d7n469m0a8ys.fl-row-custom-height.fl-row-align-center > div > div > div.fl-col-group.fl-node-txs8ckziqjn1"
+            ],
+            "https://thescoutguide.com/round-top/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-d7n469m0a8ys.fl-row-custom-height.fl-row-align-center > div > div > div.fl-col-group.fl-node-txs8ckziqjn1"
+            ]
+          }
+        },
+        {
+          "name": "hero-banner",
+          "instances": [
+            ".fl-builder-content-primary .fl-node-ktz4loa9xig8"
+          ],
+          "pageInstances": {
+            "https://thescoutguide.com/huntsville/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-photo.fl-node-ktz4loa9xig8.fl-row-default-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/memphis/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-photo.fl-node-ktz4loa9xig8.fl-row-default-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/oklahoma-city/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-photo.fl-node-ktz4loa9xig8.fl-row-default-height.fl-row-align-center"
+            ],
+            "https://thescoutguide.com/round-top/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-photo.fl-node-ktz4loa9xig8.fl-row-default-height.fl-row-align-center"
+            ]
+          }
+        },
+        {
+          "name": "columns-event-detail",
+          "instances": [],
+          "pageInstances": {
+            "https://thescoutguide.com/memphis/": [
+              "#fl-main-content > div.fl-builder-content.fl-builder-content-330730.fl-builder-global-templates-locked > div.fl-row.fl-row-full-width.fl-row-bg-color.fl-node-ay54h26rmw80.fl-row-default-height.fl-row-align-center"
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "row-1",
+          "name": "row-1",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(1)",
+            "#fl-main-content"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-2",
+          "name": "row-2",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(2)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-3",
+          "name": "row-3",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(3)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-4",
+          "name": "row-4",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(4)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-5",
+          "name": "row-5",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(5)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-6",
+          "name": "row-6",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(6)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-7",
+          "name": "row-7",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(7)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-8",
+          "name": "row-8",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(8)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-9",
+          "name": "row-9",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(9)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-10",
+          "name": "row-10",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(10)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-11",
+          "name": "row-11",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(11)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-12",
+          "name": "row-12",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(12)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-13",
+          "name": "row-13",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(13)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-14",
+          "name": "row-14",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(14)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-15",
+          "name": "row-15",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(15)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-16",
+          "name": "row-16",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(16)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-17",
+          "name": "row-17",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(17)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-18",
+          "name": "row-18",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(18)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-19",
+          "name": "row-19",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(19)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-20",
+          "name": "row-20",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(20)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-21",
+          "name": "row-21",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(21)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-22",
+          "name": "row-22",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(22)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-23",
+          "name": "row-23",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(23)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-24",
+          "name": "row-24",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(24)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-25",
+          "name": "row-25",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(25)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-26",
+          "name": "row-26",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(26)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-27",
+          "name": "row-27",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(27)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-28",
+          "name": "row-28",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(28)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-29",
+          "name": "row-29",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(29)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-30",
+          "name": "row-30",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(30)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-31",
+          "name": "row-31",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(31)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-32",
+          "name": "row-32",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(32)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-33",
+          "name": "row-33",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(33)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-34",
+          "name": "row-34",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(34)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-35",
+          "name": "row-35",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(35)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-36",
+          "name": "row-36",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(36)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-37",
+          "name": "row-37",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(37)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-38",
+          "name": "row-38",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(38)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-39",
+          "name": "row-39",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(39)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-40",
+          "name": "row-40",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(40)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-41",
+          "name": "row-41",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(41)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-42",
+          "name": "row-42",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(42)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-43",
+          "name": "row-43",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(43)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-44",
+          "name": "row-44",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(44)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        },
+        {
+          "id": "row-45",
+          "name": "row-45",
+          "selector": [
+            ".fl-builder-content-primary > .fl-row:nth-child(45)"
+          ],
+          "style": null,
+          "blocks": [
+            "franchise-form",
+            "cards-mosaic",
+            "columns-media",
+            "cards-teaser",
+            "newsletter-signup",
+            "columns-text",
+            "hero-banner",
+            "columns-event-detail"
+          ],
+          "defaultContent": [
+            ".fl-module-rich-text",
+            ".fl-module-heading",
+            ".fl-module-photo",
+            ".fl-module-button",
+            ".fl-module-fl-post-content",
+            ".fl-post-content"
+          ]
+        }
+      ],
+      "pageCleanup": {
+        "https://thescoutguide.com/charleston/": [
+          "#\\30 a66fa40-759d-43b4-95c0-882e3ef14e1c",
+          "#\\33 818f7a8-b5f0-40c1-97aa-c6c3f532f7cd",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/cincinnatinky/": [
+          "#e2674ce8-d0cc-42a8-bcb4-158e2bdbcd51",
+          "#b9def236-f0f6-4818-ac8b-05dbcc30a468",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/hunt-country/": [
+          "#db7cf89d-bf21-4049-86ef-68c251a52a29",
+          "#\\38 f55efa7-6225-4a00-95a5-079b80f152b9",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/huntsville/": [
+          "#dcc683f2-4079-4c77-98b0-db1f097bbd31",
+          "#ff839577-8348-42c5-82b5-a3cf92e8d228",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/jackson/": [
+          "#\\36 d9976d7-a66f-4d48-8d44-58ad0c4e39f3",
+          "#c0564248-c41e-4bb0-948e-681cc0aec4b9",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/memphis/": [
+          "#\\38 6c425f6-ed36-4293-9870-4ea4a69bb945",
+          "#ace88ffc-fb32-4cbf-8e22-dd3047f3bdcf",
+          "body.wp-singular.market-template-default > div:nth-child(60) > div:nth-child(1) > div:nth-child(1)",
+          "div.uabb-off-canvas-menu.uabb-menu-left",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/oklahoma-city/": [
+          "#\\33 2b24ed4-d4ba-4f3c-8ba4-9c7a917d3715",
+          "#d1b93692-c2b9-4ab0-9415-e07e2f2a6409",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/park-city/": [
+          "#\\39 c2d5647-42a9-42c0-9c78-bb10fe941c73",
+          "#bbb2c5da-59d9-420f-930a-3e7943635a16",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/round-top/": [
+          "#\\34 cfad287-8dc8-4478-958e-7a213e9b0f66",
+          "#\\37 db47c7d-539d-4537-a18c-c2e2f8613956",
+          "div.uabb-search-overlay"
+        ],
+        "https://thescoutguide.com/wellington/": [
+          "#\\33 527e142-daab-4447-bb45-4f5a3390769a",
+          "#\\33 5ef1661-47dc-4331-a6cf-4882a67eacdc",
+          "div.uabb-search-overlay"
+        ]
+      }
     },
     {
       "name": "market-about",
