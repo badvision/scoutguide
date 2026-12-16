@@ -1,0 +1,16 @@
+{
+  "instances": {
+    "columns-media": [],
+    "embed-issuu": [],
+    "hero-banner": [
+      ".fl-builder-content-primary .fl-node-4m21pyd9zcst"
+    ],
+    "columns-event-detail": [
+      ".fl-builder-content-primary .fl-node-q3s9migto8ky"
+    ],
+    "cards-teaser": [
+      ".fl-builder-content-primary .fl-node-ud1n75z0ivwo"
+    ],
+    "franchise-form": []
+  }
+}

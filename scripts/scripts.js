@@ -232,7 +232,8 @@ async function loadLazy(doc) {
  * without impacting the user experience.
  */
 function loadDelayed() {
-  import('./consent-check.js');
+  // third-party integrations (live hosts only; see scripts/integrations.js)
+  window.setTimeout(() => import('./integrations.js').then((m) => m.default()), 3000);
   // load anything that can be postponed to the latest here
 }
 

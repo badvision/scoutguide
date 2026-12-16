@@ -1,0 +1,65 @@
+{
+  "generated": "2026-12-16T23:41:42.178Z",
+  "families": {
+    "category": {
+      "census": 32,
+      "assigned": 32,
+      "redirected": 0
+    },
+    "directory-category": {
+      "census": 183,
+      "assigned": 0,
+      "redirected": 183
+    },
+    "directory": {
+      "census": 5496,
+      "assigned": 5496,
+      "redirected": 0
+    },
+    "markets": {
+      "census": 721,
+      "assigned": 721,
+      "redirected": 0
+    },
+    "page": {
+      "census": 68,
+      "assigned": 68,
+      "redirected": 0
+    },
+    "post": {
+      "census": 15070,
+      "assigned": 15070,
+      "redirected": 0
+    },
+    "post_tag": {
+      "census": 14206,
+      "assigned": 0,
+      "redirected": 14206
+    },
+    "tribe_events": {
+      "census": 9369,
+      "assigned": 9368,
+      "redirected": 1
+    }
+  },
+  "templates": {
+    "category-archive": 32,
+    "directory-index": 1,
+    "directory-listing": 5495,
+    "market-landing": 103,
+    "market-about": 103,
+    "market-events": 103,
+    "market-virtual-guide": 103,
+    "market-advertise": 103,
+    "market-editorial-index": 103,
+    "market-insider-guides": 103,
+    "homepage": 1,
+    "static-page": 52,
+    "form-page": 15,
+    "editorial-index": 1,
+    "editorial-post": 15069,
+    "event-detail": 9364,
+    "event-series": 4
+  },
+  "redirects": 14508
+}

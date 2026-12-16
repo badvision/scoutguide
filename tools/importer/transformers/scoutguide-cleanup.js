@@ -255,6 +255,15 @@ export default function transform(hookName, element, payload) {
       a.replaceWith(...a.childNodes);
     });
 
+    // Archive pagination (?paged=N / /page/N/) — those archive pages are not migrated.
+    removeAll(root, '.uabb-blogs-pagination, .fl-builder-pagination, nav.navigation.pagination');
+    safeQueryAll(root, 'a[href*="paged="], a[href*="/page/"]').forEach((a) => {
+      if (/[?&]paged=\d+|\/page\/\d+\/?$/.test(a.getAttribute('href') || '')) {
+        const li = a.closest('li');
+        (li || a).remove();
+      }
+    });
+
     // Stray reCAPTCHA notices left behind by Gravity Forms.
     safeQueryAll(root, 'a, p').forEach((el) => {
       if (/recaptcha challenge expires/i.test(el.textContent || '')) el.remove();

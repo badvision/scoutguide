@@ -1,6 +1,6 @@
 # events-calendar
 
-Custom **custom** block. Purpose: snapshot listing of market events with a searchable list view and month view (stands in for The Events Calendar).
+Custom **custom** block. Purpose: snapshot listing of market events with a month view (default, matching the source The Events Calendar widget: multi-day bars, image cards, hover/focus preview cards, and on mobile a compact grid with a selected-day list) and a searchable list view.
 
 ## Authoring (Document Authoring)
 
@@ -10,7 +10,7 @@ Single block table. Content: one row per event: date ("December 16, 2026 @ 6:00 
 
 ## Supported variations
 
-No variations.
+- `list`: open the list view first (default is the month view).
 
 ## Universal Editor fields
 
