@@ -1,16 +1,42 @@
-.cards-spotlight > ul {
+/* cards-spotlight: scrolling rail of business cards (source: UABB/slick carousel) */
+
+/* the rail runs edge to edge like the source full-width row */
+main .section .cards-spotlight-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.cards-spotlight {
+  position: relative;
+  color: var(--text-color);
+}
+
+.cards-spotlight .cards-spotlight-list {
+  position: relative;
   list-style: none;
   margin: 0;
-  padding: 0 0 16px;
+  padding: 20px;
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: minmax(200px, 70%);
-  gap: 16px;
+  grid-auto-columns: 100%;
+  gap: 15px;
+  align-items: start;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
+  scroll-padding-inline: 20px;
+  scrollbar-width: none;
+
+  /* source slick-list is inset 12.5px (mobile) / 10px (desktop): the next card never peeks */
+  clip-path: inset(0 12.5px);
+}
+
+.cards-spotlight .cards-spotlight-list::-webkit-scrollbar {
+  display: none;
 }
 
 .cards-spotlight .cards-spotlight-card {
+  min-width: 0;
   scroll-snap-align: start;
   text-align: center;
 }
@@ -19,24 +45,109 @@
   line-height: 0;
 }
 
+.cards-spotlight .cards-spotlight-card-image p {
+  margin: 0;
+}
+
+.cards-spotlight .cards-spotlight-card-image a {
+  display: block;
+  position: relative;
+  margin-bottom: 20px;
+}
+
 .cards-spotlight .cards-spotlight-card-image img {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 1;
   object-fit: cover;
 }
 
 .cards-spotlight .cards-spotlight-card-body {
-  padding: 16px 8px;
+  padding: 0;
+}
+
+.cards-spotlight .cards-spotlight-card-body h3 {
+  margin: 0 0 5px;
+  font-family: var(--heading-font-family);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 21px;
+  text-transform: uppercase;
+  color: var(--dark-color);
+}
+
+.cards-spotlight .cards-spotlight-card-body p {
+  margin: 0 0 10px;
+  font-family: var(--body-font-family);
+  font-size: 13px;
+  line-height: 18.85px;
+  text-transform: uppercase;
+  color: var(--brand-gold);
+}
+
+.cards-spotlight .cards-spotlight-card-body h3 a:any-link,
+.cards-spotlight .cards-spotlight-card-body h3 a:hover {
+  color: var(--dark-color);
+  text-decoration: none;
+}
+
+.cards-spotlight .cards-spotlight-card-body p a:any-link,
+.cards-spotlight .cards-spotlight-card-body p a:hover {
+  color: var(--brand-gold);
+  text-decoration: none;
+}
+
+/* pause/play control for the autoplay: hidden until keyboard focus */
+.cards-spotlight .cards-spotlight-toggle {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  z-index: 1;
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid var(--text-color);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: 13px;
+  line-height: 18.85px;
+  text-transform: uppercase;
+  cursor: pointer;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.cards-spotlight .cards-spotlight-toggle:focus-visible {
+  clip-path: none;
 }
 
 @media (width >= 600px) {
-  .cards-spotlight > ul {
-    grid-auto-columns: calc((100% - 2 * 16px) / 3);
+  .cards-spotlight .cards-spotlight-list {
+    grid-auto-columns: calc((100% - 2 * 15px) / 3);
   }
 }
 
 @media (width >= 900px) {
-  .cards-spotlight > ul {
-    grid-auto-columns: calc((100% - 5 * 16px) / 6);
+  main .section .cards-spotlight-wrapper {
+    padding: 0 20px;
+  }
+
+  .cards-spotlight .cards-spotlight-list {
+    padding: 20px 17.5px;
+    scroll-padding-inline: 17.5px;
+    grid-auto-columns: calc((100% - 3 * 15px) / 4);
+    clip-path: inset(0 10px);
+  }
+
+  .cards-spotlight .cards-spotlight-toggle {
+    left: 17.5px;
+  }
+}
+
+/* six cards per view, as measured on the source at 1440 (215px cards, 230px step) */
+@media (width >= 1200px) {
+  .cards-spotlight .cards-spotlight-list {
+    grid-auto-columns: calc((100% - 5 * 15px) / 6);
   }
 }
