@@ -122,6 +122,18 @@ export default function transform(hookName, element, payload) {
     const pageSelectors = findPageCleanup(template, urls);
 
     if (pageSelectors) {
+      // Block targets this page's catalog recorded (pageInstances): a cleanup removal that would
+      // take one of them with it (e.g. an off-canvas "overlay" holding the page's form) is skipped.
+      const wantedKeys = urls.map(normalizeUrl).filter(Boolean);
+      const keyPath = (n) => n.slice(n.indexOf('/'));
+      const blockTargets = [];
+      (template.blocks || []).forEach((b) => {
+        Object.entries(b.pageInstances || {}).forEach(([u, sels]) => {
+          const n = normalizeUrl(u);
+          if (!wantedKeys.some((w) => w === n || keyPath(w) === keyPath(n))) return;
+          (sels || []).forEach((s) => safeQueryAll(document, s).forEach((t) => blockTargets.push(t)));
+        });
+      });
       // 1. Replay recorded per-page cleanup, in order, unique matches only.
       pageSelectors.forEach((item) => {
         const selector = typeof item === 'string' ? item : (item && item.selector);
@@ -130,6 +142,10 @@ export default function transform(hookName, element, payload) {
         if (matches.length !== 1) return;
         const el = matches[0];
         if (el === document.body || el === document.documentElement) return;
+        if (blockTargets.some((t) => el === t || el.contains(t))) return;
+        // Positional catalog selectors (body > div:nth-child(n)) can drift onto the wrapper of the
+        // page content: never remove an ancestor of the main content area.
+        if (el.matches(MAIN_SELECTOR) || el.querySelector(MAIN_SELECTOR)) return;
         el.remove();
       });
     } else {
@@ -149,6 +165,17 @@ export default function transform(hookName, element, payload) {
 
   if (hookName === 'afterTransform') {
     const root = document;
+
+    // Parsed blocks (tables) that live outside the main content — e.g. a form in an off-canvas
+    // panel opened by a button — are page content: move them into main before chrome removal.
+    const mainEl = root.querySelector(MAIN_SELECTOR);
+    if (mainEl) {
+      safeQueryAll(root, 'table').forEach((t) => {
+        if (!t.closest(MAIN_SELECTOR) && !t.closest('header, footer') && !t.parentElement.closest('table')) {
+          mainEl.append(t);
+        }
+      });
+    }
 
     // Global Themer header / footer (ids 42 / 93 on this site; data-type generic).
     removeAll(root, [

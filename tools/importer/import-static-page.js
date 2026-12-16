@@ -2002,7 +2002,11 @@ export default {
     executeTransformers('afterTransform', main, payload);
 
     main.appendChild(document.createElement('hr'));
-    WebImporter.rules.createMetadata(main, document);
+    // Page metadata: the importer's head-derived fields plus the template name (drives template
+    // styling, e.g. the transparent homepage header).
+    const meta = WebImporter.Blocks.getMetadata(document);
+    meta.Template = PAGE_TEMPLATE.name;
+    main.append(WebImporter.Blocks.getMetadataBlock(document, meta));
     WebImporter.rules.transformBackgroundImages(main, document);
     WebImporter.rules.adjustImageUrls(main, url, params.originalURL);
 
