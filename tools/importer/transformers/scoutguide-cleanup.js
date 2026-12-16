@@ -1,0 +1,219 @@
+/* eslint-disable */
+/* global WebImporter */
+
+/**
+ * The Scout Guide (thescoutguide.com) cleanup transformer.
+ *
+ * Source theme: Beaver Builder (bb-theme / bb-theme-child) + Beaver Themer + UABB.
+ * Generic across templates: static pages, posts, events, directory listings and
+ * market pages all render a Themer header (.fl-builder-content[data-type="header"]),
+ * a Themer footer (data-type="footer") and a primary layout inside #fl-main-content.
+ *
+ * beforeTransform: ONLY removals of
+ *   1. the per-page cleanup recorded at scoping (template.pageCleanup, keyed by URL),
+ *      replayed selector-by-selector, skipping selectors matching zero or several nodes;
+ *   2. catalog cleanup rules (late consent/popup overlays), applied only outside main
+ *      content and only for pages that have no per-page cleanup entry.
+ * afterTransform: removes site chrome, tracking markup and wp-login links.
+ */
+
+// Main authorable content containers (Beaver Builder / Themer).
+const MAIN_SELECTOR = '.fl-builder-content-primary, #fl-main-content';
+
+// catalog-template.json cleanup.rules[] (site-wide; override with template.cleanupRules).
+const DEFAULT_CLEANUP_RULES = [
+  'body [class*="overlay"]:not(nav *)',
+  'body [class*="popup"]:not(nav *)',
+  'body [class*="modal"]:not(nav *)',
+];
+
+function normalizeUrl(u) {
+  if (!u || typeof u !== 'string') return '';
+  try {
+    const url = new URL(u, 'https://thescoutguide.com');
+    let path = url.pathname.replace(/\/index\.html?$/, '/').replace(/\.html?$/, '');
+    if (!path.endsWith('/')) path += '/';
+    return `${url.hostname.replace(/^www\./, '').toLowerCase()}${path.toLowerCase()}`;
+  } catch (e) {
+    return u.trim().toLowerCase();
+  }
+}
+
+function getPageUrl(document, payload) {
+  const params = (payload && payload.params) || {};
+  const candidates = [
+    params.originalURL,
+    payload && payload.url,
+  ];
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) candidates.push(canonical.getAttribute('href'));
+  const ogUrl = document.querySelector('meta[property="og:url"]');
+  if (ogUrl) candidates.push(ogUrl.getAttribute('content'));
+  try {
+    if (document.location && /^https?:/.test(document.location.href)) {
+      candidates.push(document.location.href);
+    }
+  } catch (e) { /* no location */ }
+  return candidates.filter((c) => typeof c === 'string' && c.trim());
+}
+
+/**
+ * Returns the cleanup selector list for this page, or null when the page has no entry.
+ * Accepts pageCleanup as { url: [selectors] } or [{ url, selectors|cleanup }];
+ * selector items may be strings or { selector }.
+ */
+function findPageCleanup(template, urls) {
+  const pc = template && template.pageCleanup;
+  if (!pc) return null;
+  const entries = Array.isArray(pc)
+    ? pc.map((e) => [e.url || e.page, e.selectors || e.cleanup || e.remove || []])
+    : Object.entries(pc);
+  const wanted = urls.map(normalizeUrl).filter(Boolean);
+  // Exact URL first, then path-only match (host may differ in local/proxied runs).
+  for (const w of wanted) {
+    const hit = entries.find(([u]) => normalizeUrl(u) === w);
+    if (hit) return hit[1] || [];
+  }
+  const pathOf = (n) => n.slice(n.indexOf('/'));
+  for (const w of wanted) {
+    const hit = entries.find(([u]) => pathOf(normalizeUrl(u)) === pathOf(w));
+    if (hit) return hit[1] || [];
+  }
+  return null;
+}
+
+function safeQueryAll(root, selector) {
+  try {
+    return Array.from(root.querySelectorAll(selector));
+  } catch (e) {
+    // Some selector engines do not support complex :not(); emulate ":not(nav *)".
+    const m = selector.match(/^(.*):not\(\s*([a-z0-9_-]+)\s+\*\s*\)\s*$/i);
+    if (m) {
+      try {
+        return Array.from(root.querySelectorAll(m[1])).filter((el) => !el.closest(m[2]));
+      } catch (e2) { return []; }
+    }
+    return [];
+  }
+}
+
+function isInOrAroundMain(el, document) {
+  if (!el || el === document.body || el === document.documentElement) return true;
+  if (el.closest(MAIN_SELECTOR)) return true;
+  return Array.from(document.querySelectorAll(MAIN_SELECTOR)).some((m) => el.contains(m));
+}
+
+function isOutsideMain(el) {
+  return !el.closest(MAIN_SELECTOR);
+}
+
+function removeAll(root, selector, filter) {
+  safeQueryAll(root, selector).forEach((el) => {
+    if (el.isConnected && (!filter || filter(el))) el.remove();
+  });
+}
+
+export default function transform(hookName, element, payload) {
+  const document = (payload && payload.document) || element.ownerDocument;
+  const template = (payload && payload.template) || {};
+
+  if (hookName === 'beforeTransform') {
+    const urls = getPageUrl(document, payload);
+    const pageSelectors = findPageCleanup(template, urls);
+
+    if (pageSelectors) {
+      // 1. Replay recorded per-page cleanup, in order, unique matches only.
+      pageSelectors.forEach((item) => {
+        const selector = typeof item === 'string' ? item : (item && item.selector);
+        if (!selector) return;
+        const matches = safeQueryAll(document, selector);
+        if (matches.length !== 1) return;
+        const el = matches[0];
+        if (el === document.body || el === document.documentElement) return;
+        el.remove();
+      });
+    } else {
+      // 2. Catalog rules for pages not covered by per-page cleanup, outside main only.
+      const rules = (Array.isArray(template.cleanupRules) && template.cleanupRules.length
+        ? template.cleanupRules
+        : DEFAULT_CLEANUP_RULES)
+        .map((r) => (typeof r === 'string' ? r : r && r.rule))
+        .filter(Boolean);
+      rules.forEach((rule) => {
+        safeQueryAll(document, rule).forEach((el) => {
+          if (el.isConnected && !isInOrAroundMain(el, document)) el.remove();
+        });
+      });
+    }
+  }
+
+  if (hookName === 'afterTransform') {
+    const root = document;
+
+    // Global Themer header / footer (ids 42 / 93 on this site; data-type generic).
+    removeAll(root, [
+      'header.fl-builder-content-42',
+      'footer.fl-builder-content-93',
+      '.fl-builder-content[data-type="header"]',
+      '.fl-builder-content[data-type="footer"]',
+      'header[itemtype*="WPHeader"]',
+      'footer[itemtype*="WPFooter"]',
+    ].join(', '), isOutsideMain);
+
+    // Other Themer parts / global rows outside the page's main content.
+    removeAll(root, '.fl-builder-content:not(.fl-builder-content-primary)', (el) => (
+      !el.closest('#fl-main-content') && !el.querySelector(MAIN_SELECTOR)
+      || ['header', 'footer', 'part'].includes(el.getAttribute('data-type')) && isOutsideMain(el)
+    ));
+    removeAll(root, '.fl-row', (el) => !el.closest(MAIN_SELECTOR) && !el.querySelector(MAIN_SELECTOR));
+
+    // Osano consent manager markup.
+    removeAll(root, '.osano-cm-window, .osano-cm-dialog, .osano-cm-widget, [class^="osano-"], [class*=" osano-"]');
+
+    // Skip links and a11y live regions.
+    removeAll(root, 'a.fl-screen-reader-text, a.skip-link, a[href="#fl-main-content"], .screen-reader-shortcut');
+    removeAll(root, '#a11y-speak-intro-text, .a11y-speak-region, .uabb-js-breakpoint');
+
+    // UABB off-canvas menu / search overlays left outside main.
+    removeAll(root, '.uabb-off-canvas-menu, .uabb-offcanvas-overlay, .uabb-search-overlay', isOutsideMain);
+
+    // Scripts, styles, noscript, link tags.
+    removeAll(root, 'script, style, noscript, link');
+
+    // Tracking-only / hidden iframes (keep real embeds).
+    removeAll(root, 'iframe', (el) => {
+      const src = (el.getAttribute('src') || '').trim();
+      const name = el.getAttribute('name') || '';
+      const style = (el.getAttribute('style') || '').replace(/\s+/g, '').toLowerCase();
+      const w = el.getAttribute('width');
+      const h = el.getAttribute('height');
+      return !src
+        || src === 'about:blank'
+        || /googletagmanager|doubleclick|facebook\.com\/tr|analytics|osano/i.test(src)
+        || /^__(usp|tcf|gpp)/i.test(name)
+        || /^gform_ajax_frame/i.test(name)
+        || style.includes('display:none')
+        || style.includes('visibility:hidden')
+        || (w === '1' && h === '1')
+        || (w === '0' && h === '0');
+    });
+
+    // wp-login links (user requirement): remove the link; drop an emptied list item.
+    safeQueryAll(root, 'a[href*="wp-login.php"]').forEach((a) => {
+      const li = a.parentElement && a.parentElement.tagName === 'LI' ? a.parentElement : null;
+      a.remove();
+      if (li && !li.textContent.trim() && !li.querySelector('img, picture, a')) li.remove();
+    });
+
+    // Tracking / inline event attributes.
+    safeQueryAll(root, 'body *').forEach((el) => {
+      Array.from(el.attributes).forEach((attr) => {
+        const n = attr.name.toLowerCase();
+        if (n.startsWith('on') || n.startsWith('data-gtm') || n.startsWith('data-ga')
+          || n === 'data-track' || n.startsWith('data-analytics')) {
+          el.removeAttribute(attr.name);
+        }
+      });
+    });
+  }
+}
