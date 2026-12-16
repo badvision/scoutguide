@@ -1,0 +1,22 @@
+{
+  "variantName": "category-nav",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "list + link",
+    "purpose": "horizontal row of category archive links with the current category marked"
+  },
+  "contentPattern": {
+    "structure": "a list of links (or one link per cell)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_66ad4d9da859"
+  ],
+  "usage": "Category navigation on editorial category archive pages.",
+  "reuseGuidance": "Use for any short horizontal link row (categories, sub-sections)."
+}

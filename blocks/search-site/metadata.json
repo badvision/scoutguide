@@ -1,0 +1,22 @@
+{
+  "variantName": "search-site",
+  "baseBlock": "search",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "field",
+    "purpose": "site search over the Edge Delivery Services query index"
+  },
+  "contentPattern": {
+    "structure": "one cell: placeholder text, optionally a link to an alternative query-index JSON"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_8193253b5207"
+  ],
+  "usage": "Insider guides and directory pages.",
+  "reuseGuidance": "Searches title, description and path in /query-index.json (or the linked index) and syncs ?q= in the URL."
+}

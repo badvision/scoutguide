@@ -1,0 +1,22 @@
+{
+  "variantName": "offering-columns",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image + heading",
+    "purpose": "service columns each with photo, heading and expandable feature rows"
+  },
+  "contentPattern": {
+    "structure": "one row per column: image | heading and a list of features (first line = label, nested list or text after a line break = details)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_294c9522a852"
+  ],
+  "usage": "Print / Digital / Community offering columns on the Advertise page.",
+  "reuseGuidance": "Use for 2-4 offering columns with expandable feature lists."
+}

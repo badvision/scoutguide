@@ -1,0 +1,103 @@
+.hero-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+  overflow: hidden;
+}
+
+.hero-banner .hero-banner-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  line-height: 0;
+}
+
+.hero-banner .hero-banner-media picture,
+.hero-banner .hero-banner-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* scrim keeps text readable over the photo */
+.hero-banner:not(.no-image) .hero-banner-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0 0 0 / 25%);
+}
+
+.hero-banner .hero-banner-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+  padding: 48px 24px;
+  box-sizing: border-box;
+}
+
+.hero-banner .hero-banner-content {
+  text-align: center;
+}
+
+.hero-banner:not(.no-image) .hero-banner-content {
+  color: #fff;
+}
+
+.hero-banner .hero-banner-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+/* dark: heavier scrim, compact band with centered headline + CTA */
+.hero-banner.dark {
+  min-height: 160px;
+}
+
+.hero-banner.dark .hero-banner-media::after {
+  background-color: rgb(0 0 0 / 45%);
+}
+
+/* boxed-text-right: content in a translucent light box on the right */
+.hero-banner.boxed-text-right {
+  min-height: 560px;
+  justify-content: flex-end;
+}
+
+.hero-banner.boxed-text-right .hero-banner-media::after {
+  display: none;
+}
+
+.hero-banner.boxed-text-right .hero-banner-inner {
+  max-width: none;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-banner.boxed-text-right .hero-banner-content {
+  color: inherit;
+  text-align: left;
+  padding: 40px 32px;
+  background-color: rgb(255 255 255 / 80%);
+}
+
+@media (width >= 900px) {
+  .hero-banner {
+    min-height: 540px;
+  }
+
+  .hero-banner.dark {
+    min-height: 200px;
+  }
+
+  .hero-banner.boxed-text-right {
+    min-height: 960px;
+  }
+
+  .hero-banner.boxed-text-right .hero-banner-content {
+    width: 46%;
+    padding: 64px 72px;
+  }
+}

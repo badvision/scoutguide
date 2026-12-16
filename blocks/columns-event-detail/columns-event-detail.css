@@ -1,0 +1,46 @@
+.columns-event-detail .columns-event-detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.columns-event-detail .columns-event-detail-media {
+  line-height: 0;
+}
+
+.columns-event-detail .columns-event-detail-media img {
+  width: 100%;
+  height: auto;
+}
+
+.columns-event-detail .columns-event-detail-content > :first-child {
+  margin-top: 0;
+}
+
+.columns-event-detail .columns-event-detail-date {
+  text-transform: uppercase;
+}
+
+.columns-event-detail .columns-event-detail-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* light: poster-style media boxed on a pale panel */
+.columns-event-detail.light .columns-event-detail-content picture {
+  display: block;
+  padding: 16px;
+  border: 1px solid #ddd;
+  background-color: var(--light-color, #f7f7f7);
+}
+
+@media (width >= 900px) {
+  .columns-event-detail .columns-event-detail-row {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .columns-event-detail .columns-event-detail-row > div {
+    flex: 1;
+  }
+}

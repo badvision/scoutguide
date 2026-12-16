@@ -1,0 +1,38 @@
+.pagination .pagination-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
+.pagination .pagination-item > a,
+.pagination .pagination-item > span,
+.pagination .pagination-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 40px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  background-color: #f1f1f1;
+  color: inherit;
+  text-decoration: none;
+}
+
+.pagination .pagination-ellipsis {
+  padding: 0 12px;
+}
+
+.pagination .pagination-current > a,
+.pagination .pagination-current > span {
+  background-color: #000;
+  color: #fff;
+}
+
+.pagination .pagination-item > a:hover {
+  text-decoration: underline;
+}

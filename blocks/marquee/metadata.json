@@ -1,0 +1,28 @@
+{
+  "variantName": "marquee",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "",
+    "purpose": "dark band of short stats scrolling as a ticker, or a static row of labelled links"
+  },
+  "contentPattern": {
+    "structure": "a list of items (or one item per cell/paragraph); alt: a label item followed by links"
+  },
+  "options": [
+    {
+      "class": "alt",
+      "label": "Alt"
+    }
+  ],
+  "memberVariantIds": [
+    "v_3feee49160a4",
+    "v_d0da2fec71c5"
+  ],
+  "usage": "Audience stats ticker and reader interests row on the Advertise page.",
+  "reuseGuidance": "Default scrolls continuously (pauses on hover, static for reduced motion). Use alt for a static divided row."
+}

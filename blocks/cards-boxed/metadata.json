@@ -1,0 +1,28 @@
+{
+  "variantName": "cards-boxed",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + image + heading",
+    "purpose": "boxed cards with image and short text, each linking to a detail page"
+  },
+  "contentPattern": {
+    "structure": "one row per card: image | body (date, title, link). testimonial: optional round portrait | heading, quote, attribution, video button link"
+  },
+  "options": [
+    {
+      "class": "testimonial",
+      "label": "Testimonial"
+    }
+  ],
+  "memberVariantIds": [
+    "v_dae6a720dcf0",
+    "v_f399474592db"
+  ],
+  "usage": "Upcoming event cards on market events pages; advertiser testimonial cards on the Advertise page (testimonial).",
+  "reuseGuidance": "Use for 3-up boxed cards. Use the testimonial option for quote cards with a CTA button."
+}

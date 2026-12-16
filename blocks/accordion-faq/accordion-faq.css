@@ -1,0 +1,102 @@
+.accordion-faq .accordion-faq-items {
+  display: flex;
+  flex-direction: column;
+}
+
+.accordion-faq details {
+  border: 1px solid #dadada;
+}
+
+.accordion-faq details + details {
+  margin-top: -1px;
+}
+
+.accordion-faq details p {
+  margin-bottom: 0.8em;
+}
+
+.accordion-faq details summary {
+  position: relative;
+  padding: 8px 46px 8px 16px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion-faq details summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-faq details summary::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  transform: translateY(-50%) rotate(135deg);
+  width: 6px;
+  height: 6px;
+  border: 2px solid;
+  border-width: 2px 2px 0 0;
+  transition: transform 0.2s;
+}
+
+.accordion-faq details[open] summary::after {
+  transform: translateY(-50%) rotate(-45deg);
+}
+
+.accordion-faq .accordion-faq-item-body {
+  padding: 0 16px;
+}
+
+.accordion-faq .accordion-faq-intro img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.accordion-faq .accordion-faq-footer {
+  margin-top: 32px;
+}
+
+/* intro-image-left: intro (heading + image) beside the question list */
+.accordion-faq.intro-image-left {
+  display: grid;
+  gap: 32px;
+}
+
+.accordion-faq.intro-image-left details {
+  border: 0;
+}
+
+.accordion-faq.intro-image-left details + details {
+  margin-top: 12px;
+}
+
+.accordion-faq.intro-image-left details summary {
+  padding: 16px 16px 16px 48px;
+}
+
+.accordion-faq.intro-image-left details summary::after {
+  content: '+';
+  left: 16px;
+  right: auto;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  border: 1px solid;
+  border-radius: 50%;
+  font-size: 14px;
+  line-height: 16px;
+  text-align: center;
+}
+
+.accordion-faq.intro-image-left details[open] summary::after {
+  content: '\2212';
+  transform: translateY(-50%);
+}
+
+@media (width >= 900px) {
+  .accordion-faq.intro-image-left {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}

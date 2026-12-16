@@ -1,0 +1,22 @@
+{
+  "variantName": "embed-issuu",
+  "baseBlock": "embed",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "video",
+    "purpose": "embedded Issuu flipbook of the printed guide"
+  },
+  "contentPattern": {
+    "structure": "one cell: a link to the Issuu publication (issuu.com/<user>/docs/<doc>); an optional picture becomes a click-to-load cover"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_48f77e15343d"
+  ],
+  "usage": "Virtual guide pages for each market and the 100 Cities page.",
+  "reuseGuidance": "Use for any Issuu publication; the player loads lazily near the viewport (or on click when a cover image is authored)."
+}

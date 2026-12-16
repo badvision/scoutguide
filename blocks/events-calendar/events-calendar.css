@@ -1,0 +1,202 @@
+.events-calendar .events-calendar-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid currentcolor;
+}
+
+.events-calendar .events-calendar-search {
+  display: flex;
+  flex: 1 1 320px;
+  gap: 8px;
+}
+
+.events-calendar .events-calendar-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  font: inherit;
+}
+
+.events-calendar .events-calendar-toolbar button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.events-calendar .events-calendar-views {
+  display: flex;
+  gap: 8px;
+}
+
+.events-calendar .events-calendar-views button[aria-selected='true'] {
+  text-decoration: underline;
+}
+
+.events-calendar .events-calendar-empty {
+  padding: 16px 0;
+}
+
+/* view switching */
+.events-calendar[data-view='list'] .events-calendar-month,
+.events-calendar[data-view='month'] .events-calendar-list,
+.events-calendar[data-view='month'] .events-calendar-empty {
+  display: none;
+}
+
+/* list view */
+.events-calendar .events-calendar-month-heading {
+  margin: 32px 0 16px;
+  text-transform: uppercase;
+}
+
+.events-calendar .events-calendar-events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.events-calendar .events-calendar-event {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.events-calendar .events-calendar-event-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-transform: uppercase;
+}
+
+.events-calendar .events-calendar-event-daynum {
+  font-size: 1.5em;
+}
+
+.events-calendar .events-calendar-event-body > * {
+  margin: 0 0 8px;
+}
+
+.events-calendar .events-calendar-event-image {
+  grid-column: 2;
+  line-height: 0;
+}
+
+.events-calendar .events-calendar-event-image img {
+  width: 100%;
+  height: auto;
+}
+
+/* month view */
+.events-calendar .events-calendar-month-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.events-calendar .events-calendar-month-label {
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.events-calendar .events-calendar-prev,
+.events-calendar .events-calendar-next {
+  background: none;
+  border: 0;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+
+.events-calendar .events-calendar-prev::before {
+  content: '\2190';
+}
+
+.events-calendar .events-calendar-next::before {
+  content: '\2192';
+}
+
+.events-calendar .events-calendar-grid-wrapper {
+  overflow-x: auto;
+}
+
+.events-calendar .events-calendar-grid {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.events-calendar .events-calendar-grid th {
+  padding: 8px 4px;
+}
+
+.events-calendar .events-calendar-grid td {
+  height: 96px;
+  padding: 4px;
+  vertical-align: top;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.events-calendar .events-calendar-grid td.other-month {
+  opacity: 0.5;
+}
+
+.events-calendar .events-calendar-grid td ul {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  text-align: left;
+  font-size: 0.85em;
+}
+
+.events-calendar .events-calendar-grid td p {
+  margin: 0 0 4px;
+}
+
+.events-calendar .events-calendar-dow-short {
+  display: none;
+}
+
+@media (width < 900px) {
+  .events-calendar .events-calendar-dow-long {
+    display: none;
+  }
+
+  .events-calendar .events-calendar-dow-short {
+    display: inline;
+  }
+
+  .events-calendar .events-calendar-grid td {
+    height: 56px;
+  }
+
+  .events-calendar .events-calendar-grid td ul {
+    display: none;
+  }
+
+  .events-calendar .events-calendar-grid td.has-events .events-calendar-daynum::after {
+    content: '';
+    display: block;
+    width: 6px;
+    height: 6px;
+    margin: 4px auto 0;
+    border-radius: 50%;
+    background: currentcolor;
+  }
+}
+
+@media (width >= 900px) {
+  .events-calendar .events-calendar-event {
+    grid-template-columns: 72px 1fr 280px;
+  }
+
+  .events-calendar .events-calendar-event-image {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}

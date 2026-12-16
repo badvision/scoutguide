@@ -1,0 +1,33 @@
+{
+  "variantName": "hero-banner",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "large",
+    "structure": "heading + link",
+    "purpose": "full-bleed photo banner with headline, subline and CTA"
+  },
+  "contentPattern": {
+    "structure": "background image | content (optional eyebrow, heading, subline, CTA link); image and content may be in one row or two"
+  },
+  "options": [
+    {
+      "class": "dark",
+      "label": "Dark"
+    },
+    {
+      "class": "boxed-text-right",
+      "label": "Boxed Text Right"
+    }
+  ],
+  "memberVariantIds": [
+    "v_1ae609cc985e",
+    "v_0990bd986530",
+    "v_833de91e665b"
+  ],
+  "usage": "Top of the homepage, market landing and campaign pages; inline newsletter banners in articles (dark); Advertise intro (boxed-text-right).",
+  "reuseGuidance": "Use dark for a compact band with centered text over a dimmed photo, boxed-text-right for a long text box over the photo."
+}

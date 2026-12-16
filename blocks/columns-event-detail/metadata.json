@@ -1,0 +1,29 @@
+{
+  "variantName": "columns-event-detail",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + heading",
+    "purpose": "event detail header: event photo beside title, date/time, description and venue"
+  },
+  "contentPattern": {
+    "structure": "one row: image | title heading, date/time paragraph, description, venue and links"
+  },
+  "options": [
+    {
+      "class": "light",
+      "label": "Light"
+    }
+  ],
+  "memberVariantIds": [
+    "v_590c1c86c000",
+    "v_c1e5a4d79021",
+    "v_c1e5a4d79021-1"
+  ],
+  "usage": "Event detail pages and featured event modules.",
+  "reuseGuidance": "Use for any single event header. Use light when the event image is a poster placed inside the detail column."
+}

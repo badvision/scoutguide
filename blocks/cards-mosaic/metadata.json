@@ -1,0 +1,22 @@
+{
+  "variantName": "cards-mosaic",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + heading",
+    "purpose": "photo tiles with overlaid captions; first tile large, others stacked beside it"
+  },
+  "contentPattern": {
+    "structure": "one row per tile: image | caption with link. First row is the large feature tile"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_5ddfe4062f4e"
+  ],
+  "usage": "Gift guide and featured article tiles on the homepage and market landing pages.",
+  "reuseGuidance": "Use for a featured-plus-two editorial mosaic. More tiles flow into the right column grid."
+}

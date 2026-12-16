@@ -1,0 +1,33 @@
+{
+  "variantName": "events-calendar",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading + button",
+    "purpose": "snapshot listing of market events with a searchable list view and month view (stands in for The Events Calendar)"
+  },
+  "contentPattern": {
+    "structure": "one row per event: date (\"December 16, 2026 @ 6:00 PM - 8:30 PM\") | title with link | venue | optional image | optional description. Optional single-cell row first for intro; a single-cell row last overrides the empty-state message"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_cb4262b49fba",
+    "v_74479f244f60",
+    "v_27fc69f5c59e",
+    "v_43d3fabea496",
+    "v_166905098673",
+    "v_27fc69f5c59e-1",
+    "v_28256660e7eb",
+    "v_3b72a241922b",
+    "v_d2791209bc3d",
+    "v_d2791209bc3d-1",
+    "v_dcdacf57732e",
+    "v_fab6df6d2d14"
+  ],
+  "usage": "Market events listing pages and the calendar on event detail pages.",
+  "reuseGuidance": "Author the events as rows; no live API calls. Add the month class to open the month view first."
+}

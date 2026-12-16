@@ -1,0 +1,22 @@
+{
+  "variantName": "columns-text",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + text + heading",
+    "purpose": "a fixed set of text columns, each with eyebrow, heading and paragraph"
+  },
+  "contentPattern": {
+    "structure": "one row with one cell per column: eyebrow paragraph, heading, paragraph, optional link"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_de312ccff5f7"
+  ],
+  "usage": "Three-column value propositions on the homepage.",
+  "reuseGuidance": "Use for 2-4 parallel text columns without images."
+}

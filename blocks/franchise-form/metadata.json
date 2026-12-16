@@ -1,0 +1,28 @@
+{
+  "variantName": "franchise-form",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "field + button",
+    "purpose": "lead capture form (franchise inquiry, careers) rendered natively without third-party form scripts"
+  },
+  "contentPattern": {
+    "structure": "rows: intro cell; field rows Label | type | options or placeholder | required; config rows action | URL, embed | URL, submit | label, redirect | URL; or a trailing single-cell submit link"
+  },
+  "options": [
+    {
+      "class": "panel",
+      "label": "Panel"
+    }
+  ],
+  "memberVariantIds": [
+    "v_42236716e33f",
+    "v_24cb11f9e231"
+  ],
+  "usage": "Careers application and franchise inquiry form pages.",
+  "reuseGuidance": "Use for any Gravity Forms/HubSpot form: action posts natively, embed loads the hosted form only on click. Use panel for a short single-column form on a tinted panel."
+}

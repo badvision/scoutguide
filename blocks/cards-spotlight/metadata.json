@@ -1,0 +1,22 @@
+{
+  "variantName": "cards-spotlight",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + image + heading + text",
+    "purpose": "horizontally scrolling row of business profile cards"
+  },
+  "contentPattern": {
+    "structure": "one row per business: image | name (linked heading) and tags (market, category)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_ca2bc25b3719"
+  ],
+  "usage": "Business spotlight rows on the homepage and market landing pages.",
+  "reuseGuidance": "Use for a scrollable rail of profile cards; shows six per view on desktop."
+}

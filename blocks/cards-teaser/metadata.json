@@ -1,0 +1,22 @@
+{
+  "variantName": "cards-teaser",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "link + image",
+    "purpose": "four-up grid of square image teasers linking to detail pages"
+  },
+  "contentPattern": {
+    "structure": "one row per teaser: linked image | optional caption"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_9a767c706cd2"
+  ],
+  "usage": "Related guide/article teasers (city guide covers) on the homepage.",
+  "reuseGuidance": "Use for image-led teaser grids; captions are optional."
+}

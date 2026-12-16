@@ -1,0 +1,55 @@
+.cards-boxed > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+.cards-boxed .cards-boxed-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--light-color, #f5f4f2);
+}
+
+.cards-boxed .cards-boxed-card-image {
+  line-height: 0;
+}
+
+.cards-boxed .cards-boxed-card-image img {
+  width: 100%;
+  aspect-ratio: 8 / 3;
+  object-fit: cover;
+}
+
+.cards-boxed .cards-boxed-card-body {
+  padding: 16px;
+  text-align: center;
+}
+
+/* testimonial: bordered quote cards with an optional round portrait */
+.cards-boxed.testimonial .cards-boxed-card {
+  background-color: var(--background-color, #fff);
+  border: 1px solid currentcolor;
+  padding: 32px 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.cards-boxed.testimonial .cards-boxed-card-image img {
+  width: 180px;
+  height: 180px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+@media (width >= 900px) {
+  .cards-boxed > ul {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cards-boxed.testimonial > ul {
+    align-items: center;
+  }
+}

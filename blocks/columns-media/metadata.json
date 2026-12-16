@@ -1,0 +1,26 @@
+{
+  "variantName": "columns-media",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "text + heading + link",
+    "purpose": "text column paired side by side with a photo or embedded video"
+  },
+  "contentPattern": {
+    "structure": "one or more rows: media (picture or YouTube/Vimeo link) | heading, subline, copy and CTA; either order"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_955b8048e094",
+    "v_64b7e3392fdd",
+    "v_76db38a36da6",
+    "v_bec260f39271",
+    "v_892087a12392"
+  ],
+  "usage": "About, Advertise and market Hello/About pages.",
+  "reuseGuidance": "Use for 50/50 media + text. A cell holding only a YouTube or Vimeo link becomes a lazy video player."
+}

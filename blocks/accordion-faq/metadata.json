@@ -1,0 +1,28 @@
+{
+  "variantName": "accordion-faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "dense",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading + list + link",
+    "purpose": "stacked expandable question/answer rows (legal rights lists, FAQs)"
+  },
+  "contentPattern": {
+    "structure": "one row per question: question | answer. Optional single-cell rows before the questions hold intro content (eyebrow, heading, image); a single-cell row after them holds a CTA link"
+  },
+  "options": [
+    {
+      "class": "intro-image-left",
+      "label": "Intro Image Left"
+    }
+  ],
+  "memberVariantIds": [
+    "v_ed9790e1b540",
+    "v_fcb35cccea03"
+  ],
+  "usage": "Cookie and privacy policy rights lists; the Advertise FAQ with heading and photo beside the questions (intro-image-left).",
+  "reuseGuidance": "Use for any expandable Q/A or disclosure list. Add intro-image-left when a heading and photo sit beside the questions."
+}

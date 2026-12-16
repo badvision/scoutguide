@@ -1,0 +1,22 @@
+{
+  "variantName": "pagination",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "list + link",
+    "purpose": "numbered pagination for article listings"
+  },
+  "contentPattern": {
+    "structure": "a list of page links (numbers, ..., Next/Previous); the unlinked item or the link to the current page is the current page"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_e3663f342333"
+  ],
+  "usage": "Market editorial index listings.",
+  "reuseGuidance": "Use under any paged listing; links are authored, not computed."
+}
