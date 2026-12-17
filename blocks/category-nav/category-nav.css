@@ -1,4 +1,4 @@
-.category-nav nav > ul {
+.category-nav nav ul {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -27,7 +27,7 @@
 }
 
 @media (width < 600px) {
-  .category-nav nav > ul {
+  .category-nav nav ul {
     flex-wrap: nowrap;
     justify-content: flex-start;
     overflow-x: auto;
