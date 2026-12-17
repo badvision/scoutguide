@@ -1,0 +1,12 @@
+{
+  "type": "da",
+  "sites": {
+    "scoutguide": {
+      "previewOrg": "badvision",
+      "previewSite": "scoutguide",
+      "contentHostUrl": "https://content.da.live/badvision/scoutguide/",
+      "botProtected": true,
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+    }
+  }
+}
