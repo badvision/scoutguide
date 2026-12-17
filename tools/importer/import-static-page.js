@@ -77,7 +77,7 @@ const PAGE_TEMPLATE = {
     {
       "name": "embed-issuu",
       "instances": [
-        ".fl-builder-content-primary .fl-module-html:has(iframe[src*=\"issuu.com\"])"
+        ":is(.fl-builder-content-primary, #fl-main-content) .fl-module-html:has(iframe[src*=\"issuu.com\"])"
       ],
       "pageInstances": {
         "https://thescoutguide.com/100-cities/": [
@@ -260,7 +260,7 @@ const PAGE_TEMPLATE = {
     {
       "name": "accordion-faq",
       "instances": [
-        ".fl-builder-content-primary div.accordions"
+        ":is(.fl-builder-content-primary, #fl-main-content) div.accordions"
       ],
       "pageInstances": {
         "https://thescoutguide.com/advertise/": [

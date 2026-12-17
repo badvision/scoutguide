@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-17T01:08:58.505Z",
+  "families": {
+    "category": {
+      "census": 32,
+      "redirected": 0,
+      "toImport": 32,
+      "imported": 31,
+      "notYetImported": 1,
+      "sourceErrors": 1
+    },
+    "directory-category": {
+      "census": 183,
+      "redirected": 183,
+      "toImport": 0,
+      "imported": 0,
+      "notYetImported": 0,
+      "sourceErrors": 0
+    },
+    "directory": {
+      "census": 5496,
+      "redirected": 0,
+      "toImport": 5496,
+      "imported": 60,
+      "notYetImported": 5436,
+      "sourceErrors": 0
+    },
+    "markets": {
+      "census": 721,
+      "redirected": 0,
+      "toImport": 721,
+      "imported": 70,
+      "notYetImported": 651,
+      "sourceErrors": 0
+    },
+    "page": {
+      "census": 68,
+      "redirected": 0,
+      "toImport": 68,
+      "imported": 68,
+      "notYetImported": 0,
+      "sourceErrors": 0
+    },
+    "post": {
+      "census": 15070,
+      "redirected": 0,
+      "toImport": 15070,
+      "imported": 67,
+      "notYetImported": 15003,
+      "sourceErrors": 1
+    },
+    "post_tag": {
+      "census": 14206,
+      "redirected": 14206,
+      "toImport": 0,
+      "imported": 0,
+      "notYetImported": 0,
+      "sourceErrors": 0
+    },
+    "tribe_events": {
+      "census": 9369,
+      "redirected": 1,
+      "toImport": 9368,
+      "imported": 60,
+      "notYetImported": 9308,
+      "sourceErrors": 2
+    }
+  },
+  "total": {
+    "census": 45145,
+    "redirected": 14390,
+    "toImport": 30755,
+    "imported": 356,
+    "notYetImported": 30399,
+    "sourceErrors": 4
+  }
+}

@@ -40,9 +40,9 @@ const PAGE_TEMPLATE = {
     {
       "name": "franchise-form",
       "instances": [
-        ".fl-builder-content-primary .fl-module-uabb-gravity-form",
-        ".fl-builder-content-primary .fl-module-gravity-form",
-        ".fl-builder-content-primary .fl-module-html:has(.hbspt-form)"
+        ":is(.fl-builder-content-primary, #fl-main-content) .fl-module-uabb-gravity-form",
+        ":is(.fl-builder-content-primary, #fl-main-content) .fl-module-gravity-form",
+        ":is(.fl-builder-content-primary, #fl-main-content) .fl-module-html:has(.hbspt-form)"
       ],
       "pageInstances": {
         "https://thescoutguide.com/contact/": [

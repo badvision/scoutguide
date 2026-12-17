@@ -433,6 +433,13 @@ function buildEventRows(document, element) {
 export default function parse(element, { document }) {
   const eventLayout = isEventLayout(element);
   stripNoise(element);
+  // Rich text pasted with <div> paragraphs (no <p>): make them paragraphs so they are collected.
+  element.querySelectorAll('.uabb-text-editor div, .fl-rich-text div').forEach((div) => {
+    if (!textOf(div) || div.querySelector('p, h1, h2, h3, h4, h5, h6, ul, ol, div, table, blockquote')) return;
+    const p = document.createElement('p');
+    p.append(...div.childNodes);
+    div.replaceWith(p);
+  });
   const cells = eventLayout ? buildEventRows(document, element) : buildColumnRows(document, element);
   if (!cells.length) { element.remove(); return; }
   const block = WebImporter.Blocks.createBlock(document, { name: 'columns-event-detail', cells });

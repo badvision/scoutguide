@@ -289,8 +289,9 @@ header .nav-drawer-search .nav-search-toggle img {
 
 /* desktop: hamburger left, centered logo, search right, sticky bar */
 @media (width >= 900px) {
+  /* reserve the full bar (75.4px + 0.5vw top padding) so it never covers the page's first row */
   header:has(.nav-wrapper) {
-    height: calc(54.4px + 0.5vw);
+    height: calc(75.4px + 0.5vw);
   }
 
   header .header {

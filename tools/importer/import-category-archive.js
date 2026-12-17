@@ -3,6 +3,7 @@
 // Import script for template "category-archive" (generated from tools/importer/page-templates.json).
 
 import categoryNavParser from './parsers/category-nav.js';
+import cardsTeaserParser from './parsers/cards-teaser.js';
 import scoutguideCleanupTransformer from './transformers/scoutguide-cleanup.js';
 import scoutguideSectionsTransformer from './transformers/scoutguide-sections.js';
 
@@ -62,6 +63,12 @@ const PAGE_TEMPLATE = {
           "body > div.fl-page > div.fl-builder-content.fl-builder-content-1615.fl-builder-global-templates-locked"
         ]
       }
+    },
+    {
+      "name": "cards-teaser",
+      "instances": [
+        ":is(.fl-builder-content-primary, #fl-main-content) .uabb-blog-posts.uabb-blog-posts-grid"
+      ]
     }
   ],
   "sections": [
@@ -1083,6 +1090,7 @@ const PAGE_TEMPLATE = {
 
 const parsers = {
   'category-nav': categoryNavParser,
+  'cards-teaser': cardsTeaserParser,
 };
 // Late transformers change the DOM (section <hr> markers, shared fragments), so their beforeTransform
 // runs after block discovery.

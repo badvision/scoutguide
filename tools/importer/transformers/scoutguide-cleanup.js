@@ -13,7 +13,8 @@
  *   1. the per-page cleanup recorded at scoping (template.pageCleanup, keyed by URL),
  *      replayed selector-by-selector, skipping selectors matching zero or several nodes;
  *   2. catalog cleanup rules (late consent/popup overlays), applied only outside main
- *      content and only for pages that have no per-page cleanup entry.
+ *      content and only for pages that have no per-page cleanup entry;
+ *   3. mobile-only photo modules duplicating desktop-only artwork.
  * afterTransform: removes site chrome, tracking markup and wp-login links.
  */
 
@@ -161,6 +162,12 @@ export default function transform(hookName, element, payload) {
         });
       });
     }
+
+    // 3. Mobile-only photo modules re-cut the artwork of a desktop-only row (market heroes):
+    //    EDS serves one markup, so the desktop artwork is kept and the mobile duplicates dropped.
+    if (document.querySelector('.fl-visible-desktop')) {
+      removeAll(document, '.fl-module-photo.fl-visible-mobile:not(.fl-visible-desktop):not(.fl-visible-large)', (el) => !(el.textContent || '').trim());
+    }
   }
 
   if (hookName === 'afterTransform') {
@@ -200,6 +207,20 @@ export default function transform(hookName, element, payload) {
     // Skip links and a11y live regions.
     removeAll(root, 'a.fl-screen-reader-text, a.skip-link, a[href="#fl-main-content"], .screen-reader-shortcut');
     removeAll(root, '#a11y-speak-intro-text, .a11y-speak-region, .uabb-js-breakpoint');
+    // Beaver Builder's visually hidden "(opens in new tab)" suffix inside link text.
+    removeAll(root, '.fl-new-tab-notice');
+
+    // Beaver Builder / UABB button modules left in default content (block parsers handle their
+    // own): authored emphasis makes EDS decorate the link as a (secondary, outlined) button.
+    // Long labels are button modules the site styles as plain text links (e.g. "Visit Our Online
+    // Store to Shop Your Favorite City Guides"): left as links.
+    safeQueryAll(root, 'a.fl-button, a.uabb-button').forEach((a) => {
+      const label = (a.textContent || '').replace(/\s+/g, ' ').trim();
+      if (a.closest('table, em, strong') || !label || label.length > 40) return;
+      const em = document.createElement('em');
+      a.replaceWith(em);
+      em.append(a);
+    });
 
     // UABB off-canvas menu / search overlays left outside main.
     removeAll(root, '.uabb-off-canvas-menu, .uabb-offcanvas-overlay, .uabb-search-overlay', isOutsideMain);
@@ -216,7 +237,7 @@ export default function transform(hookName, element, payload) {
       const h = el.getAttribute('height');
       return !src
         || src === 'about:blank'
-        || /googletagmanager|doubleclick|facebook\.com\/tr|analytics|osano/i.test(src)
+        || /googletagmanager|doubleclick|facebook\.com\/tr|analytics|osano|recaptcha/i.test(src)
         || /^__(usp|tcf|gpp)/i.test(name)
         || /^gform_ajax_frame/i.test(name)
         || style.includes('display:none')

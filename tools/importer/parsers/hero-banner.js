@@ -115,6 +115,12 @@ function collectContent(document, root, options = {}) {
     if (tag === 'A') {
       if (!hasHref(node) || !textOf(node)) return;
       const p = makeLinkParagraph(document, linkHref(node), textOf(node));
+      // button modules: authored emphasis so EDS decorates the CTA as a button
+      if (textOf(node).length <= 40) {
+        const em = document.createElement('em');
+        em.append(p.firstElementChild);
+        p.append(em);
+      }
       p.excatOrigin = node;
       out.push(p);
       return;

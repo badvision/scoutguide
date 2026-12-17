@@ -109,7 +109,7 @@ const PAGE_TEMPLATE = {
     {
       "name": "hero-banner",
       "instances": [
-        ".fl-builder-content-primary .fl-node-4m21pyd9zcst"
+        ":is(.fl-builder-content-primary, #fl-main-content) .fl-node-4m21pyd9zcst"
       ],
       "pageInstances": {
         "https://thescoutguide.com/hunt-country/advertise/": [
@@ -123,7 +123,7 @@ const PAGE_TEMPLATE = {
     {
       "name": "columns-event-detail",
       "instances": [
-        ".fl-builder-content-primary .fl-node-q3s9migto8ky"
+        ":is(.fl-builder-content-primary, #fl-main-content) .fl-node-q3s9migto8ky"
       ],
       "pageInstances": {
         "https://thescoutguide.com/hunt-country/advertise/": [
@@ -137,7 +137,7 @@ const PAGE_TEMPLATE = {
     {
       "name": "cards-teaser",
       "instances": [
-        ".fl-builder-content-primary .fl-node-ud1n75z0ivwo"
+        ":is(.fl-builder-content-primary, #fl-main-content) .fl-node-ud1n75z0ivwo"
       ],
       "pageInstances": {
         "https://thescoutguide.com/hunt-country/advertise/": [
@@ -172,7 +172,7 @@ const PAGE_TEMPLATE = {
       "id": "row-1",
       "name": "row-1",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(1)",
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(1)",
         "#fl-main-content"
       ],
       "style": null,
@@ -197,7 +197,7 @@ const PAGE_TEMPLATE = {
       "id": "row-2",
       "name": "row-2",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(2)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(2)"
       ],
       "style": null,
       "blocks": [
@@ -221,7 +221,7 @@ const PAGE_TEMPLATE = {
       "id": "row-3",
       "name": "row-3",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(3)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(3)"
       ],
       "style": null,
       "blocks": [
@@ -245,7 +245,7 @@ const PAGE_TEMPLATE = {
       "id": "row-4",
       "name": "row-4",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(4)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(4)"
       ],
       "style": null,
       "blocks": [
@@ -269,7 +269,7 @@ const PAGE_TEMPLATE = {
       "id": "row-5",
       "name": "row-5",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(5)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(5)"
       ],
       "style": null,
       "blocks": [
@@ -293,7 +293,7 @@ const PAGE_TEMPLATE = {
       "id": "row-6",
       "name": "row-6",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(6)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(6)"
       ],
       "style": null,
       "blocks": [
@@ -317,7 +317,7 @@ const PAGE_TEMPLATE = {
       "id": "row-7",
       "name": "row-7",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(7)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(7)"
       ],
       "style": null,
       "blocks": [
@@ -341,7 +341,7 @@ const PAGE_TEMPLATE = {
       "id": "row-8",
       "name": "row-8",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(8)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(8)"
       ],
       "style": null,
       "blocks": [
@@ -365,7 +365,7 @@ const PAGE_TEMPLATE = {
       "id": "row-9",
       "name": "row-9",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(9)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(9)"
       ],
       "style": null,
       "blocks": [
@@ -389,7 +389,7 @@ const PAGE_TEMPLATE = {
       "id": "row-10",
       "name": "row-10",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(10)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(10)"
       ],
       "style": null,
       "blocks": [
@@ -413,7 +413,7 @@ const PAGE_TEMPLATE = {
       "id": "row-11",
       "name": "row-11",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(11)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(11)"
       ],
       "style": null,
       "blocks": [
@@ -437,7 +437,7 @@ const PAGE_TEMPLATE = {
       "id": "row-12",
       "name": "row-12",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(12)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(12)"
       ],
       "style": null,
       "blocks": [
@@ -461,7 +461,7 @@ const PAGE_TEMPLATE = {
       "id": "row-13",
       "name": "row-13",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(13)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(13)"
       ],
       "style": null,
       "blocks": [
@@ -485,7 +485,7 @@ const PAGE_TEMPLATE = {
       "id": "row-14",
       "name": "row-14",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(14)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(14)"
       ],
       "style": null,
       "blocks": [
@@ -509,7 +509,7 @@ const PAGE_TEMPLATE = {
       "id": "row-15",
       "name": "row-15",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(15)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(15)"
       ],
       "style": null,
       "blocks": [
@@ -533,7 +533,7 @@ const PAGE_TEMPLATE = {
       "id": "row-16",
       "name": "row-16",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(16)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(16)"
       ],
       "style": null,
       "blocks": [
@@ -557,7 +557,7 @@ const PAGE_TEMPLATE = {
       "id": "row-17",
       "name": "row-17",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(17)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(17)"
       ],
       "style": null,
       "blocks": [
@@ -581,7 +581,7 @@ const PAGE_TEMPLATE = {
       "id": "row-18",
       "name": "row-18",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(18)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(18)"
       ],
       "style": null,
       "blocks": [
@@ -605,7 +605,7 @@ const PAGE_TEMPLATE = {
       "id": "row-19",
       "name": "row-19",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(19)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(19)"
       ],
       "style": null,
       "blocks": [
@@ -629,7 +629,7 @@ const PAGE_TEMPLATE = {
       "id": "row-20",
       "name": "row-20",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(20)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(20)"
       ],
       "style": null,
       "blocks": [
@@ -653,7 +653,7 @@ const PAGE_TEMPLATE = {
       "id": "row-21",
       "name": "row-21",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(21)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(21)"
       ],
       "style": null,
       "blocks": [
@@ -677,7 +677,7 @@ const PAGE_TEMPLATE = {
       "id": "row-22",
       "name": "row-22",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(22)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(22)"
       ],
       "style": null,
       "blocks": [
@@ -701,7 +701,7 @@ const PAGE_TEMPLATE = {
       "id": "row-23",
       "name": "row-23",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(23)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(23)"
       ],
       "style": null,
       "blocks": [
@@ -725,7 +725,7 @@ const PAGE_TEMPLATE = {
       "id": "row-24",
       "name": "row-24",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(24)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(24)"
       ],
       "style": null,
       "blocks": [
@@ -749,7 +749,7 @@ const PAGE_TEMPLATE = {
       "id": "row-25",
       "name": "row-25",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(25)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(25)"
       ],
       "style": null,
       "blocks": [
@@ -773,7 +773,7 @@ const PAGE_TEMPLATE = {
       "id": "row-26",
       "name": "row-26",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(26)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(26)"
       ],
       "style": null,
       "blocks": [
@@ -797,7 +797,7 @@ const PAGE_TEMPLATE = {
       "id": "row-27",
       "name": "row-27",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(27)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(27)"
       ],
       "style": null,
       "blocks": [
@@ -821,7 +821,7 @@ const PAGE_TEMPLATE = {
       "id": "row-28",
       "name": "row-28",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(28)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(28)"
       ],
       "style": null,
       "blocks": [
@@ -845,7 +845,7 @@ const PAGE_TEMPLATE = {
       "id": "row-29",
       "name": "row-29",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(29)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(29)"
       ],
       "style": null,
       "blocks": [
@@ -869,7 +869,7 @@ const PAGE_TEMPLATE = {
       "id": "row-30",
       "name": "row-30",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(30)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(30)"
       ],
       "style": null,
       "blocks": [
@@ -893,7 +893,7 @@ const PAGE_TEMPLATE = {
       "id": "row-31",
       "name": "row-31",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(31)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(31)"
       ],
       "style": null,
       "blocks": [
@@ -917,7 +917,7 @@ const PAGE_TEMPLATE = {
       "id": "row-32",
       "name": "row-32",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(32)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(32)"
       ],
       "style": null,
       "blocks": [
@@ -941,7 +941,7 @@ const PAGE_TEMPLATE = {
       "id": "row-33",
       "name": "row-33",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(33)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(33)"
       ],
       "style": null,
       "blocks": [
@@ -965,7 +965,7 @@ const PAGE_TEMPLATE = {
       "id": "row-34",
       "name": "row-34",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(34)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(34)"
       ],
       "style": null,
       "blocks": [
@@ -989,7 +989,7 @@ const PAGE_TEMPLATE = {
       "id": "row-35",
       "name": "row-35",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(35)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(35)"
       ],
       "style": null,
       "blocks": [
@@ -1013,7 +1013,7 @@ const PAGE_TEMPLATE = {
       "id": "row-36",
       "name": "row-36",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(36)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(36)"
       ],
       "style": null,
       "blocks": [
@@ -1037,7 +1037,7 @@ const PAGE_TEMPLATE = {
       "id": "row-37",
       "name": "row-37",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(37)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(37)"
       ],
       "style": null,
       "blocks": [
@@ -1061,7 +1061,7 @@ const PAGE_TEMPLATE = {
       "id": "row-38",
       "name": "row-38",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(38)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(38)"
       ],
       "style": null,
       "blocks": [
@@ -1085,7 +1085,7 @@ const PAGE_TEMPLATE = {
       "id": "row-39",
       "name": "row-39",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(39)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(39)"
       ],
       "style": null,
       "blocks": [
@@ -1109,7 +1109,7 @@ const PAGE_TEMPLATE = {
       "id": "row-40",
       "name": "row-40",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(40)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(40)"
       ],
       "style": null,
       "blocks": [
@@ -1133,7 +1133,7 @@ const PAGE_TEMPLATE = {
       "id": "row-41",
       "name": "row-41",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(41)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(41)"
       ],
       "style": null,
       "blocks": [
@@ -1157,7 +1157,7 @@ const PAGE_TEMPLATE = {
       "id": "row-42",
       "name": "row-42",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(42)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(42)"
       ],
       "style": null,
       "blocks": [
@@ -1181,7 +1181,7 @@ const PAGE_TEMPLATE = {
       "id": "row-43",
       "name": "row-43",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(43)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(43)"
       ],
       "style": null,
       "blocks": [
@@ -1205,7 +1205,7 @@ const PAGE_TEMPLATE = {
       "id": "row-44",
       "name": "row-44",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(44)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(44)"
       ],
       "style": null,
       "blocks": [
@@ -1229,7 +1229,7 @@ const PAGE_TEMPLATE = {
       "id": "row-45",
       "name": "row-45",
       "selector": [
-        ".fl-builder-content-primary > .fl-row:nth-child(45)"
+        ":is(.fl-builder-content-primary, #fl-main-content > .fl-builder-content) > .fl-row:nth-child(45)"
       ],
       "style": null,
       "blocks": [

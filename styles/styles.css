@@ -309,6 +309,17 @@ main > .section:first-of-type {
   }
 }
 
+/* editorial post body (WordPress post content): 880px reading column; its subheads
+   are set in sentence case like the source theme, not uppercased */
+body.editorial-post main > .section:first-of-type > .default-content-wrapper {
+  max-width: 944px;
+}
+
+body.editorial-post main > .section:first-of-type > .default-content-wrapper :is(h2, h3, h4) {
+  font-size: var(--heading-font-size-l);
+  text-transform: none;
+}
+
 /* section metadata */
 main .section.light,
 main .section.highlight {

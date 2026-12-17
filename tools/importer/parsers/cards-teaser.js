@@ -190,16 +190,40 @@ function imageFromUrl(document, url, alt) {
  * (photo / UABB info-box modules with image, title, text, button).
  * Output: one row per card: image | body (pads the image cell when a card has none).
  */
+// Repeated post items (UABB blog-posts grid, FacetWP directory grid, Themer post grid/feed):
+// each item is one card (image | body), even though they all share one Beaver Builder column.
+const ITEM_SELECTOR = '.uabb-post-wrapper, .directory-post, .fl-post-grid-post, .fl-post-feed-post';
+
+function postItems(element) {
+  const items = [...element.querySelectorAll(ITEM_SELECTOR)]
+    .filter((n) => !n.parentElement || !n.parentElement.closest(ITEM_SELECTOR));
+  return items.length > 1 ? items : [];
+}
+
+function cardRow(nodes) {
+  const [media, text] = splitMedia(nodes);
+  const image = media.length ? [media[0]] : '';
+  // Additional images stay with the body so nothing is dropped.
+  const body = [...media.slice(1), ...text];
+  return [image, body.length ? body : ''];
+}
+
 function buildCards(document, element) {
   const rows = [];
+  const items = postItems(element);
   leafColumns(element).forEach((col) => {
+    // A column holding a post grid: one card per post; nothing else in that column is a card.
+    const colItems = items.filter((item) => col.contains(item));
+    if (colItems.length) {
+      colItems.forEach((item) => {
+        const nodes = collectContent(document, item);
+        if (nodes.length) rows.push(cardRow(nodes));
+      });
+      return;
+    }
+    if (items.some((item) => item.contains(col))) return;
     const nodes = collectContent(document, col);
-    if (!nodes.length) return;
-    const [media, text] = splitMedia(nodes);
-    const image = media.length ? [media[0]] : '';
-    // Additional images stay with the body so nothing is dropped.
-    const body = [...media.slice(1), ...text];
-    rows.push([image, body.length ? body : '']);
+    if (nodes.length) rows.push(cardRow(nodes));
   });
   return rows;
 }
@@ -208,8 +232,14 @@ export default function parse(element, { document }) {
   stripNoise(element);
   // Countdown timers are script-driven widgets with no authorable content.
   element.querySelectorAll('.fl-module-countdown').forEach((n) => n.remove());
+  // post grids (related posts, directory listings) are plain image + caption tiles: `posts` option
+  // with the source column count when the UABB grid declares one (uabb-post-grid-3 -> cols-3)
+  const gridCols = ((element.matches('[class*="uabb-post-grid-"]') ? element : element.querySelector('[class*="uabb-post-grid-"]'))
+    ?.className.match(/uabb-post-grid-(\d)/) || [])[1];
+  const options = ['posts', gridCols && `cols-${gridCols}`].filter(Boolean).join(', ');
+  const name = postItems(element).length ? `cards-teaser (${options})` : 'cards-teaser';
   const cells = buildCards(document, element);
   if (!cells.length) { element.remove(); return; }
-  const block = WebImporter.Blocks.createBlock(document, { name: 'cards-teaser', cells });
+  const block = WebImporter.Blocks.createBlock(document, { name, cells });
   element.replaceWith(block);
 }

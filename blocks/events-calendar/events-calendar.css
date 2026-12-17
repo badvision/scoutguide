@@ -51,6 +51,9 @@ main > .section > .events-calendar-wrapper {
   display: flex;
   flex: 1 1 320px;
   gap: 8px;
+
+  /* shrink below the input's intrinsic width on narrow screens (no horizontal scroll) */
+  min-width: 0;
 }
 
 .events-calendar .events-calendar-search input {

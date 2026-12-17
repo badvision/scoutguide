@@ -17,8 +17,10 @@
   line-height: 0;
 }
 
+/* media never upscales past its natural size (small icons / numerals stay small) */
 .columns-event-detail .columns-event-detail-media img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
 }
 
@@ -110,6 +112,16 @@ main .columns-event-detail .columns-event-detail-actions a:any-link:not(.button)
 
   .columns-event-detail .columns-event-detail-row > div {
     flex: 1;
+  }
+
+  /* media column shrinks to its image (at most half the row); text takes the rest */
+  .columns-event-detail .columns-event-detail-row > .columns-event-detail-media {
+    flex: 0 1 auto;
+    max-width: 50%;
+  }
+
+  .columns-event-detail .columns-event-detail-row > .columns-event-detail-media:only-child {
+    max-width: 100%;
   }
 
   .columns-event-detail .columns-event-detail-actions,

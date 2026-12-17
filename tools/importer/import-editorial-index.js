@@ -2,6 +2,7 @@
 /* global WebImporter */
 // Import script for template "editorial-index" (generated from tools/importer/page-templates.json).
 
+import cardsTeaserParser from './parsers/cards-teaser.js';
 import scoutguideCleanupTransformer from './transformers/scoutguide-cleanup.js';
 import scoutguideSectionsTransformer from './transformers/scoutguide-sections.js';
 
@@ -11,7 +12,14 @@ const PAGE_TEMPLATE = {
     "https://thescoutguide.com/editorial/"
   ],
   "description": "Editorial archive (/editorial/): category navigation and post grid",
-  "blocks": [],
+  "blocks": [
+    {
+      "name": "cards-teaser",
+      "instances": [
+        ":is(.fl-builder-content-primary, #fl-main-content) .uabb-blog-posts.uabb-blog-posts-grid"
+      ]
+    }
+  ],
   "sections": [
     {
       "id": "row-1",
@@ -790,7 +798,7 @@ const PAGE_TEMPLATE = {
 };
 
 const parsers = {
-
+  'cards-teaser': cardsTeaserParser,
 };
 // Late transformers change the DOM (section <hr> markers, shared fragments), so their beforeTransform
 // runs after block discovery.

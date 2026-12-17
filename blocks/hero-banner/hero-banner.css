@@ -53,6 +53,26 @@ main > .section > .hero-banner-wrapper:not(:has(.hero-banner.dark)) {
   color: #fff;
 }
 
+/* CTA over the photo: light outlined button (source Beaver Builder button module) */
+.hero-banner:not(.no-image, .long-text, .boxed-text-right) .hero-banner-content a.button:any-link {
+  border-color: #fff;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: var(--brand-label-letter-spacing);
+}
+
+.hero-banner:not(.no-image, .long-text, .boxed-text-right) .hero-banner-content a.button:hover,
+.hero-banner:not(.no-image, .long-text, .boxed-text-right) .hero-banner-content a.button:focus-visible {
+  border-color: #fff;
+  background-color: #fff;
+  color: var(--text-color);
+}
+
+/* credit line links (photo / business credit) stay light on the photo */
+.hero-banner:not(.no-image, .long-text, .boxed-text-right) .hero-banner-content a:any-link:not(.button) {
+  color: inherit;
+}
+
 .hero-banner .hero-banner-eyebrow,
 .hero-banner .hero-banner-label {
   text-transform: uppercase;

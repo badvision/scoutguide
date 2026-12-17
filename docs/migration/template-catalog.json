@@ -63,6 +63,34 @@
         "https://thescoutguide.com/travel-with-tsg/",
         "https://thescoutguide.com/womens-small-business-month-form/",
         "https://thescoutguide.com/your-town/"
+      ],
+      "learnings": [
+        {
+          "id": "l_b0e743af",
+          "kind": "section",
+          "grade": "unverified",
+          "claim": {
+            "id": "row-1",
+            "selector": [
+              "#fl-main-content",
+              ".fl-builder-content-primary > .fl-row:nth-child(1)"
+            ]
+          },
+          "note": "Beaver Builder rows are the sections",
+          "evidence": {
+            "template": "static-page",
+            "pages": 52,
+            "source": "selector-check",
+            "result": "172 section gap(s) still open"
+          },
+          "learnedAt": {
+            "run": "2026-12-16T19:04:32.557Z",
+            "template": "static-page",
+            "step": null,
+            "at": "2026-12-16T19:23:36.191Z"
+          },
+          "revoked": false
+        }
       ]
     },
     {
@@ -490,6 +518,79 @@
         "https://thescoutguide.com/tag/summer-gold/",
         "https://thescoutguide.com/tag/travel/"
       ]
+    }
+  ],
+  "siteLearnings": [
+    {
+      "id": "l_fc232741",
+      "kind": "parser",
+      "grade": "unverified",
+      "claim": {
+        "block": "section-metadata",
+        "fix": "vendored aem.js lacks section-metadata handling; scripts.js decorateSectionMetadata applies style classes"
+      },
+      "note": "site code fix found in pilot",
+      "evidence": {
+        "template": "static-page",
+        "pages": 0,
+        "source": "none",
+        "result": "no evidence"
+      },
+      "learnedAt": {
+        "run": "2026-12-16T19:04:32.557Z",
+        "template": "static-page",
+        "step": "pilot",
+        "at": "2026-12-16T19:41:53.048Z"
+      },
+      "revoked": false
+    },
+    {
+      "id": "l_e9d2c50b",
+      "kind": "cleanup",
+      "grade": "unverified",
+      "claim": {
+        "selectors": [
+          ".uabb-offcanvas"
+        ]
+      },
+      "wrong": true,
+      "note": "Off-canvas panels can hold the page's form: catalog pageCleanup must not remove a block target, and parsed blocks outside main are moved into main",
+      "evidence": {
+        "template": "form-page",
+        "pages": 0,
+        "source": "none",
+        "result": "no evidence"
+      },
+      "learnedAt": {
+        "run": "2026-12-16T19:04:32.557Z",
+        "template": "form-page",
+        "step": "pilot",
+        "at": "2026-12-16T22:13:47.614Z"
+      },
+      "revoked": false
+    },
+    {
+      "id": "l_9643bea7",
+      "kind": "parser",
+      "grade": "unverified",
+      "claim": {
+        "block": "columns-event-detail",
+        "fix": "event-page path: date line, description, venue/series, links; emoji imgs to characters; tribe-loading gif dropped"
+      },
+      "note": "pilot fix",
+      "evidence": {
+        "template": "event-detail",
+        "pages": 0,
+        "source": "none",
+        "result": "no evidence"
+      },
+      "learnedAt": {
+        "run": "2026-12-16T19:04:32.557Z",
+        "template": "event-detail",
+        "step": "import",
+        "at": "2026-12-16T22:34:46.893Z"
+      },
+      "revoked": false
     }
   ]
 }
