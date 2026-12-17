@@ -41,6 +41,12 @@ for (const fam of fs.readdirSync(famDir).map((f) => f.replace('.txt', ''))) {
     if (fam === 'post_tag') { redirects.push([new URL(url).pathname, '/editorial']); f.redirected += 1; continue; }
     if (fam === 'directory-category') { redirects.push([new URL(url).pathname, '/']); f.redirected += 1; continue; }
     if (fam === 'tribe_events' && toPath(url) === '/events') { redirects.push(['/events/', '/']); f.redirected += 1; continue; }
+    // Directory listings are stubs at the source (user decision 2026-12-17): 301 to /directory,
+    // except the listing pages already imported (kept until the user removes them).
+    if (fam === 'directory' && segs(url).length > 1) {
+      const p = new URL(url).pathname.replace(/\/+$/, '');
+      if (!fs.existsSync(`${repo}/content${p}.plain.html`)) { redirects.push([new URL(url).pathname, '/directory']); f.redirected += 1; continue; }
+    }
     const t = templateFor(fam, url);
     if (!t) continue;
     (bulk[t] ||= []).push(url);

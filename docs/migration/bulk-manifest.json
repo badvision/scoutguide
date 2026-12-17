@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T23:41:42.178Z",
+  "generated": "2026-12-17T16:02:37.261Z",
   "families": {
     "category": {
       "census": 32,
@@ -13,8 +13,8 @@
     },
     "directory": {
       "census": 5496,
-      "assigned": 5496,
-      "redirected": 0
+      "assigned": 60,
+      "redirected": 5436
     },
     "markets": {
       "census": 721,
@@ -45,7 +45,7 @@
   "templates": {
     "category-archive": 32,
     "directory-index": 1,
-    "directory-listing": 5495,
+    "directory-listing": 59,
     "market-landing": 103,
     "market-about": 103,
     "market-events": 103,
@@ -61,5 +61,5 @@
     "event-detail": 9364,
     "event-series": 4
   },
-  "redirects": 14508
+  "redirects": 19944
 }
