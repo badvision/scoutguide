@@ -119,6 +119,20 @@ export default function transform(hookName, element, payload) {
   const template = (payload && payload.template) || {};
 
   if (hookName === 'beforeTransform') {
+    // Some WordPress post bodies carry corrupted image URLs (CSS pasted after the file name,
+    // e.g. "photo.jpg%;%0A ..."), which make the importer's URL decoding throw "URI malformed".
+    // Cut such URLs at the first invalid percent escape.
+    element.querySelectorAll('[src], [href], [srcset], [data-src]').forEach((el) => {
+      ['src', 'href', 'srcset', 'data-src'].forEach((attr) => {
+        const v = el.getAttribute(attr);
+        if (!v || !v.includes('%')) return;
+        try { decodeURIComponent(v); } catch (e) {
+          const bad = v.search(/%(?![0-9a-fA-F]{2})/);
+          const fixed = bad > 0 ? v.slice(0, bad) : v.replace(/%/g, '%25');
+          el.setAttribute(attr, fixed);
+        }
+      });
+    });
     const urls = getPageUrl(document, payload);
     const pageSelectors = findPageCleanup(template, urls);
 

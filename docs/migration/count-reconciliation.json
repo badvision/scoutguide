@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T01:08:58.505Z",
+  "generated": "2026-12-18T00:02:19.449Z",
   "families": {
     "category": {
       "census": 32,
@@ -7,7 +7,9 @@
       "toImport": 32,
       "imported": 31,
       "notYetImported": 1,
-      "sourceErrors": 1
+      "sourceErrors": 1,
+      "sourceRedirects": 0,
+      "unexplained": 0
     },
     "directory-category": {
       "census": 183,
@@ -15,23 +17,29 @@
       "toImport": 0,
       "imported": 0,
       "notYetImported": 0,
-      "sourceErrors": 0
+      "sourceErrors": 0,
+      "sourceRedirects": 0,
+      "unexplained": 0
     },
     "directory": {
       "census": 5496,
-      "redirected": 0,
-      "toImport": 5496,
+      "redirected": 5436,
+      "toImport": 60,
       "imported": 60,
-      "notYetImported": 5436,
-      "sourceErrors": 0
+      "notYetImported": 0,
+      "sourceErrors": 0,
+      "sourceRedirects": 0,
+      "unexplained": 0
     },
     "markets": {
       "census": 721,
       "redirected": 0,
       "toImport": 721,
-      "imported": 70,
-      "notYetImported": 651,
-      "sourceErrors": 0
+      "imported": 721,
+      "notYetImported": 0,
+      "sourceErrors": 0,
+      "sourceRedirects": 0,
+      "unexplained": 0
     },
     "page": {
       "census": 68,
@@ -39,15 +47,19 @@
       "toImport": 68,
       "imported": 68,
       "notYetImported": 0,
-      "sourceErrors": 0
+      "sourceErrors": 0,
+      "sourceRedirects": 0,
+      "unexplained": 0
     },
     "post": {
       "census": 15070,
       "redirected": 0,
       "toImport": 15070,
-      "imported": 67,
-      "notYetImported": 15003,
-      "sourceErrors": 1
+      "imported": 15069,
+      "notYetImported": 1,
+      "sourceErrors": 2,
+      "sourceRedirects": 0,
+      "unexplained": 0
     },
     "post_tag": {
       "census": 14206,
@@ -55,23 +67,29 @@
       "toImport": 0,
       "imported": 0,
       "notYetImported": 0,
-      "sourceErrors": 0
+      "sourceErrors": 0,
+      "sourceRedirects": 0,
+      "unexplained": 0
     },
     "tribe_events": {
       "census": 9369,
       "redirected": 1,
       "toImport": 9368,
-      "imported": 60,
-      "notYetImported": 9308,
-      "sourceErrors": 2
+      "imported": 9244,
+      "notYetImported": 124,
+      "sourceErrors": 104,
+      "sourceRedirects": 20,
+      "unexplained": 0
     }
   },
   "total": {
     "census": 45145,
-    "redirected": 14390,
-    "toImport": 30755,
-    "imported": 356,
-    "notYetImported": 30399,
-    "sourceErrors": 4
+    "redirected": 19826,
+    "toImport": 25319,
+    "imported": 25193,
+    "notYetImported": 126,
+    "sourceErrors": 107,
+    "sourceRedirects": 20,
+    "unexplained": 0
   }
 }

@@ -1199,7 +1199,12 @@ export default {
     const rawPath = new URL(params.originalURL).pathname
       .replace(/\/$/, '')
       .replace(/\.html?$/, '');
-    const path = WebImporter.FileUtils.sanitizePath(rawPath === '' ? '/index' : rawPath);
+    // Decode + NFKC so slugs written in Unicode "styled" letters (e.g. math bold) map to ASCII
+    // instead of sanitizing to an empty segment (which would overwrite the parent page).
+    let docPath = rawPath;
+    try { docPath = decodeURIComponent(rawPath).normalize('NFKC'); } catch (e) { /* keep encoded */ }
+    if (docPath.includes('%')) docPath = rawPath;
+    const path = WebImporter.FileUtils.sanitizePath(docPath === '' ? '/index' : docPath);
 
     return [{
       element: main,
